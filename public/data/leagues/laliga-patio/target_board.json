@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:24.945057+00:00",
+  "generated_at": "2026-11-28T22:52:15.989954+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 58.57,
+      "xpts_starters": 58.56,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 57.71,
+      "xpts_starters": 57.7,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 56.36,
+      "xpts_starters": 56.35,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 56.88,
+      "xpts_starters": 56.87,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 57.93,
+      "xpts_starters": 57.92,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 57.97,
+      "xpts_starters": 57.96,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 57.72,
+      "xpts_starters": 57.71,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 56.56,
+      "xpts_starters": 56.55,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -203,7 +203,7 @@
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 44.5,
-      "xpts": 4.7,
+      "xpts": 4.69,
       "price": 9890000.0,
       "status": "keep",
       "delta_5d": 0.0,
@@ -717,7 +717,7 @@
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 44.5,
-      "xpts": 4.7,
+      "xpts": 4.69,
       "price": 9890000.0,
       "status": "keep",
       "delta_5d": 0.0,
@@ -1166,7 +1166,7 @@
     "n_free": 269,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 14.476994208055556
+    "hours_to_jornada": 14.129472923055555
   },
   "finance": {
     "ok": false,
@@ -1255,7 +1255,7 @@
         "team": "Sevilla",
         "team_id": "17",
         "ep_score": 44.5,
-        "xpts": 4.7,
+        "xpts": 4.69,
         "price": 9890000.0,
         "status": "keep",
         "delta_5d": 0.0,
@@ -1796,12 +1796,12 @@
     ]
   },
   "totals": {
-    "ep_sum": 70.58,
-    "ep_sum_starters": 58.57,
-    "xpts_starters": 58.57,
-    "xpts_total": 70.58,
-    "xpts_ceiling": 82.03,
-    "xpts_yours": 58.57,
+    "ep_sum": 70.57,
+    "ep_sum_starters": 58.56,
+    "xpts_starters": 58.56,
+    "xpts_total": 70.57,
+    "xpts_ceiling": 82.61,
+    "xpts_yours": 58.56,
     "cost_sum": 174751000.0,
     "net_buys": 0.0,
     "slots_filled": 15,
@@ -1845,8 +1845,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 70.58,
-    "ep_sum_starters": 58.57,
+    "ep_sum": 70.57,
+    "ep_sum_starters": 58.56,
     "mode": "ko",
     "formation": "4-3-3",
     "xi_rule": "formación 4-3-3 · once por xPts · 15 al KO",
