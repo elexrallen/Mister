@@ -19459,6 +19459,45 @@
           "why": "Puja 9.37M € (sube 104,000 € hoy, +30% (31,200 €)). La máquina puede llegar a 9.8M €."
         }
       ]
+    },
+    {
+      "at": "2026-11-28T15:53:42.836734+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 22,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "33053",
+            "name": "A. de la Fuente",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9368200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "33053",
+          "name": "A. de la Fuente",
+          "amount": 9368200,
+          "market_value": 9337000.0,
+          "buy_price": 9368200,
+          "threshold": 9649246,
+          "status": "recomendada",
+          "why": "Puja 9.37M € (sube 104,000 € hoy, +30% (31,200 €)). La máquina puede llegar a 9.8M €."
+        }
+      ]
     }
   ],
   "summary": {
@@ -19473,7 +19512,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 56
+          "count": 55
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -19490,7 +19529,7 @@
       ]
     },
     "d14": {
-      "bids": 396,
+      "bids": 397,
       "won": 196,
       "lost": 42,
       "lists": 19,
@@ -19521,5 +19560,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T14:26:28.857050+00:00"
+  "updated_at": "2026-11-28T15:53:42.836734+00:00"
 }
