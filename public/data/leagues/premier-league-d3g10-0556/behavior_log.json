@@ -10513,21 +10513,73 @@
           "why": "sin caja"
         }
       ]
+    },
+    {
+      "at": "2026-11-28T16:24:46.375356+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10280000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "1779",
+          "name": "E. Martínez",
+          "amount": null,
+          "status": "descartada",
+          "why": "espera compra→venta"
+        },
+        {
+          "kind": "bid",
+          "player_id": "25568",
+          "name": "M. Ødegaard",
+          "amount": 18442900,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "49277",
+          "name": "A. Isak",
+          "amount": 17348100,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 342,
+      "bids": 344,
       "won": 27,
       "lost": 106,
-      "lists": 54,
+      "lists": 55,
       "accepts": 1,
       "profit": 577750,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 223
+          "count": 225
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -10535,7 +10587,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 44
+          "count": 45
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -10548,17 +10600,17 @@
       ]
     },
     "d14": {
-      "bids": 552,
+      "bids": 554,
       "won": 45,
       "lost": 157,
-      "lists": 111,
+      "lists": 112,
       "accepts": 2,
       "profit": 1180190,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 320
+          "count": 322
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -10570,7 +10622,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 81
+          "count": 82
         },
         {
           "why": "sin precio de compra: no se acepta",
@@ -10579,5 +10631,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T15:57:19.670899+00:00"
+  "updated_at": "2026-11-28T16:24:46.375356+00:00"
 }

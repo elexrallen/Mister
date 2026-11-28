@@ -8165,6 +8165,42 @@
           "why": "espera compra→venta"
         }
       ]
+    },
+    {
+      "at": "2026-11-28T16:29:07.158275+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "10104",
+            "name": "M. de Roon",
+            "position": "MF",
+            "team": "Roma",
+            "team_id": "196",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10104.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/196.png",
+            "buy_price": 4829300,
+            "market_value": 4878000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "10104",
+          "name": "M. de Roon",
+          "amount": null,
+          "status": "descartada",
+          "why": "espera compra→venta"
+        }
+      ]
     }
   ],
   "summary": {
@@ -8172,7 +8208,7 @@
       "bids": 206,
       "won": 21,
       "lost": 102,
-      "lists": 31,
+      "lists": 32,
       "accepts": 0,
       "profit": 0,
       "short_offers": 0,
@@ -8187,7 +8223,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 24
+          "count": 25
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -8203,7 +8239,7 @@
       "bids": 313,
       "won": 29,
       "lost": 157,
-      "lists": 79,
+      "lists": 80,
       "accepts": 0,
       "profit": 0,
       "short_offers": 0,
@@ -8222,7 +8258,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 40
+          "count": 41
         },
         {
           "why": "sin precio de compra: no se acepta",
@@ -8231,5 +8267,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T16:01:07.520046+00:00"
+  "updated_at": "2026-11-28T16:29:07.158275+00:00"
 }
