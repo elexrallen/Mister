@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:59:36.287587+00:00",
+  "generated_at": "2026-11-28T22:25:06.724442+00:00",
   "league_slug": "premier-league-d3g10-0556",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -379,7 +379,7 @@
       "delta_5d": 0.0185,
       "value_note": "stable",
       "value_ratio": 8.62,
-      "lineup_prob": 75.0,
+      "lineup_prob": 80.0,
       "ff_mister_points": 35.0,
       "ff_mister_avg": 5.0,
       "hist_ok": false,
@@ -859,7 +859,7 @@
       "delta_5d": 0.0185,
       "value_note": "stable",
       "value_ratio": 8.62,
-      "lineup_prob": 75.0,
+      "lineup_prob": 80.0,
       "ff_mister_points": 35.0,
       "ff_mister_avg": 5.0,
       "hist_ok": false,
@@ -1098,7 +1098,7 @@
     "n_free": 182,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 14.01275936
+    "hours_to_jornada": 13.587527049722222
   },
   "finance": {
     "ok": true,
@@ -1363,7 +1363,7 @@
         "delta_5d": 0.0185,
         "value_note": "stable",
         "value_ratio": 8.62,
-        "lineup_prob": 75.0,
+        "lineup_prob": 80.0,
         "ff_mister_points": 35.0,
         "ff_mister_avg": 5.0,
         "hist_ok": false,

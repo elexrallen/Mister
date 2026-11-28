@@ -10859,14 +10859,83 @@
           "why": "sin caja"
         }
       ]
+    },
+    {
+      "at": "2026-11-28T22:25:06.754977+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10280000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "1779",
+          "name": "E. Martínez",
+          "amount": 10280000,
+          "market_value": 10280000.0,
+          "buy_price": 10285700,
+          "threshold": null,
+          "status": "error",
+          "why": "Listar a 10.28M € para que la máquina oferte en el siguiente ciclo.",
+          "error": "/ajax/sale falló: 400 Client Error: Bad Request for url: https://mister.mundodeportivo.com/ajax/sale — Debes esperar 6 horas para poder poner en venta este jugador",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "1779",
+              "action": "sale",
+              "price": 10280000
+            }
+          },
+          "response": {
+            "status": "error",
+            "msg": "Debes esperar 6 horas para poder poner en venta este jugador"
+          },
+          "http_status": 400
+        },
+        {
+          "kind": "bid",
+          "player_id": "25568",
+          "name": "M. Ødegaard",
+          "amount": 18442900,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "4872",
+          "name": "P. Foden",
+          "amount": 8647700,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 352,
       "won": 27,
-      "lost": 104,
-      "lists": 58,
+      "lost": 102,
+      "lists": 57,
       "accepts": 1,
       "profit": 577750,
       "short_offers": 0,
@@ -10881,7 +10950,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 46
+          "count": 44
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -10894,17 +10963,17 @@
       ]
     },
     "d14": {
-      "bids": 564,
+      "bids": 566,
       "won": 45,
       "lost": 157,
-      "lists": 117,
+      "lists": 118,
       "accepts": 2,
       "profit": 1180190,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 332
+          "count": 334
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -10925,5 +10994,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T21:59:36.323391+00:00"
+  "updated_at": "2026-11-28T22:25:06.754977+00:00"
 }
