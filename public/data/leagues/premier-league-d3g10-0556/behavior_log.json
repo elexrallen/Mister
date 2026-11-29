@@ -11409,6 +11409,33 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-11-29T11:05:25.614412+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10263000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -11475,5 +11502,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T10:24:02.489711+00:00"
+  "updated_at": "2026-11-29T11:05:25.614412+00:00"
 }
