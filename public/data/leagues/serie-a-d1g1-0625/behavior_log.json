@@ -9735,21 +9735,65 @@
           "why": "sin caja"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T22:08:04.250532+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "27701",
+            "name": "F. Stanković",
+            "position": "GK",
+            "team": "Venezia",
+            "team_id": "621",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27701.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/621.png",
+            "buy_price": 11547500,
+            "market_value": 11528000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "27701",
+          "name": "F. Stanković",
+          "amount": null,
+          "status": "descartada",
+          "why": "espera compra→venta"
+        },
+        {
+          "kind": "bid",
+          "player_id": "64534",
+          "name": "J. Ramón",
+          "amount": 17554000,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 219,
+      "bids": 220,
       "won": 28,
       "lost": 100,
-      "lists": 26,
+      "lists": 27,
       "accepts": 1,
       "profit": 248600,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 95
+          "count": 96
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -9757,7 +9801,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 23
+          "count": 24
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -9770,28 +9814,28 @@
       ]
     },
     "d14": {
-      "bids": 351,
+      "bids": 352,
       "won": 36,
       "lost": 171,
-      "lists": 94,
+      "lists": 95,
       "accepts": 1,
       "profit": 248600,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 176
+          "count": 177
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
           "count": 93
         },
         {
-          "why": "dejaría el saldo en negativo al inicio de la jornada",
-          "count": 54
+          "why": "espera compra→venta",
+          "count": 55
         },
         {
-          "why": "espera compra→venta",
+          "why": "dejaría el saldo en negativo al inicio de la jornada",
           "count": 54
         },
         {
@@ -9801,5 +9845,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T21:06:04.795870+00:00"
+  "updated_at": "2026-11-29T22:08:04.250532+00:00"
 }

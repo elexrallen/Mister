@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:06:04.650978+00:00",
+  "generated_at": "2026-11-29T22:08:04.172490+00:00",
   "league_slug": "serie-a-d1g1-0625",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 44.98,
+      "xpts_starters": 44.63,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 44.95,
+      "xpts_starters": 44.6,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 43.64,
+      "xpts_starters": 43.29,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 43.51,
+      "xpts_starters": 43.5,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 43.63,
+      "xpts_starters": 43.62,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 43.54,
+      "xpts_starters": 43.53,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 44.98,
+      "xpts_starters": 44.63,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 43.76,
+      "xpts_starters": 43.41,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -270,13 +270,13 @@
       "name": "M. Oliver Kempf",
       "team": "Como",
       "team_id": "1263",
-      "ep_score": 12.4,
-      "xpts": 1.44,
+      "ep_score": 12.1,
+      "xpts": 1.1,
       "price": 6753000.0,
       "status": "keep",
       "delta_5d": 0.0167,
       "value_note": "stable",
-      "value_ratio": 1.84,
+      "value_ratio": 1.79,
       "lineup_prob": 18.0,
       "ff_mister_points": 73.0,
       "ff_mister_avg": 8.11,
@@ -291,7 +291,7 @@
       "clause_known": false,
       "seller": null,
       "reach": "keep",
-      "why": "1.4 xPts · 6,753,000 € · keep · starter",
+      "why": "1.1 xPts · 6,753,000 € · keep · starter",
       "kind": "player",
       "xpts_bar": null,
       "p_appear": null
@@ -339,7 +339,7 @@
       "team": "Lecce",
       "team_id": "399",
       "ep_score": 40.7,
-      "xpts": 5.31,
+      "xpts": 5.3,
       "price": 192000.0,
       "status": "keep",
       "delta_5d": -0.1579,
@@ -750,13 +750,13 @@
       "name": "M. Oliver Kempf",
       "team": "Como",
       "team_id": "1263",
-      "ep_score": 12.4,
-      "xpts": 1.44,
+      "ep_score": 12.1,
+      "xpts": 1.1,
       "price": 6753000.0,
       "status": "keep",
       "delta_5d": 0.0167,
       "value_note": "stable",
-      "value_ratio": 1.84,
+      "value_ratio": 1.79,
       "lineup_prob": 18.0,
       "ff_mister_points": 73.0,
       "ff_mister_avg": 8.11,
@@ -771,7 +771,7 @@
       "clause_known": false,
       "seller": null,
       "reach": "keep",
-      "why": "1.4 xPts · 6,753,000 € · keep · starter",
+      "why": "1.1 xPts · 6,753,000 € · keep · starter",
       "kind": "player",
       "xpts_bar": null,
       "p_appear": null
@@ -819,7 +819,7 @@
       "team": "Lecce",
       "team_id": "399",
       "ep_score": 40.7,
-      "xpts": 5.31,
+      "xpts": 5.3,
       "price": 192000.0,
       "status": "keep",
       "delta_5d": -0.1579,
@@ -1098,7 +1098,7 @@
     "n_free": 181,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 20.40511899861111
+    "hours_to_jornada": 19.371750902777777
   },
   "finance": {
     "ok": true,
@@ -1254,13 +1254,13 @@
         "name": "M. Oliver Kempf",
         "team": "Como",
         "team_id": "1263",
-        "ep_score": 12.4,
-        "xpts": 1.44,
+        "ep_score": 12.1,
+        "xpts": 1.1,
         "price": 6753000.0,
         "status": "keep",
         "delta_5d": 0.0167,
         "value_note": "stable",
-        "value_ratio": 1.84,
+        "value_ratio": 1.79,
         "lineup_prob": 18.0,
         "ff_mister_points": 73.0,
         "ff_mister_avg": 8.11,
@@ -1275,7 +1275,7 @@
         "clause_known": false,
         "seller": null,
         "reach": "keep",
-        "why": "1.4 xPts · 6,753,000 € · keep · starter",
+        "why": "1.1 xPts · 6,753,000 € · keep · starter",
         "kind": "player",
         "xpts_bar": null,
         "p_appear": null
@@ -1323,7 +1323,7 @@
         "team": "Lecce",
         "team_id": "399",
         "ep_score": 40.7,
-        "xpts": 5.31,
+        "xpts": 5.3,
         "price": 192000.0,
         "status": "keep",
         "delta_5d": -0.1579,
@@ -1609,12 +1609,12 @@
     ]
   },
   "totals": {
-    "ep_sum": 49.95,
-    "ep_sum_starters": 44.98,
-    "xpts_starters": 44.98,
-    "xpts_total": 49.95,
-    "xpts_ceiling": 103.04,
-    "xpts_yours": 55.6,
+    "ep_sum": 49.6,
+    "ep_sum_starters": 44.63,
+    "xpts_starters": 44.63,
+    "xpts_total": 49.6,
+    "xpts_ceiling": 103.42,
+    "xpts_yours": 55.23,
     "cost_sum": 61345000.0,
     "net_buys": 0.0,
     "slots_filled": 14,
@@ -1658,8 +1658,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 49.95,
-    "ep_sum_starters": 44.98,
+    "ep_sum": 49.6,
+    "ep_sum_starters": 44.63,
     "mode": "ko",
     "formation": "4-3-3",
     "xi_rule": "formación 4-3-3 · once por xPts · 15 al KO",
