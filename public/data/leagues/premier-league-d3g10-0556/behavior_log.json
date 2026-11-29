@@ -11718,6 +11718,108 @@
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T20:25:03.821378+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10263000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "1779",
+          "name": "E. Martínez",
+          "amount": 9955110,
+          "market_value": 10263000,
+          "buy_price": 10285700,
+          "threshold": 10570890,
+          "status": "ejecutada",
+          "why": "Oferta 9.96M € no llega a 10.57M € (valor de mercado 10.26M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 19961307366
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15539496,
+              "id_player": 1779,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796040000
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "15735",
+          "name": "Y. Tielemans",
+          "amount": 15201200,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T20:31:47.416743+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10263000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15735",
+          "name": "Y. Tielemans",
+          "amount": 15201200,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
@@ -11725,14 +11827,14 @@
       "bids": 313,
       "won": 21,
       "lost": 100,
-      "lists": 45,
+      "lists": 44,
       "accepts": 1,
       "profit": 577750,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 189
+          "count": 187
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -11740,7 +11842,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 33
+          "count": 32
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -11753,7 +11855,7 @@
       ]
     },
     "d14": {
-      "bids": 581,
+      "bids": 583,
       "won": 45,
       "lost": 165,
       "lists": 123,
@@ -11784,5 +11886,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T19:00:01.911169+00:00"
+  "updated_at": "2026-11-29T20:31:47.416743+00:00"
 }

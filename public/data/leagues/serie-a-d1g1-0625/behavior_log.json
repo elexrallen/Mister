@@ -9196,7 +9196,8 @@
                 "maxDebt": 117647
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -9252,7 +9253,8 @@
           "name": "F. Stanković",
           "amount": 11547500,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -9308,7 +9310,8 @@
           "name": "F. Stanković",
           "amount": 11547500,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -9364,7 +9367,8 @@
           "name": "F. Stanković",
           "amount": 11547500,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -9420,7 +9424,8 @@
           "name": "F. Stanković",
           "amount": 11547500,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -9476,7 +9481,8 @@
           "name": "F. Stanković",
           "amount": 11547500,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -9532,7 +9538,149 @@
           "name": "F. Stanković",
           "amount": 11547500,
           "status": "descartada",
+          "why": "sin caja",
+          "result": "ganada"
+        },
+        {
+          "kind": "bid",
+          "player_id": "64534",
+          "name": "J. Ramón",
+          "amount": 17554000,
+          "status": "descartada",
           "why": "sin caja"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T20:29:19.431042+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "10104",
+            "name": "M. de Roon",
+            "position": "MF",
+            "team": "Roma",
+            "team_id": "196",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10104.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/196.png",
+            "buy_price": 4829300,
+            "market_value": 4930000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27701",
+            "name": "F. Stanković",
+            "position": "GK",
+            "team": "Venezia",
+            "team_id": "621",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27701.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/621.png",
+            "buy_price": 11547500,
+            "market_value": 11528000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "accept_offer",
+          "player_id": "10104",
+          "name": "M. de Roon",
+          "amount": 5077900,
+          "market_value": 4930000,
+          "buy_price": 4829300,
+          "threshold": 5077900,
+          "status": "ejecutada",
+          "why": "Oferta 5.08M € llega al +3% del valor de mercado (4.93M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "851145612",
+              "type": "accept",
+              "amount": 5077900
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15610174,
+              "id_market": 19961307370,
+              "id_player": 10104,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -8531203,
+                "future": -8531203,
+                "maxDebt": 6845047
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 248600
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "27701",
+          "name": "F. Stanković",
+          "amount": null,
+          "status": "descartada",
+          "why": "espera compra→venta"
+        },
+        {
+          "kind": "bid",
+          "player_id": "64534",
+          "name": "J. Ramón",
+          "amount": 17554000,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T20:34:12.030169+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "27701",
+            "name": "F. Stanković",
+            "position": "GK",
+            "team": "Venezia",
+            "team_id": "621",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27701.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/621.png",
+            "buy_price": 11547500,
+            "market_value": 11528000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "27701",
+          "name": "F. Stanković",
+          "amount": null,
+          "status": "descartada",
+          "why": "espera compra→venta"
         },
         {
           "kind": "bid",
@@ -9547,17 +9695,17 @@
   ],
   "summary": {
     "d7": {
-      "bids": 218,
-      "won": 21,
-      "lost": 102,
-      "lists": 23,
-      "accepts": 0,
-      "profit": 0,
+      "bids": 219,
+      "won": 28,
+      "lost": 101,
+      "lists": 25,
+      "accepts": 1,
+      "profit": 248600,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 94
+          "count": 95
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -9565,7 +9713,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 20
+          "count": 22
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -9578,17 +9726,17 @@
       ]
     },
     "d14": {
-      "bids": 348,
-      "won": 29,
+      "bids": 350,
+      "won": 36,
       "lost": 171,
-      "lists": 91,
-      "accepts": 0,
-      "profit": 0,
+      "lists": 93,
+      "accepts": 1,
+      "profit": 248600,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 173
+          "count": 175
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -9600,7 +9748,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 51
+          "count": 53
         },
         {
           "why": "sin precio de compra: no se acepta",
@@ -9609,5 +9757,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T19:04:05.944277+00:00"
+  "updated_at": "2026-11-29T20:34:12.030169+00:00"
 }

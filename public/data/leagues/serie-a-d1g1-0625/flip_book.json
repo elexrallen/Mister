@@ -44,18 +44,20 @@
       "name": "M. de Roon",
       "buy_price": 4829300,
       "opened_at": "2026-11-28T04:24:59.594361+00:00",
-      "status": "listed",
-      "listed": true
-    }
-  },
-  "watches": {
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-11-29T20:34:12.030169+00:00"
+    },
     "27701": {
       "player_id": "27701",
       "name": "F. Stanković",
       "buy_price": 11547500,
-      "bid_at": "2026-11-29T12:29:42.823356+00:00"
+      "opened_at": "2026-11-29T20:29:19.431042+00:00",
+      "status": "owned",
+      "listed": false
     }
   },
+  "watches": {},
   "activated_at": "2026-11-18T12:24:22.523062+00:00",
   "manual_ids": [
     "4927635",
