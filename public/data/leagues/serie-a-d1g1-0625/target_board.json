@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:29:07.407560+00:00",
+  "generated_at": "2026-11-29T08:11:37.054541+00:00",
   "league_slug": "serie-a-d1g1-0625",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1163,10 +1163,10 @@
     "max_debt": 3078247.0,
     "bid_cap": 3078247.0,
     "max_squad": 25,
-    "n_free": 188,
+    "n_free": 189,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 5.020609591388889
+    "hours_to_jornada": 3.312827944722222
   },
   "finance": {
     "ok": true,
