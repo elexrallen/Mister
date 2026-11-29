@@ -92,8 +92,9 @@
       "name": "I. Williams 💥",
       "buy_price": 7484100,
       "opened_at": "2026-11-29T04:20:02.726260+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-11-29T16:30:51.654104+00:00"
     },
     "27333": {
       "player_id": "27333",
@@ -165,22 +166,25 @@
       "opened_at": "2026-11-28T16:20:38.238195+00:00",
       "status": "listed",
       "listed": true
-    }
-  },
-  "watches": {
-    "1762": {
-      "player_id": "1762",
-      "name": "Á. Berenguer",
-      "buy_price": 10199500,
-      "bid_at": "2026-11-29T15:55:54.494403+00:00"
     },
     "4836173": {
       "player_id": "4836173",
       "name": "F. Correia",
       "buy_price": 8041500,
-      "bid_at": "2026-11-29T15:55:54.494403+00:00"
+      "opened_at": "2026-11-29T16:20:33.755054+00:00",
+      "status": "listed",
+      "listed": true
+    },
+    "1762": {
+      "player_id": "1762",
+      "name": "Á. Berenguer",
+      "buy_price": 10199500,
+      "opened_at": "2026-11-29T16:20:33.755054+00:00",
+      "status": "listed",
+      "listed": true
     }
   },
+  "watches": {},
   "activated_at": "2026-11-16T14:02:54.506417+00:00",
   "manual_ids": [
     "12900"
