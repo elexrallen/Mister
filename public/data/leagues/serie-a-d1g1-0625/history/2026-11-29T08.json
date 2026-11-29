@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "captured_at": "2026-11-29T08:11:37.487693+00:00",
+  "captured_at": "2026-11-29T08:27:18.166094+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "serie-a-d1g1-0625",
   "jornada": 13,
@@ -5311,6 +5311,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "partial",
-    "pipeline_seconds": 247.9
+    "pipeline_seconds": 224.8
   }
 }

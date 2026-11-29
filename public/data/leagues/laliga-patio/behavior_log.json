@@ -22775,11 +22775,281 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:19:53.475508+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 22,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "33053",
+            "name": "A. de la Fuente 💥",
+            "position": "DF",
+            "team": "Levante",
+            "team_id": "12",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
+            "buy_price": 9368200,
+            "market_value": 9421000,
+            "status": "listed"
+          },
+          {
+            "player_id": "29",
+            "name": "I. Williams 💥",
+            "position": "FW",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 7484100,
+            "market_value": 7546000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 8999000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836173",
+            "name": "F. Correia",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8041500,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10199500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "1762",
+          "name": "Á. Berenguer",
+          "amount": 10199500,
+          "market_value": 10192000.0,
+          "buy_price": 10199500,
+          "threshold": 10505485,
+          "status": "ejecutada",
+          "why": "Puja 10.2M € (sube 25,000 € hoy, +30% (7,500 €)). La máquina puede llegar a 10.7M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 19957255075,
+              "id_player": "1762",
+              "action": "update",
+              "bid": 10199500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 1762,
+              "id_market": 19957255075,
+              "action": "update",
+              "bid": 10199500,
+              "price": 10192000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -26238635,
+                "future": -44479635,
+                "maxDebt": 19150115
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836173",
+          "name": "F. Correia",
+          "amount": 8041500,
+          "market_value": 8013000.0,
+          "buy_price": 8041500,
+          "threshold": 8282745,
+          "status": "ejecutada",
+          "why": "Puja 8.04M € (sube 95,000 € hoy, +30% (28,500 €)). La máquina puede llegar a 8.41M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 19957255069,
+              "id_player": "4836173",
+              "action": "update",
+              "bid": 8041500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 4836173,
+              "id_market": 19957255069,
+              "action": "update",
+              "bid": 8041500,
+              "price": 8013000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -26238635,
+                "future": -44479635,
+                "maxDebt": 19150115
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:28:56.381584+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 22,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "33053",
+            "name": "A. de la Fuente 💥",
+            "position": "DF",
+            "team": "Levante",
+            "team_id": "12",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
+            "buy_price": 9368200,
+            "market_value": 9421000,
+            "status": "listed"
+          },
+          {
+            "player_id": "29",
+            "name": "I. Williams 💥",
+            "position": "FW",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 7484100,
+            "market_value": 7546000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 8999000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836173",
+            "name": "F. Correia",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8041500,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10199500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "1762",
+          "name": "Á. Berenguer",
+          "amount": 10199500,
+          "market_value": 10192000.0,
+          "buy_price": 10199500,
+          "threshold": 10505485,
+          "status": "recomendada",
+          "why": "Puja 10.2M € (sube 25,000 € hoy, +30% (7,500 €)). La máquina puede llegar a 10.7M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836173",
+          "name": "F. Correia",
+          "amount": 8041500,
+          "market_value": 8013000.0,
+          "buy_price": 8041500,
+          "threshold": 8282745,
+          "status": "recomendada",
+          "why": "Puja 8.04M € (sube 95,000 € hoy, +30% (28,500 €)). La máquina puede llegar a 8.41M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 347,
+      "bids": 353,
       "won": 216,
       "lost": 37,
       "lists": 11,
@@ -22789,7 +23059,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 47
+          "count": 49
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -22806,7 +23076,7 @@
       ]
     },
     "d14": {
-      "bids": 460,
+      "bids": 466,
       "won": 257,
       "lost": 42,
       "lists": 22,
@@ -22816,7 +23086,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 100
+          "count": 102
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -22837,5 +23107,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T08:13:39.278860+00:00"
+  "updated_at": "2026-11-29T08:28:56.381584+00:00"
 }

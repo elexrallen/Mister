@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:11:37.054541+00:00",
+  "generated_at": "2026-11-29T08:27:17.808777+00:00",
   "league_slug": "serie-a-d1g1-0625",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1166,7 +1166,7 @@
     "n_free": 189,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 3.312827944722222
+    "hours_to_jornada": 3.051108188611111
   },
   "finance": {
     "ok": true,
