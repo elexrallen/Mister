@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:23:39.942989+00:00",
+  "generated_at": "2026-11-29T15:59:14.493448+00:00",
   "league_slug": "premier-league-d3g10-0556",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1108,7 +1108,7 @@
     "n_free": 181,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 2.1119426325
+    "hours_to_jornada": 0.5185223811111112
   },
   "finance": {
     "ok": true,
@@ -1621,7 +1621,7 @@
         "name": "F. Forster",
         "position": "GK",
         "ep_score": 0,
-        "xpts": 1.73,
+        "xpts": 1.7,
         "price": 175000.0,
         "delta_5d": 0.0938,
         "value_note": "rising",
@@ -1640,7 +1640,7 @@
     "ep_sum_starters": 28.81,
     "xpts_starters": 28.81,
     "xpts_total": 32.94,
-    "xpts_ceiling": 98.5,
+    "xpts_ceiling": 100.14,
     "xpts_yours": 35.73,
     "cost_sum": 51920000.0,
     "net_buys": 0.0,

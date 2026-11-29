@@ -9319,14 +9319,70 @@
           "why": "sin caja"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T16:02:47.125451+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "10104",
+            "name": "M. de Roon",
+            "position": "MF",
+            "team": "Roma",
+            "team_id": "196",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10104.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/196.png",
+            "buy_price": 4829300,
+            "market_value": 4930000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27701",
+            "name": "F. Stanković",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 11547500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "27701",
+          "name": "F. Stanković",
+          "amount": 11547500,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "64534",
+          "name": "J. Ramón",
+          "amount": 17554000,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 210,
+      "bids": 212,
       "won": 21,
       "lost": 102,
-      "lists": 27,
+      "lists": 25,
       "accepts": 0,
       "profit": 0,
       "short_offers": 0,
@@ -9337,7 +9393,7 @@
         },
         {
           "why": "sin caja",
-          "count": 86
+          "count": 88
         },
         {
           "why": "espera compra→venta",
@@ -9354,7 +9410,7 @@
       ]
     },
     "d14": {
-      "bids": 340,
+      "bids": 342,
       "won": 29,
       "lost": 171,
       "lists": 91,
@@ -9364,7 +9420,7 @@
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 165
+          "count": 167
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -9385,5 +9441,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T14:27:30.770679+00:00"
+  "updated_at": "2026-11-29T16:02:47.125451+00:00"
 }
