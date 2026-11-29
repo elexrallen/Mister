@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:34:11.889968+00:00",
+  "generated_at": "2026-11-29T21:06:04.650978+00:00",
   "league_slug": "serie-a-d1g1-0625",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 44.99,
+      "xpts_starters": 44.98,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 44.96,
+      "xpts_starters": 44.95,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 43.65,
+      "xpts_starters": 43.64,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 43.52,
+      "xpts_starters": 43.51,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 43.64,
+      "xpts_starters": 43.63,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 43.55,
+      "xpts_starters": 43.54,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 44.99,
+      "xpts_starters": 44.98,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 43.77,
+      "xpts_starters": 43.76,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -339,7 +339,7 @@
       "team": "Lecce",
       "team_id": "399",
       "ep_score": 40.7,
-      "xpts": 5.32,
+      "xpts": 5.31,
       "price": 192000.0,
       "status": "keep",
       "delta_5d": -0.1579,
@@ -819,7 +819,7 @@
       "team": "Lecce",
       "team_id": "399",
       "ep_score": 40.7,
-      "xpts": 5.32,
+      "xpts": 5.31,
       "price": 192000.0,
       "status": "keep",
       "delta_5d": -0.1579,
@@ -1098,7 +1098,7 @@
     "n_free": 181,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 20.937002639444444
+    "hours_to_jornada": 20.40511899861111
   },
   "finance": {
     "ok": true,
@@ -1323,7 +1323,7 @@
         "team": "Lecce",
         "team_id": "399",
         "ep_score": 40.7,
-        "xpts": 5.32,
+        "xpts": 5.31,
         "price": 192000.0,
         "status": "keep",
         "delta_5d": -0.1579,
@@ -1609,12 +1609,12 @@
     ]
   },
   "totals": {
-    "ep_sum": 49.96,
-    "ep_sum_starters": 44.99,
-    "xpts_starters": 44.99,
-    "xpts_total": 49.96,
-    "xpts_ceiling": 103.05,
-    "xpts_yours": 55.63,
+    "ep_sum": 49.95,
+    "ep_sum_starters": 44.98,
+    "xpts_starters": 44.98,
+    "xpts_total": 49.95,
+    "xpts_ceiling": 103.04,
+    "xpts_yours": 55.6,
     "cost_sum": 61345000.0,
     "net_buys": 0.0,
     "slots_filled": 14,
@@ -1658,8 +1658,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 49.96,
-    "ep_sum_starters": 44.99,
+    "ep_sum": 49.95,
+    "ep_sum_starters": 44.98,
     "mode": "ko",
     "formation": "4-3-3",
     "xi_rule": "formación 4-3-3 · once por xPts · 15 al KO",
