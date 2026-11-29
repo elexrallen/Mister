@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:28:51.316332+00:00",
+  "generated_at": "2026-11-29T18:23:57.914335+00:00",
   "league_slug": "serie-a-d1g1-0625",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 47.54,
+      "xpts_starters": 47.55,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 48.42,
+      "xpts_starters": 48.43,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 47.18,
+      "xpts_starters": 47.19,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 44.44,
+      "xpts_starters": 44.45,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 44.49,
+      "xpts_starters": 44.5,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 43.49,
+      "xpts_starters": 43.5,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 47.54,
+      "xpts_starters": 47.55,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 47.23,
+      "xpts_starters": 47.24,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -372,14 +372,14 @@
       "name": "M. de Roon",
       "team": "Roma",
       "team_id": "196",
-      "ep_score": 5.2,
-      "xpts": 1.11,
+      "ep_score": 8.6,
+      "xpts": 1.12,
       "price": 4930000.0,
       "status": "keep",
       "delta_5d": 0.0107,
       "value_note": "stable",
-      "value_ratio": 1.05,
-      "lineup_prob": 0.0,
+      "value_ratio": 1.74,
+      "lineup_prob": 18.0,
       "ff_mister_points": 42.0,
       "ff_mister_avg": 5.25,
       "hist_ok": false,
@@ -886,14 +886,14 @@
       "name": "M. de Roon",
       "team": "Roma",
       "team_id": "196",
-      "ep_score": 5.2,
-      "xpts": 1.11,
+      "ep_score": 8.6,
+      "xpts": 1.12,
       "price": 4930000.0,
       "status": "keep",
       "delta_5d": 0.0107,
       "value_note": "stable",
-      "value_ratio": 1.05,
-      "lineup_prob": 0.0,
+      "value_ratio": 1.74,
+      "lineup_prob": 18.0,
       "ff_mister_points": 42.0,
       "ff_mister_avg": 5.25,
       "hist_ok": false,
@@ -1163,10 +1163,10 @@
     "max_debt": 117647.0,
     "bid_cap": 117647.0,
     "max_squad": 25,
-    "n_free": 185,
+    "n_free": 186,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 0.5252169597222222
+    "hours_to_jornada": 1.3567053666666666
   },
   "finance": {
     "ok": true,
@@ -1424,14 +1424,14 @@
         "name": "M. de Roon",
         "team": "Roma",
         "team_id": "196",
-        "ep_score": 5.2,
-        "xpts": 1.11,
+        "ep_score": 8.6,
+        "xpts": 1.12,
         "price": 4930000.0,
         "status": "keep",
         "delta_5d": 0.0107,
         "value_note": "stable",
-        "value_ratio": 1.05,
-        "lineup_prob": 0.0,
+        "value_ratio": 1.74,
+        "lineup_prob": 18.0,
         "ff_mister_points": 42.0,
         "ff_mister_avg": 5.25,
         "hist_ok": false,
@@ -1693,12 +1693,12 @@
     "sell": []
   },
   "totals": {
-    "ep_sum": 48.93,
-    "ep_sum_starters": 48.42,
-    "xpts_starters": 48.42,
-    "xpts_total": 48.93,
-    "xpts_ceiling": 107.69,
-    "xpts_yours": 59.04,
+    "ep_sum": 48.94,
+    "ep_sum_starters": 48.43,
+    "xpts_starters": 48.43,
+    "xpts_total": 48.94,
+    "xpts_ceiling": 113.53,
+    "xpts_yours": 59.05,
     "cost_sum": 54907000.0,
     "net_buys": 0.0,
     "slots_filled": 15,
@@ -1742,8 +1742,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 48.93,
-    "ep_sum_starters": 48.42,
+    "ep_sum": 48.94,
+    "ep_sum_starters": 48.43,
     "mode": "ko",
     "formation": "4-4-2",
     "xi_rule": "formación 4-4-2 · once por xPts · 15 al KO",
