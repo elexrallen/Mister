@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:30:07.074965+00:00",
+  "generated_at": "2026-11-29T04:34:26.933322+00:00",
   "default_slug": "laliga-patio",
   "leagues": [
     {
@@ -10,9 +10,9 @@
       "id_competition": 1,
       "season_start": "2026-08-15",
       "default": true,
-      "generated_at": "2026-11-29T02:30:06.860598+00:00",
+      "generated_at": "2026-11-29T04:29:25.640648+00:00",
       "path": "leagues/laliga-patio/latest_data.json",
-      "balance": -9825435,
+      "balance": -26238635,
       "rank": 1,
       "market_mode": "auction",
       "max_squad": 25,
@@ -64,7 +64,7 @@
       "id_competition": 3,
       "season_start": null,
       "default": false,
-      "generated_at": "2026-11-29T02:24:22.802505+00:00",
+      "generated_at": "2026-11-29T04:31:50.367946+00:00",
       "path": "leagues/premier-league-d3g10-0556/latest_data.json",
       "balance": -9407409,
       "rank": 6,
@@ -122,7 +122,7 @@
       "id_competition": 10,
       "season_start": null,
       "default": false,
-      "generated_at": "2026-11-29T02:28:21.195294+00:00",
+      "generated_at": "2026-11-29T04:34:26.790280+00:00",
       "path": "leagues/serie-a-d1g1-0625/latest_data.json",
       "balance": -2061603,
       "rank": 7,

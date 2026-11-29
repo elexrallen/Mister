@@ -65,8 +65,8 @@
       "name": "E. Martínez",
       "buy_price": 10285700,
       "opened_at": "2026-11-28T04:22:07.163046+00:00",
-      "status": "owned",
-      "listed": false
+      "status": "listed",
+      "listed": true
     }
   },
   "watches": {},

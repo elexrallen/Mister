@@ -44,11 +44,18 @@
       "name": "M. de Roon",
       "buy_price": 4829300,
       "opened_at": "2026-11-28T04:24:59.594361+00:00",
-      "status": "owned",
-      "listed": false
+      "status": "listed",
+      "listed": true
     }
   },
-  "watches": {},
+  "watches": {
+    "25886": {
+      "player_id": "25886",
+      "name": "N. Zalewski",
+      "buy_price": 8586900,
+      "bid_at": "2026-11-29T04:27:36.985012+00:00"
+    }
+  },
   "activated_at": "2026-11-18T12:24:22.523062+00:00",
   "manual_ids": [
     "4927635",
