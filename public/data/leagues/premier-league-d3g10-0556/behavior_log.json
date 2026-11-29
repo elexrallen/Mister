@@ -11301,21 +11301,48 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-11-29T06:24:29.122386+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10263000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 352,
+      "bids": 349,
       "won": 27,
-      "lost": 104,
-      "lists": 56,
+      "lost": 103,
+      "lists": 55,
       "accepts": 1,
       "profit": 577750,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 233
+          "count": 230
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -11323,7 +11350,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 38
+          "count": 37
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -11367,5 +11394,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T04:31:50.275750+00:00"
+  "updated_at": "2026-11-29T06:24:29.122386+00:00"
 }
