@@ -8947,11 +8947,75 @@
           "why": "sin caja"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T10:27:49.944461+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "10104",
+            "name": "M. de Roon",
+            "position": "MF",
+            "team": "Roma",
+            "team_id": "196",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10104.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/196.png",
+            "buy_price": 4829300,
+            "market_value": 4930000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25886",
+            "name": "N. Zalewski",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8586900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25886",
+          "name": "N. Zalewski",
+          "amount": 8586900,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "8765",
+          "name": "M. Zaccagni",
+          "amount": 14934900,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "65400",
+          "name": "A. Diouf",
+          "amount": 7564400,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 201,
+      "bids": 204,
       "won": 21,
       "lost": 90,
       "lists": 30,
@@ -8965,7 +9029,7 @@
         },
         {
           "why": "sin caja",
-          "count": 78
+          "count": 81
         },
         {
           "why": "espera compra→venta",
@@ -8982,7 +9046,7 @@
       ]
     },
     "d14": {
-      "bids": 328,
+      "bids": 331,
       "won": 29,
       "lost": 157,
       "lists": 91,
@@ -8992,7 +9056,7 @@
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 154
+          "count": 157
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -9013,5 +9077,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T08:27:17.925692+00:00"
+  "updated_at": "2026-11-29T10:27:49.944461+00:00"
 }
