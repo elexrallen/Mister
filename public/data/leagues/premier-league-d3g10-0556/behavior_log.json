@@ -11538,21 +11538,57 @@
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T14:23:40.017872+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10263000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15735",
+          "name": "Y. Tielemans",
+          "amount": 15201200,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 337,
-      "won": 26,
+      "bids": 329,
+      "won": 25,
       "lost": 100,
-      "lists": 51,
+      "lists": 49,
       "accepts": 1,
       "profit": 577750,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 217
+          "count": 209
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -11573,7 +11609,7 @@
       ]
     },
     "d14": {
-      "bids": 576,
+      "bids": 577,
       "won": 45,
       "lost": 165,
       "lists": 123,
@@ -11604,5 +11640,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T12:34:21.803172+00:00"
+  "updated_at": "2026-11-29T14:23:40.017872+00:00"
 }
