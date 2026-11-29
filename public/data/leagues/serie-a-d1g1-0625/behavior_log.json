@@ -8672,7 +8672,8 @@
                 "maxDebt": 3078247
               }
             }
-          }
+          },
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -8688,7 +8689,8 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         }
       ]
     },
@@ -8736,7 +8738,8 @@
           "name": "N. Zalewski",
           "amount": 8586900,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -8752,7 +8755,8 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         }
       ]
     },
@@ -8800,7 +8804,8 @@
           "name": "N. Zalewski",
           "amount": 8586900,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -8816,7 +8821,8 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         }
       ]
     },
@@ -8864,7 +8870,8 @@
           "name": "N. Zalewski",
           "amount": 8586900,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -8880,7 +8887,8 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         }
       ]
     },
@@ -8928,7 +8936,8 @@
           "name": "N. Zalewski",
           "amount": 8586900,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -8944,7 +8953,8 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         }
       ]
     },
@@ -8992,7 +9002,8 @@
           "name": "N. Zalewski",
           "amount": 8586900,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -9008,7 +9019,8 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         }
       ]
     },
@@ -9056,7 +9068,8 @@
           "name": "N. Zalewski",
           "amount": 8586900,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -9072,6 +9085,181 @@
           "name": "A. Diouf",
           "amount": 7564400,
           "status": "descartada",
+          "why": "sin caja",
+          "result": "perdida"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T12:29:42.823356+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "10104",
+            "name": "M. de Roon",
+            "position": "MF",
+            "team": "Roma",
+            "team_id": "196",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10104.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/196.png",
+            "buy_price": 4829300,
+            "market_value": 4930000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27701",
+            "name": "F. Stanković",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 11547500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "10104",
+          "name": "M. de Roon",
+          "amount": 4732800,
+          "market_value": 4930000,
+          "buy_price": 4829300,
+          "threshold": 5077900,
+          "status": "ejecutada",
+          "why": "Oferta 4.73M € no llega a 5.08M € (valor de mercado 4.93M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 19957744089
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15610174,
+              "id_player": 10104,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796011200
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "27701",
+          "name": "F. Stanković",
+          "amount": 11547500,
+          "market_value": 11528000.0,
+          "buy_price": 11547500,
+          "threshold": 11893925,
+          "status": "ejecutada",
+          "why": "Puja 11.55M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 12.1M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 19961182040,
+              "id_player": "27701",
+              "action": "bid",
+              "bid": 11547500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 27701,
+              "id_market": 19961182040,
+              "action": "bid",
+              "bid": 11547500,
+              "price": 11528000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "macro_league",
+              "balance": {
+                "current": -2061603,
+                "future": -13609103,
+                "maxDebt": 117647
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "64534",
+          "name": "J. Ramón",
+          "amount": 17554000,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T12:37:33.405287+00:00",
+      "league": "serie-a-d1g1-0625",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 18,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "10104",
+            "name": "M. de Roon",
+            "position": "MF",
+            "team": "Roma",
+            "team_id": "196",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/10104.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/196.png",
+            "buy_price": 4829300,
+            "market_value": 4930000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27701",
+            "name": "F. Stanković",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 11547500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "27701",
+          "name": "F. Stanković",
+          "amount": 11547500,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "64534",
+          "name": "J. Ramón",
+          "amount": 17554000,
+          "status": "descartada",
           "why": "sin caja"
         }
       ]
@@ -9079,10 +9267,10 @@
   ],
   "summary": {
     "d7": {
-      "bids": 204,
+      "bids": 208,
       "won": 21,
-      "lost": 88,
-      "lists": 29,
+      "lost": 102,
+      "lists": 28,
       "accepts": 0,
       "profit": 0,
       "short_offers": 0,
@@ -9093,11 +9281,11 @@
         },
         {
           "why": "sin caja",
-          "count": 81
+          "count": 84
         },
         {
           "why": "espera compra→venta",
-          "count": 21
+          "count": 20
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -9110,9 +9298,9 @@
       ]
     },
     "d14": {
-      "bids": 334,
+      "bids": 338,
       "won": 29,
-      "lost": 157,
+      "lost": 171,
       "lists": 91,
       "accepts": 0,
       "profit": 0,
@@ -9120,7 +9308,7 @@
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 160
+          "count": 163
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -9141,5 +9329,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T11:08:32.037899+00:00"
+  "updated_at": "2026-11-29T12:37:33.405287+00:00"
 }
