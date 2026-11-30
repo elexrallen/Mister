@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "captured_at": "2026-11-30T00:24:08.902713+00:00",
+  "captured_at": "2026-11-30T00:58:34.895449+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "premier-league-d3g10-0556",
   "jornada": 12,
@@ -5280,6 +5280,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "partial",
-    "pipeline_seconds": 226.1
+    "pipeline_seconds": 238.1
   }
 }
