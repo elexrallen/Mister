@@ -26533,12 +26533,167 @@
           "why": "Puja 5.91M € (sube 94,000 € hoy, +30% (28,200 €)). La máquina puede llegar a 6.18M €."
         }
       ]
+    },
+    {
+      "at": "2026-11-30T14:20:07.945004+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 9062000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10224000,
+            "status": "listed"
+          },
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5912200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "61092",
+          "name": "T. Buchanan",
+          "amount": 5912200,
+          "market_value": 5884000.0,
+          "buy_price": 5912200,
+          "threshold": 6089566,
+          "status": "ejecutada",
+          "why": "Puja 5.91M € (sube 94,000 € hoy, +30% (28,200 €)). La máquina puede llegar a 6.18M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 19968726028,
+              "id_player": "61092",
+              "action": "update",
+              "bid": 5912200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 61092,
+              "id_market": 19968726028,
+              "action": "update",
+              "bid": 5912200,
+              "price": 5884000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -26966125,
+                "future": -32878325,
+                "maxDebt": 31357425
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T14:21:53.301360+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 9062000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10224000,
+            "status": "listed"
+          },
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5912200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "61092",
+          "name": "T. Buchanan",
+          "amount": 5912200,
+          "market_value": 5884000.0,
+          "buy_price": 5912200,
+          "threshold": 6089566,
+          "status": "recomendada",
+          "why": "Puja 5.91M € (sube 94,000 € hoy, +30% (28,200 €)). La máquina puede llegar a 6.18M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 315,
-      "won": 186,
+      "bids": 313,
+      "won": 184,
       "lost": 36,
       "lists": 9,
       "accepts": 8,
@@ -26547,7 +26702,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 42
+          "count": 40
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -26564,10 +26719,10 @@
       ]
     },
     "d14": {
-      "bids": 508,
+      "bids": 510,
       "won": 291,
       "lost": 42,
-      "lists": 23,
+      "lists": 19,
       "accepts": 17,
       "profit": 7358030,
       "short_offers": 12,
@@ -26595,5 +26750,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T12:27:44.489771+00:00"
+  "updated_at": "2026-11-30T14:21:53.301360+00:00"
 }
