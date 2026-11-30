@@ -11964,21 +11964,57 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-11-30T00:24:08.701147+00:00",
+      "league": "premier-league-d3g10-0556",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 21,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "1779",
+            "name": "E. Martínez",
+            "position": "GK",
+            "team": "Chelsea",
+            "team_id": "54",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1779.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/54.png",
+            "buy_price": 10285700,
+            "market_value": 10263000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15735",
+          "name": "Y. Tielemans",
+          "amount": 15201200,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 313,
+      "bids": 310,
       "won": 21,
       "lost": 100,
-      "lists": 42,
+      "lists": 40,
       "accepts": 1,
       "profit": 577750,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "sin caja",
-          "count": 183
+          "count": 179
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -11986,7 +12022,7 @@
         },
         {
           "why": "espera compra→venta",
-          "count": 30
+          "count": 28
         },
         {
           "why": "dejaría el saldo en negativo al inicio de la jornada",
@@ -11994,12 +12030,12 @@
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 12
+          "count": 13
         }
       ]
     },
     "d14": {
-      "bids": 587,
+      "bids": 588,
       "won": 45,
       "lost": 165,
       "lists": 123,
@@ -12030,5 +12066,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T23:03:33.381601+00:00"
+  "updated_at": "2026-11-30T00:24:08.701147+00:00"
 }

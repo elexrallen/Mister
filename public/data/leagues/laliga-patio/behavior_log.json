@@ -25020,12 +25020,75 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-11-30T00:20:22.289846+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 22,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "33053",
+            "name": "A. de la Fuente 💥",
+            "position": "DF",
+            "team": "Levante",
+            "team_id": "12",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
+            "buy_price": 9368200,
+            "market_value": 9421000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836173",
+            "name": "F. Correia",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836173.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 8041500,
+            "market_value": 8013000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 8999000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10192000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 353,
-      "won": 222,
+      "bids": 347,
+      "won": 216,
       "lost": 37,
       "lists": 11,
       "accepts": 7,
@@ -25082,5 +25145,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T22:59:17.030466+00:00"
+  "updated_at": "2026-11-30T00:20:22.289846+00:00"
 }
