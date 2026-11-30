@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:22:10.022921+00:00",
+  "generated_at": "2026-11-30T12:27:44.377174+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 62.24,
+      "xpts_starters": 62.0,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 65.16,
+      "xpts_starters": 64.92,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -1166,7 +1166,7 @@
     "n_free": 221,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 9.631204645277778
+    "hours_to_jornada": 7.538473034444444
   },
   "finance": {
     "ok": false,
@@ -1709,6 +1709,23 @@
         "cash_lag_hours": 24.0
       },
       {
+        "player_id": "51135",
+        "name": "P. Barrios",
+        "position": "MF",
+        "ep_score": 8.4,
+        "xpts": 0.1,
+        "price": 12881000.0,
+        "delta_5d": 0.0058,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~12,881,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 12881000.0,
+        "expected_proceeds": 12881000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
         "player_id": "17453",
         "name": "F. De Jong 💥",
         "position": "MF",
@@ -1805,23 +1822,6 @@
         "why": "Fuera del 15 al KO · lista a ~9,516,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 9516000.0,
         "expected_proceeds": 9516000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
-        "player_id": "51135",
-        "name": "P. Barrios",
-        "position": "MF",
-        "ep_score": 44.7,
-        "xpts": 4.8,
-        "price": 12881000.0,
-        "delta_5d": 0.0058,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~12,881,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 12881000.0,
-        "expected_proceeds": 12881000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
