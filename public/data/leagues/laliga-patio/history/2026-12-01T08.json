@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "captured_at": "2026-12-01T08:20:40.396504+00:00",
+  "captured_at": "2026-12-01T08:49:09.156427+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "laliga-patio",
   "jornada": 14,
@@ -5965,10 +5965,10 @@
         "name": "Y. Fofana"
       },
       {
-        "player_id": "12900",
+        "player_id": "51135",
         "action": "sell",
-        "price": 16751000.0,
-        "name": "V. Júnior 💥"
+        "price": 12962000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "11186",
@@ -6061,6 +6061,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "partial",
-    "pipeline_seconds": 250.7
+    "pipeline_seconds": 212.0
   }
 }
