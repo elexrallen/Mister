@@ -28454,11 +28454,252 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-01T00:20:09.815445+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 9062000,
+            "status": "listed"
+          },
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5912200,
+            "market_value": 5884000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10224000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836165",
+            "name": "R. Revivo",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5405100,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8875100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "24",
+          "name": "U. López",
+          "amount": 8875100,
+          "market_value": 8849000.0,
+          "buy_price": 8875100,
+          "threshold": 9141353,
+          "status": "ejecutada",
+          "why": "Puja 8.88M € (sube 87,000 € hoy, +30% (26,100 €)). La máquina puede llegar a 9.29M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 19972917604,
+              "id_player": "24",
+              "action": "update",
+              "bid": 8875100
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 24,
+              "id_market": 19972917604,
+              "action": "update",
+              "bid": 8875100,
+              "price": 8849000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -32878325,
+                "future": -41753425,
+                "maxDebt": 23953325
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836165",
+          "name": "R. Revivo",
+          "amount": 5405100,
+          "market_value": 5397000.0,
+          "buy_price": 5405100,
+          "threshold": 5567253,
+          "status": "recomendada",
+          "why": "Puja 5.41M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 5.67M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T00:21:54.737906+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "3728",
+            "name": "M. Roca",
+            "position": "MF",
+            "team": "Betis",
+            "team_id": "4",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
+            "buy_price": 8929100,
+            "market_value": 9062000,
+            "status": "listed"
+          },
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5912200,
+            "market_value": 5884000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10224000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836165",
+            "name": "R. Revivo",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5405100,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8875100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "24",
+          "name": "U. López",
+          "amount": 8875100,
+          "market_value": 8849000.0,
+          "buy_price": 8875100,
+          "threshold": 9141353,
+          "status": "recomendada",
+          "why": "Puja 8.88M € (sube 87,000 € hoy, +30% (26,100 €)). La máquina puede llegar a 9.29M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836165",
+          "name": "R. Revivo",
+          "amount": 5405100,
+          "market_value": 5397000.0,
+          "buy_price": 5405100,
+          "threshold": 5567253,
+          "status": "recomendada",
+          "why": "Puja 5.41M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 5.67M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 346,
+      "bids": 352,
       "won": 197,
       "lost": 36,
       "lists": 9,
@@ -28468,7 +28709,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 49
+          "count": 51
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -28489,7 +28730,7 @@
       ]
     },
     "d14": {
-      "bids": 534,
+      "bids": 540,
       "won": 295,
       "lost": 42,
       "lists": 20,
@@ -28499,7 +28740,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 123
+          "count": 125
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -28520,5 +28761,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T23:47:27.183048+00:00"
+  "updated_at": "2026-12-01T00:21:54.737906+00:00"
 }
