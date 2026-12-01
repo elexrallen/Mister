@@ -29455,6 +29455,57 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-01T05:08:51.726518+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5912200,
+            "market_value": 5974000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López 💥",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8875100,
+            "market_value": 8932000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10259000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -29521,5 +29572,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T04:22:15.386671+00:00"
+  "updated_at": "2026-12-01T05:08:51.726518+00:00"
 }
