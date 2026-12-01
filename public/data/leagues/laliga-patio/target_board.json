@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:16:48.019132+00:00",
+  "generated_at": "2026-12-01T12:20:49.555112+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1166,7 +1166,7 @@
     "n_free": 217,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 30.725636508611114
+    "hours_to_jornada": 29.658458380833334
   },
   "finance": {
     "ok": false,
@@ -1692,23 +1692,6 @@
     "buy": [],
     "sell": [
       {
-        "player_id": "51135",
-        "name": "P. Barrios 💥",
-        "position": "MF",
-        "ep_score": 8.4,
-        "xpts": 0.1,
-        "price": 12962000.0,
-        "delta_5d": 0.0063,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~12,962,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 12962000.0,
-        "expected_proceeds": 12962000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "17453",
         "name": "F. De Jong 💥",
         "position": "MF",
@@ -1811,6 +1794,23 @@
         "cash_lag_hours": 24.0
       },
       {
+        "player_id": "51135",
+        "name": "P. Barrios 💥",
+        "position": "MF",
+        "ep_score": 43.3,
+        "xpts": 4.07,
+        "price": 12962000.0,
+        "delta_5d": 0.0063,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~12,962,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 12962000.0,
+        "expected_proceeds": 12962000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
         "player_id": "1762",
         "name": "Á. Berenguer",
         "position": "MF",
@@ -1852,7 +1852,7 @@
     "xpts_starters": 65.02,
     "xpts_total": 74.77,
     "xpts_ceiling": 77.89,
-    "xpts_yours": 54.87,
+    "xpts_yours": 56.48,
     "cost_sum": 186957000.0,
     "net_buys": 0.0,
     "slots_filled": 15,
