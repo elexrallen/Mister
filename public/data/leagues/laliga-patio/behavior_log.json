@@ -29710,6 +29710,57 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-01T09:40:46.420858+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5912200,
+            "market_value": 5974000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López 💥",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8875100,
+            "market_value": 8932000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10259000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -29745,13 +29796,13 @@
       ]
     },
     "d14": {
-      "bids": 539,
-      "won": 309,
+      "bids": 535,
+      "won": 305,
       "lost": 38,
       "lists": 21,
-      "accepts": 16,
-      "profit": 6910510,
-      "short_offers": 8,
+      "accepts": 15,
+      "profit": 6484370,
+      "short_offers": 4,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -29771,10 +29822,10 @@
         },
         {
           "why": "sin plaza",
-          "count": 2
+          "count": 1
         }
       ]
     }
   },
-  "updated_at": "2026-12-01T08:49:08.918354+00:00"
+  "updated_at": "2026-12-01T09:40:46.420858+00:00"
 }
