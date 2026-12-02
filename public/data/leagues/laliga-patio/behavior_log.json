@@ -31095,12 +31095,43 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-02T08:20:56.008020+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 2,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 5396900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "6044",
+          "name": "E. Ünal",
+          "amount": 4979300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 380,
-      "won": 194,
+      "bids": 381,
+      "won": 193,
       "lost": 36,
       "lists": 10,
       "accepts": 7,
@@ -31117,7 +31148,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 40
+          "count": 42
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -31130,7 +31161,7 @@
       ]
     },
     "d14": {
-      "bids": 557,
+      "bids": 559,
       "won": 289,
       "lost": 38,
       "lists": 19,
@@ -31148,7 +31179,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 40
+          "count": 42
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -31161,5 +31192,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T06:20:46.794040+00:00"
+  "updated_at": "2026-12-02T08:20:56.008020+00:00"
 }
