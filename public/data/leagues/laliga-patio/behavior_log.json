@@ -31312,16 +31312,39 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-02T16:30:10.165448+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 1,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20141",
+          "name": "G. Valera",
+          "amount": 8871400,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 387,
-      "won": 187,
+      "bids": 386,
+      "won": 185,
       "lost": 36,
-      "lists": 10,
-      "accepts": 7,
-      "profit": 3236720,
+      "lists": 9,
+      "accepts": 6,
+      "profit": 2705000,
       "short_offers": 4,
       "top_skips": [
         {
@@ -31334,7 +31357,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 54
+          "count": 55
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -31365,11 +31388,11 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 54
+          "count": 55
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 9
+          "count": 8
         },
         {
           "why": "sin plaza",
@@ -31378,5 +31401,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T15:22:56.073488+00:00"
+  "updated_at": "2026-12-02T16:30:10.165448+00:00"
 }
