@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "captured_at": "2026-12-02T22:12:14.679367+00:00",
+  "captured_at": "2026-12-02T22:21:49.641824+00:00",
   "cycle_hour_utc": 22,
   "league_slug": "laliga-patio",
   "jornada": 23,
@@ -5909,10 +5909,10 @@
         "name": "F. De Jong 💥"
       },
       {
-        "player_id": "68497",
+        "player_id": "4947927",
         "action": "sell",
-        "price": 779000.0,
-        "name": "S. Boselli"
+        "price": 9818000.0,
+        "name": "Y. Fofana"
       },
       {
         "player_id": "431",
@@ -5993,6 +5993,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "partial",
-    "pipeline_seconds": 104.7
+    "pipeline_seconds": 99.5
   }
 }
