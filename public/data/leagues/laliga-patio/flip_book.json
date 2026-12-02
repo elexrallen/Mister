@@ -121,8 +121,9 @@
       "name": "U. López 💥",
       "buy_price": 8875100,
       "opened_at": "2026-12-01T04:20:25.913873+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-02T04:21:53.285553+00:00"
     },
     "4836165": {
       "player_id": "4836165",
@@ -174,16 +175,18 @@
       "name": "Á. Berenguer",
       "buy_price": 10199500,
       "opened_at": "2026-11-29T16:20:33.755054+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-02T04:21:53.285553+00:00"
     },
     "61092": {
       "player_id": "61092",
       "name": "T. Buchanan 💥",
       "buy_price": 5912200,
       "opened_at": "2026-11-30T16:20:02.313738+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-02T04:21:53.285553+00:00"
     }
   },
   "watches": {},

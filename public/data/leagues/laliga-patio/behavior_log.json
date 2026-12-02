@@ -30815,17 +30815,235 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-02T04:20:10.751117+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "61092",
+            "name": "T. Buchanan 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5912200,
+            "market_value": 6068000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López 💥",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8875100,
+            "market_value": 9038000,
+            "status": "listed"
+          },
+          {
+            "player_id": "1762",
+            "name": "Á. Berenguer",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10199500,
+            "market_value": 10308000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "accept_offer",
+          "player_id": "1762",
+          "name": "Á. Berenguer",
+          "amount": 9848640,
+          "market_value": 10308000,
+          "buy_price": 10199500,
+          "threshold": 10411080,
+          "status": "ejecutada",
+          "why": "Oferta 9.85M € se acepta para no llegar en negativo al pitido.",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "851753581",
+              "type": "accept",
+              "amount": 9848640
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 19984461855,
+              "id_player": 1762,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -18820925,
+                "future": -18820925,
+                "maxDebt": 45029325
+              }
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "61092",
+          "name": "T. Buchanan 💥",
+          "amount": 6212960,
+          "market_value": 6068000,
+          "buy_price": 5912200,
+          "threshold": 6128680,
+          "status": "ejecutada",
+          "why": "Oferta 6.21M € llega al +1% del valor de mercado (6.07M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "851753587",
+              "type": "accept",
+              "amount": 6212960
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 19984461861,
+              "id_player": 61092,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -12607965,
+                "future": -12607965,
+                "maxDebt": 49725285
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 300760
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "24",
+          "name": "U. López 💥",
+          "amount": 8753360,
+          "market_value": 9038000,
+          "buy_price": 8875100,
+          "threshold": 9128380,
+          "status": "ejecutada",
+          "why": "Oferta 8.75M € se acepta para no llegar en negativo al pitido.",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "851753589",
+              "type": "accept",
+              "amount": 8753360
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 19984461863,
+              "id_player": 24,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -3854605,
+                "future": -3854605,
+                "maxDebt": 56219145
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 5396900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "6044",
+          "name": "E. Ünal",
+          "amount": 4979300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02T04:21:53.285553+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 2,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 5396900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "6044",
+          "name": "E. Ünal",
+          "amount": 4979300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 377,
-      "won": 199,
+      "bids": 379,
+      "won": 197,
       "lost": 36,
       "lists": 10,
-      "accepts": 6,
-      "profit": 2935960,
-      "short_offers": 2,
+      "accepts": 7,
+      "profit": 3236720,
+      "short_offers": 4,
       "top_skips": [
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -30837,7 +31055,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 32
+          "count": 36
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -30850,13 +31068,13 @@
       ]
     },
     "d14": {
-      "bids": 549,
+      "bids": 553,
       "won": 289,
       "lost": 38,
       "lists": 19,
-      "accepts": 13,
-      "profit": 5790930,
-      "short_offers": 4,
+      "accepts": 14,
+      "profit": 6091690,
+      "short_offers": 6,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -30868,7 +31086,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 32
+          "count": 36
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -30881,5 +31099,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T03:39:12.936305+00:00"
+  "updated_at": "2026-12-02T04:21:53.285553+00:00"
 }
