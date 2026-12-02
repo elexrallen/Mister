@@ -31335,12 +31335,35 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-02T17:57:03.040389+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 1,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20141",
+          "name": "G. Valera",
+          "amount": 8871400,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 386,
-      "won": 185,
+      "bids": 378,
+      "won": 179,
       "lost": 36,
       "lists": 9,
       "accepts": 6,
@@ -31352,12 +31375,12 @@
           "count": 58
         },
         {
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 55
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "count": 56
         },
         {
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 55
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
+          "count": 52
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -31370,7 +31393,7 @@
       ]
     },
     "d14": {
-      "bids": 569,
+      "bids": 568,
       "won": 289,
       "lost": 38,
       "lists": 17,
@@ -31388,11 +31411,11 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 55
+          "count": 56
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 8
+          "count": 6
         },
         {
           "why": "sin plaza",
@@ -31401,5 +31424,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T16:30:10.165448+00:00"
+  "updated_at": "2026-12-02T17:57:03.040389+00:00"
 }
