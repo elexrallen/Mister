@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "captured_at": "2026-12-02T06:14:48.313793+00:00",
+  "captured_at": "2026-12-02T06:20:47.085200+00:00",
   "cycle_hour_utc": 6,
   "league_slug": "laliga-patio",
   "jornada": 23,
@@ -5753,16 +5753,16 @@
         "name": "Victor Chust"
       },
       {
-        "player_id": "12900",
-        "action": "sell",
-        "price": 16765000.0,
-        "name": "V. Júnior"
-      },
-      {
         "player_id": "18186",
         "action": "sell",
         "price": 5290000.0,
         "name": "J. Koundé"
+      },
+      {
+        "player_id": "12900",
+        "action": "sell",
+        "price": 16765000.0,
+        "name": "V. Júnior"
       },
       {
         "player_id": "68497",
@@ -5843,6 +5843,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "partial",
-    "pipeline_seconds": 225.9
+    "pipeline_seconds": 261.7
   }
 }
