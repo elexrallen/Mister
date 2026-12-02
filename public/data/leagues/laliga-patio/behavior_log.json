@@ -31572,12 +31572,119 @@
           "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-02T22:10:26.318715+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "20141",
+            "name": "G. Valera",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8871400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20141",
+          "name": "G. Valera",
+          "amount": 8871400,
+          "market_value": 8836000.0,
+          "buy_price": 8871400,
+          "threshold": 9137542,
+          "status": "ejecutada",
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 19995739583,
+              "id_player": "20141",
+              "action": "update",
+              "bid": 8871400
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 20141,
+              "id_market": 19995739583,
+              "action": "update",
+              "bid": 8871400,
+              "price": 8836000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 2902145,
+                "future": -5969255,
+                "maxDebt": 52467995
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02T22:12:14.433456+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "20141",
+            "name": "G. Valera",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8871400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20141",
+          "name": "G. Valera",
+          "amount": 8871400,
+          "market_value": 8836000.0,
+          "buy_price": 8871400,
+          "threshold": 9137542,
+          "status": "recomendada",
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 370,
-      "won": 171,
+      "bids": 369,
+      "won": 169,
       "lost": 36,
       "lists": 9,
       "accepts": 6,
@@ -31594,7 +31701,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 48
+          "count": 47
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -31607,7 +31714,7 @@
       ]
     },
     "d14": {
-      "bids": 572,
+      "bids": 574,
       "won": 289,
       "lost": 38,
       "lists": 17,
@@ -31638,5 +31745,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T20:29:03.048693+00:00"
+  "updated_at": "2026-12-02T22:12:14.433456+00:00"
 }
