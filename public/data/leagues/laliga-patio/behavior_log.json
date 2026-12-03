@@ -32146,11 +32146,55 @@
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T10:20:46.977170+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "20141",
+            "name": "G. Valera",
+            "position": "MF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/20141.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 8871400,
+            "market_value": 8934000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "27333",
+          "name": "E. García",
+          "amount": 12893100,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 7148500,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 347,
+      "bids": 349,
       "won": 161,
       "lost": 36,
       "lists": 7,
@@ -32172,7 +32216,7 @@
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
-          "count": 6
+          "count": 8
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -32181,7 +32225,7 @@
       ]
     },
     "d14": {
-      "bids": 584,
+      "bids": 586,
       "won": 303,
       "lost": 38,
       "lists": 17,
@@ -32203,7 +32247,7 @@
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
-          "count": 6
+          "count": 8
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -32212,5 +32256,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T08:21:19.180851+00:00"
+  "updated_at": "2026-12-03T10:20:46.977170+00:00"
 }
