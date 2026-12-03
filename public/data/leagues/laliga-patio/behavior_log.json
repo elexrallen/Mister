@@ -32653,11 +32653,50 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T21:53:33.829605+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 3,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "1713",
+          "name": "F. Lejeune",
+          "amount": 7443900,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6258900,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "40147",
+          "name": "A. Rüdiger",
+          "amount": 4090500,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 363,
+      "bids": 366,
       "won": 161,
       "lost": 38,
       "lists": 7,
@@ -32667,7 +32706,7 @@
       "top_skips": [
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 62
+          "count": 65
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -32688,7 +32727,7 @@
       ]
     },
     "d14": {
-      "bids": 605,
+      "bids": 607,
       "won": 303,
       "lost": 47,
       "lists": 17,
@@ -32698,11 +32737,11 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 120
+          "count": 119
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 76
+          "count": 79
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -32719,5 +32758,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T20:50:01.855591+00:00"
+  "updated_at": "2026-12-03T21:53:33.829605+00:00"
 }
