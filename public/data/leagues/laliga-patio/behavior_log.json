@@ -31332,7 +31332,8 @@
           "name": "G. Valera",
           "amount": 8871400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -31355,7 +31356,8 @@
           "name": "G. Valera",
           "amount": 8871400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -31423,7 +31425,8 @@
                 "maxDebt": 52467995
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -31462,7 +31465,8 @@
           "buy_price": 8871400,
           "threshold": 9137542,
           "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -31530,7 +31534,8 @@
                 "maxDebt": 52467995
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -31569,7 +31574,8 @@
           "buy_price": 8871400,
           "threshold": 9137542,
           "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -31637,7 +31643,8 @@
                 "maxDebt": 52467995
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -31676,7 +31683,8 @@
           "buy_price": 8871400,
           "threshold": 9137542,
           "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -31744,7 +31752,8 @@
                 "maxDebt": 52467995
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -31783,7 +31792,8 @@
           "buy_price": 8871400,
           "threshold": 9137542,
           "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -31851,7 +31861,8 @@
                 "maxDebt": 52467995
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -31890,7 +31901,8 @@
           "buy_price": 8871400,
           "threshold": 9137542,
           "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -31958,7 +31970,8 @@
                 "maxDebt": 52467995
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -31997,15 +32010,60 @@
           "buy_price": 8871400,
           "threshold": 9137542,
           "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €."
+          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
+          "result": "ganada"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T04:26:39.883656+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "20141",
+            "name": "G. Valera",
+            "position": "MF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/20141.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 8871400,
+            "market_value": 8934000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "27333",
+          "name": "E. García",
+          "amount": 12893100,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 7148500,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
         }
       ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 351,
-      "won": 153,
+      "bids": 344,
+      "won": 161,
       "lost": 36,
       "lists": 9,
       "accepts": 6,
@@ -32022,21 +32080,21 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 39
+          "count": 36
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
           "count": 3
         },
         {
-          "why": "sin plaza",
-          "count": 1
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "count": 2
         }
       ]
     },
     "d14": {
-      "bids": 579,
-      "won": 289,
+      "bids": 580,
+      "won": 303,
       "lost": 38,
       "lists": 17,
       "accepts": 14,
@@ -32057,14 +32115,14 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 5
+          "count": 4
         },
         {
-          "why": "sin plaza",
-          "count": 1
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "count": 2
         }
       ]
     }
   },
-  "updated_at": "2026-12-03T02:22:13.052192+00:00"
+  "updated_at": "2026-12-03T04:26:39.883656+00:00"
 }
