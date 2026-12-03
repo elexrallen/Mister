@@ -193,8 +193,9 @@
       "name": "G. Valera",
       "buy_price": 8871400,
       "opened_at": "2026-12-03T04:26:39.883656+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-03T16:55:13.130139+00:00"
     }
   },
   "watches": {},

@@ -32047,7 +32047,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32091,7 +32092,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32135,7 +32137,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32179,7 +32182,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32223,7 +32227,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32267,7 +32272,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32311,7 +32317,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32355,7 +32362,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32399,7 +32407,8 @@
           "name": "E. García",
           "amount": 12893100,
           "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32410,21 +32419,60 @@
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T16:55:13.130139+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 3,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "1713",
+          "name": "F. Lejeune",
+          "amount": 7443900,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6258900,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "40147",
+          "name": "A. Rüdiger",
+          "amount": 4090500,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 359,
+      "bids": 358,
       "won": 161,
-      "lost": 36,
+      "lost": 43,
       "lists": 7,
       "accepts": 4,
       "profit": 1746350,
-      "short_offers": 4,
+      "short_offers": 3,
       "top_skips": [
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 58
+          "count": 57
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -32445,21 +32493,21 @@
       ]
     },
     "d14": {
-      "bids": 592,
+      "bids": 593,
       "won": 303,
-      "lost": 38,
+      "lost": 47,
       "lists": 17,
-      "accepts": 14,
-      "profit": 6091690,
+      "accepts": 13,
+      "profit": 5695640,
       "short_offers": 6,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 125
+          "count": 123
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 58
+          "count": 61
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -32476,5 +32524,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T15:25:14.346657+00:00"
+  "updated_at": "2026-12-03T16:55:13.130139+00:00"
 }
