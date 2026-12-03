@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "captured_at": "2026-12-03T10:20:47.243687+00:00",
+  "captured_at": "2026-12-03T10:45:23.596205+00:00",
   "cycle_hour_utc": 10,
   "league_slug": "laliga-patio",
   "jornada": 23,
@@ -5922,22 +5922,22 @@
         "name": "Y. Fofana"
       },
       {
+        "player_id": "18186",
+        "action": "sell",
+        "price": 5341000.0,
+        "name": "J. Koundé"
+      },
+      {
         "player_id": "17453",
         "action": "sell",
         "price": 6862000.0,
         "name": "F. De Jong 💥"
       },
       {
-        "player_id": "431",
+        "player_id": "51135",
         "action": "sell",
-        "price": 9710000.0,
-        "name": "J. Cancelo"
-      },
-      {
-        "player_id": "70255",
-        "action": "sell",
-        "price": 1316000.0,
-        "name": "I. Luque 💥"
+        "price": 13108000.0,
+        "name": "P. Barrios 💥"
       },
       {
         "player_id": "65727",
@@ -6012,6 +6012,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "partial",
-    "pipeline_seconds": 253.3
+    "pipeline_seconds": 227.5
   }
 }
