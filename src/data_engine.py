@@ -117,6 +117,7 @@ from squad_analyzer import (
     is_clear_overstock_upgrade,
     market_value_justification,
     merge_structural_into_diagnosis,
+    refresh_squad_health,
     structural_market_boost,
     upgrade_worth_buy,
 )
@@ -1604,12 +1605,12 @@ def build_squad_notes(
             ntype="health",
             priority=prio,
             title=f"Salud de plantilla: {sc}/100",
-            reason=tone + ". Revisa líneas, TOP y banquillo abajo.",
+            reason=tone + ". Desglose por once, cobertura y estructura en Plantilla.",
         )
 
-    # TOP / estrellas
+    # TOP / estrellas: solo al armar la plantilla; en temporada manda el rendimiento.
     top = finance.get("top_check") or {}
-    if top:
+    if top and str(diag.get("points_phase") or "") == "preseason":
         st = top.get("status") or ("ok" if top.get("ok") else "warning")
         prio = "Alta" if st == "critical" else ("Media" if st == "warning" else "Baja")
         msg = top.get("message") or "Revisa el bloque de estrellas TOP."
@@ -3766,6 +3767,12 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         squad,
         formation=me.get("formation"),
         recommended_xi=recommended_xi,
+    )
+    # La nota de salud mide el once real contra el ideal de la jornada.
+    refresh_squad_health(
+        diagnostico_plantilla,
+        recommended_xi=recommended_xi,
+        target_xi=gw_target_xi,
     )
     diagnosis = merge_structural_into_diagnosis(diagnosis, diagnostico_plantilla)
     bootstrap_xi = resolve_bootstrap_xi(

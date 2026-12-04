@@ -890,6 +890,7 @@ def apply_xi_slot_needs(
             info["xi_slot_message"] = need.get("reason")
         lineas[pos] = info
     diagnostico["lineas"] = lineas
+    refresh_squad_health(diagnostico)
     return diagnostico
 
 
@@ -1302,7 +1303,10 @@ def _analyze_finance(
     denom = max(v_top + v_mid + v_bench, 1.0)
 
     top_msg = (
-        f"{len(top_players)} estrellas FF concentran el {top_share * 100:.0f}% del valor de plantilla."
+        (
+            f"{len(top_players)} {'estrella FF concentra' if len(top_players) == 1 else 'estrellas FF concentran'} "
+            f"el {top_share * 100:.0f}% del valor de plantilla."
+        )
         if top_players
         else "Sin estrellas TOP por producción FF (ni fallback de mercado)."
     )
@@ -1802,22 +1806,205 @@ def _analyze_patches(squad: list[dict[str, Any]]) -> tuple[dict[str, Any], list[
     )
 
 
+# Pesos de la nota de salud (suman 100).
+HEALTH_XI_MAX = 50
+HEALTH_COVERAGE_MAX = 30
+HEALTH_STRUCTURE_MAX = 20
+# Ratio xPts once propio / once ideal de todo el pool que vale 0 y el máximo.
+# El ideal del pool es inalcanzable (mejor jugador de cada hueco de toda la
+# liga), así que estar al 90% ya es un once de élite.
+HEALTH_XI_RATIO_FLOOR = 0.5
+HEALTH_XI_RATIO_FULL = 0.9
+HEALTH_RISK_SLOT_PENALTY = 4
+HEALTH_LINE_POINTS = {"ok": 1.0, "thin": 2 / 3, "critical": 0.0}
+
+
+def _xi_xpts(xi: dict[str, Any] | None) -> float | None:
+    if not isinstance(xi, dict):
+        return None
+    summary = xi.get("summary") or {}
+    val = summary.get("xpts_total")
+    if val is None:
+        return None
+    try:
+        return float(val)
+    except (TypeError, ValueError):
+        return None
+
+
+def _xi_count(xi: dict[str, Any] | None) -> tuple[int, int]:
+    summary = (xi or {}).get("summary") or {}
+    try:
+        n = int(summary.get("xi_count") or len((xi or {}).get("xi") or []))
+    except (TypeError, ValueError):
+        n = 0
+    try:
+        tgt = int(summary.get("xi_target") or 11)
+    except (TypeError, ValueError):
+        tgt = 11
+    return n, max(tgt, 1)
+
+
+def _line_coverage(info: dict[str, Any]) -> str:
+    cov = info.get("coverage")
+    if cov in HEALTH_LINE_POINTS:
+        return cov
+    st = info.get("status") or "ok"
+    return "critical" if st == "critical" else ("thin" if st == "warning" else "ok")
+
+
 def _salud_score(
     finance: dict[str, Any],
     lineas: dict[str, Any],
     parches: dict[str, Any],
-) -> int:
-    score = 100
-    weights = {"ok": 0, "warning": -12, "critical": -22, "alert": -18}
-    tc = finance.get("top_check") or {}
-    score += weights.get(tc.get("status", "ok"), -10)
+    *,
+    xi_health: dict[str, Any] | None = None,
+    points_phase: str = "active",
+) -> tuple[int, list[dict[str, Any]]]:
+    """
+    Nota 0..100 de lo que la plantilla rinde y aguanta, con su desglose.
+
+    - Once (50): xPts de tu once frente al once ideal del pool, menos ceros en
+      riesgo. Sin datos de jornada cuenta solo lo completo que está.
+    - Cobertura (30): titulares y alternativas por línea.
+    - Estructura (20): banquillo con valor parado, parches y, solo en
+      pretemporada, el reparto de estrellas (en temporada lo dicta el rendimiento).
+    """
+    labels = {"GK": "POR", "DF": "DEF", "MF": "MED", "FW": "DEL"}
+    xh = xi_health or {}
+
+    # --- Once ---
+    mine = xh.get("xi_xpts")
+    target = xh.get("target_xpts")
+    n, tgt = xh.get("xi_count") or 0, xh.get("xi_target") or 11
+    risk = int(xh.get("risk_slots") or 0)
+    if mine is not None and target:
+        ratio = max(0.0, float(mine) / float(target))
+        frac = (ratio - HEALTH_XI_RATIO_FLOOR) / (HEALTH_XI_RATIO_FULL - HEALTH_XI_RATIO_FLOOR)
+        xi_pts = HEALTH_XI_MAX * max(0.0, min(1.0, frac))
+        xi_why = f"{float(mine):.1f} xPts, {ratio * 100:.0f}% del once ideal de la liga"
+    elif n:
+        xi_pts = HEALTH_XI_MAX * min(1.0, n / tgt)
+        xi_why = f"Once {n}/{tgt}"
+    else:
+        xi_pts = HEALTH_XI_MAX * 0.6
+        xi_why = "Sin datos de jornada"
+    if n and n < tgt and mine is not None:
+        xi_pts *= n / tgt
+        xi_why += f" · once {n}/{tgt}"
+    if risk:
+        xi_pts -= HEALTH_RISK_SLOT_PENALTY * risk
+        xi_why += f" · {risk} {'cero' if risk == 1 else 'ceros'} en riesgo"
+    xi_pts = max(0.0, xi_pts)
+
+    # --- Cobertura ---
+    per_line = HEALTH_COVERAGE_MAX / 4
+    cov_pts = 0.0
+    weak: list[str] = []
+    for pos in ("GK", "DF", "MF", "FW"):
+        cov = _line_coverage(lineas.get(pos) or {})
+        cov_pts += per_line * HEALTH_LINE_POINTS[cov]
+        if cov != "ok":
+            weak.append(f"{labels[pos]} {'justa' if cov == 'thin' else 'crítica'}")
+    cov_why = ", ".join(weak) if weak else "Todas las líneas con titular y recambio"
+
+    # --- Estructura ---
+    st_pts = float(HEALTH_STRUCTURE_MAX)
+    st_bits: list[str] = []
     bi = finance.get("bench_inflated") or {}
     if not bi.get("ok", True):
-        score -= 15
-    for pos in ("GK", "DF", "MF", "FW"):
-        score += weights.get((lineas.get(pos) or {}).get("status", "ok"), -10)
-    score += weights.get(parches.get("status", "ok"), -10)
-    return max(0, min(100, score))
+        st_pts -= 8
+        st_bits.append("valor parado en el banquillo")
+    pst = parches.get("status", "ok")
+    if pst == "critical":
+        st_pts -= 6
+        st_bits.append("sin parches baratos")
+    elif pst == "warning":
+        st_pts -= 3
+        st_bits.append("pocos parches")
+    if points_phase == "preseason":
+        tst = (finance.get("top_check") or {}).get("status", "ok")
+        if tst == "critical":
+            st_pts -= 8
+            st_bits.append("faltan estrellas")
+        elif tst == "warning":
+            st_pts -= 4
+            st_bits.append("estrellas desequilibradas")
+    st_pts = max(0.0, st_pts)
+    st_why = ", ".join(st_bits).capitalize() if st_bits else "Sin valor parado y con parches"
+
+    breakdown = [
+        {"key": "xi", "label": "Once", "score": round(xi_pts), "max": HEALTH_XI_MAX, "why": xi_why},
+        {"key": "coverage", "label": "Cobertura", "score": round(cov_pts), "max": HEALTH_COVERAGE_MAX, "why": cov_why},
+        {"key": "structure", "label": "Estructura", "score": round(st_pts), "max": HEALTH_STRUCTURE_MAX, "why": st_why},
+    ]
+    total = int(round(xi_pts + cov_pts + st_pts))
+    return max(0, min(100, total)), breakdown
+
+
+def _reconcile_tips(diag: dict[str, Any]) -> None:
+    """
+    Un acierto de línea no convive con una carencia de la misma línea:
+    si hay sugerencia/alerta en una posición, o la línea no está OK, se
+    quita su consejo `ok` («Portería cubierta» junto a «Falta alternativa»).
+    """
+    tips = list(diag.get("consejos") or [])
+    lineas = diag.get("lineas") or {}
+    flagged = {
+        t.get("position")
+        for t in tips
+        if t.get("position") and t.get("level") in ("suggestion", "alert")
+    }
+    for pos, info in lineas.items():
+        if _line_coverage(info or {}) != "ok":
+            flagged.add(pos)
+    tips = [
+        t for t in tips
+        if not (t.get("level") == "ok" and t.get("position") and t.get("position") in flagged)
+    ]
+    order = {"alert": 0, "suggestion": 1, "ok": 2}
+    tips.sort(key=lambda x: order.get(x.get("level"), 9))
+    diag["consejos"] = tips
+
+
+def refresh_squad_health(
+    diag: dict[str, Any],
+    *,
+    recommended_xi: dict[str, Any] | None = None,
+    target_xi: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """
+    Recalcula `salud_score` y `salud_breakdown` con el estado actual del
+    diagnóstico. Con onces, guarda sus xPts en `xi_health` para que llamadas
+    posteriores (p. ej. tras `apply_xi_slot_needs`) los reutilicen.
+    """
+    xh = dict(diag.get("xi_health") or {})
+    if recommended_xi:
+        n, tgt = _xi_count(recommended_xi)
+        summary = recommended_xi.get("summary") or {}
+        xh.update(
+            {
+                "xi_xpts": _xi_xpts(recommended_xi),
+                "xi_count": n,
+                "xi_target": tgt,
+                "risk_slots": int(summary.get("risk_slots") or 0),
+            }
+        )
+    if target_xi:
+        xh["target_xpts"] = _xi_xpts(target_xi)
+    if xh:
+        diag["xi_health"] = xh
+    score, breakdown = _salud_score(
+        diag.get("financiero") or {},
+        diag.get("lineas") or {},
+        diag.get("parches") or {},
+        xi_health=xh,
+        points_phase=str(diag.get("points_phase") or "active"),
+    )
+    diag["salud_score"] = score
+    diag["salud_breakdown"] = breakdown
+    _reconcile_tips(diag)
+    return diag
 
 
 # ---------------------------------------------------------------------------
@@ -1833,6 +2020,7 @@ def analyze_squad(
     market_universe: list[dict[str, Any]] | None = None,
     formation: str | None = None,
     recommended_xi: dict[str, Any] | None = None,
+    target_xi: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """
     Auditoría táctica + financiera completa.
@@ -1899,7 +2087,9 @@ def analyze_squad(
                 tc["message"] + " (rango sano: 3–4 TOP por producción FF ≈ 50–60% del valor).",
             ),
         )
-    elif tc["status"] != "ok":
+    elif points_phase == "preseason":
+        # En temporada el reparto de estrellas no es una carencia: lo juzga
+        # el rendimiento (once y cobertura). Solo se aconseja al armar.
         top_n = int(tc.get("count") or 0)
         if top_n <= 0:
             title = "Faltan estrellas TOP"
@@ -1947,7 +2137,7 @@ def analyze_squad(
         "parches": parches,
         "consejos": tips,
         "structural_needs": needs,
-        "salud_score": _salud_score(finance, lineas, parches),
+        "salud_score": None,
         "points_phase": points_phase,
         "ideal_squad": dict(IDEAL_SQUAD),
         "starters_target": dict(STARTERS_TARGET),
@@ -1964,6 +2154,7 @@ def analyze_squad(
         formation=formation,
         recommended_xi=recommended_xi,
     )
+    refresh_squad_health(out, recommended_xi=recommended_xi, target_xi=target_xi)
     return out
 
 
