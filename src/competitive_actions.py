@@ -2747,6 +2747,14 @@ def season_buy_adjust(item: dict[str, Any]) -> int:
     ):
         bonus += int(round(20 * w_deny))
         item["season_adjust"] = "deny_threats"
+    w_depth = season_weight("clause_depth")
+    if (
+        w_depth > 0
+        and pos in (ctx.get("depth_need_positions") or set())
+        and is_xi_quality_starter(item)
+    ):
+        bonus += int(round(25 * w_depth))
+        item["season_adjust"] = "clause_depth"
     return bonus
 
 

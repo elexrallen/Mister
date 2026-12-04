@@ -252,3 +252,91 @@ def compute_season_mode(
         "series": {"jornadas": labels, "me": acc_me, "second": acc_second},
         "weights": weights,
     }
+
+
+LINE_NAME = {"GK": "portería", "DF": "defensa", "MF": "medio", "FW": "delantera"}
+
+
+def _money_m(value: float) -> str:
+    return f"{value / 1_000_000:.1f} M".replace(".", ",")
+
+
+def clause_exposure(
+    squad: list[dict[str, Any]] | None,
+    threats: list[dict[str, Any]] | None,
+    xi_ids: set[str] | None,
+    clause_rules: dict[str, Any] | None,
+) -> list[dict[str, Any]]:
+    """
+    Jugadores propios que una amenaza puede clausular hoy (cláusula conocida,
+    sin escudo, ≤ su techo de puja estimado). El usuario no usa créditos: la
+    defensa es tener un titular de recambio en la línea, no blindar.
+    """
+    rules = clause_rules or {}
+    if not rules.get("enabled") or rules.get("block"):
+        return []
+    from competitive_actions import is_xi_quality_starter
+
+    xi = {str(i) for i in xi_ids or set()}
+    players = [p for p in squad or [] if isinstance(p, dict)]
+    out: list[dict[str, Any]] = []
+    for p in players:
+        clause = _num(p.get("clause"))
+        if not p.get("clause_known") or clause is None or clause <= 0:
+            continue
+        ext = p.get("external") if isinstance(p.get("external"), dict) else {}
+        if p.get("shielded") or p.get("shield") or ext.get("shield"):
+            continue
+        who = [
+            str(t.get("name") or t.get("uc"))
+            for t in threats or []
+            if isinstance(t, dict) and (_num(t.get("bid_cap_est")) or 0) >= clause
+        ]
+        if not who:
+            continue
+        pid = str(p.get("id") or "")
+        pos = str(p.get("position") or "").upper()
+        backup = any(
+            str(q.get("id")) != pid
+            and str(q.get("position") or "").upper() == pos
+            and str(q.get("id")) not in xi
+            and is_xi_quality_starter(q)
+            for q in players
+        )
+        out.append({
+            "player_id": pid,
+            "name": p.get("name"),
+            "position": pos,
+            "clause": int(clause),
+            "xpts": _num(p.get("xpts")),
+            "threats": who,
+            "line_left_without_starter": pid in xi and not backup,
+        })
+    out.sort(key=lambda x: -(x["xpts"] or 0.0))
+    return out
+
+
+def clause_exposure_note(exposure: list[dict[str, Any]] | None) -> dict[str, Any] | None:
+    """Nota de plantilla (squad_notes) para los expuestos. Nunca sugiere blindar."""
+    if not exposure:
+        return None
+    bits = []
+    for x in exposure[:3]:
+        line = LINE_NAME.get(x.get("position") or "", "esa línea")
+        tail = (
+            f" Ten un titular de recambio en {line}."
+            if x.get("line_left_without_starter")
+            else f" Tienes recambio titular en {line}."
+        )
+        bits.append(
+            f"{x.get('name')}: {', '.join(x.get('threats') or [])} puede pagar su cláusula "
+            f"({_money_m(float(x.get('clause') or 0))}).{tail}"
+        )
+    return {
+        "type": "season_clause",
+        "priority": "Alta" if any(x.get("line_left_without_starter") for x in exposure) else "Media",
+        "title": "Cláusulas a tiro de tus perseguidores",
+        "reason": " ".join(bits),
+        "suggested_action": None,
+        "related_player_ids": [x["player_id"] for x in exposure[:3]],
+    }

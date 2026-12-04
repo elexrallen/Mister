@@ -2616,6 +2616,25 @@ def fetch_live_league(community_id: str | int | None = None) -> dict[str, Any] |
                 p["clause"] = hit.get("clause")
                 p["clause_known"] = True
 
+    # Cláusula propia (modo temporada: quién puede robarte a quién). Fail-soft.
+    no_clause = [p for p in squad if not p.get("clause_known")]
+    if no_clause:
+        try:
+            own, _ = enrich_players_with_clauses(no_clause, max_lookups=min(25, len(no_clause)))
+            by_id = {str(x.get("id")): x for x in own}
+            for p in squad:
+                hit = by_id.get(str(p.get("id")))
+                if not hit:
+                    continue
+                if hit.get("clause_known"):
+                    p["clause"] = hit.get("clause")
+                    p["clause_known"] = True
+                if hit.get("shield") is not None:
+                    p["shield"] = hit.get("shield")
+                    p["shielded"] = bool(hit.get("shielded"))
+        except Exception as exc:  # noqa: BLE001
+            log.warning("Cláusulas propias: %s", exc)
+
     if not squad and not market:
         log.warning("HTML sin jugadores parseables")
         return None

@@ -135,6 +135,81 @@ def test_deny_off_when_chasing() -> None:
     assert priority_score_buy(item) == base and "season_adjust" not in item
 
 
+RULES = {"enabled": True, "block": False}
+THREATS = [{"uc": "fr", "name": "Francisco", "bid_cap_est": 38_000_000},
+           {"uc": "jo", "name": "J*****", "bid_cap_est": 70_000_000, "position_gaps": []}]
+
+
+def _own(pid: str, pos: str, clause: int, xpts: float, **extra) -> dict:
+    p = {"id": pid, "name": pid, "position": pos, "clause": clause, "clause_known": True,
+         "xpts": xpts, "xpts_p_play": 0.9, "gw_lineup_prob": 90}
+    p.update(extra)
+    return p
+
+
+def test_exposed_when_clause_below_threat_cap() -> None:
+    from season_mode import clause_exposure
+
+    squad = [_own("mbappe", "FW", 30_000_000, 6.0), _own("pedri", "MF", 45_000_000, 6.2),
+             _own("cheap", "DF", 90_000_000, 3.0)]
+    out = clause_exposure(squad, THREATS[:1], {"mbappe", "pedri"}, RULES)
+    assert [x["player_id"] for x in out] == ["mbappe"], out
+    assert out[0]["threats"] == ["Francisco"] and out[0]["line_left_without_starter"] is True
+
+
+def test_shielded_or_unknown_not_exposed() -> None:
+    from season_mode import clause_exposure
+
+    squad = [_own("a", "FW", 1_000_000, 5.0, shield="2026-12-20"),
+             _own("b", "FW", 1_000_000, 5.0, clause_known=False)]
+    assert clause_exposure(squad, THREATS, {"a", "b"}, RULES) == []
+    assert clause_exposure([_own("c", "FW", 1, 5.0)], THREATS, set(), {"enabled": False}) == []
+
+
+def test_hidden_squad_threat_counts() -> None:
+    from season_mode import clause_exposure
+
+    out = clause_exposure([_own("x", "MF", 60_000_000, 5.0)], THREATS, {"x"}, RULES)
+    assert out and out[0]["threats"] == ["J*****"]
+
+
+def test_backup_starter_means_line_covered() -> None:
+    from season_mode import clause_exposure
+
+    squad = [_own("mbappe", "FW", 30_000_000, 6.0), _own("bench_fw", "FW", 90_000_000, 4.0)]
+    out = clause_exposure(squad, THREATS[:1], {"mbappe"}, RULES)
+    assert out[0]["line_left_without_starter"] is False
+
+
+def test_depth_need_bonus() -> None:
+    from competitive_actions import set_depth_need_positions
+
+    starter = {"player_id": "d1", "position": "FW", "budget_fit": "comfortable",
+               "xpts_p_play": 0.9, "gw_lineup_prob": 90}
+    set_season_stance(None)
+    base = priority_score_buy(dict(starter))
+    set_season_stance(PROTECT)
+    set_depth_need_positions({"FW"})
+    item = dict(starter)
+    assert priority_score_buy(item) == base + 25 and item["season_adjust"] == "clause_depth"
+    bench = {**starter, "xpts_p_play": 0.2, "gw_lineup_prob": 20}
+    set_season_stance(None)
+    base_b = priority_score_buy(dict(bench))
+    set_season_stance(PROTECT)
+    set_depth_need_positions({"FW"})
+    assert priority_score_buy(dict(bench)) == base_b  # no titular: no tapa nada
+
+
+def test_note_never_mentions_blindar() -> None:
+    from season_mode import clause_exposure, clause_exposure_note
+
+    out = clause_exposure([_own("mbappe", "FW", 30_000_000, 6.0)], THREATS[:1], {"mbappe"}, RULES)
+    note = clause_exposure_note(out)
+    assert note["priority"] == "Alta" and note["type"] == "season_clause"
+    assert "blind" not in note["reason"].lower() and "Francisco" in note["reason"]
+    assert clause_exposure_note([]) is None
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

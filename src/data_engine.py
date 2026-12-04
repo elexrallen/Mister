@@ -87,6 +87,7 @@ from competitive_actions import (
     sells_settle_before_deadline,
     sells_settle_before_d1,
     set_matchday_phase,
+    set_depth_need_positions,
     set_season_stance,
     solvency_strict_window,
     tag_rival_market_listings,
@@ -125,7 +126,7 @@ from market_cycle import (
 from cycle_plan import attach_value_trends, build_cycle_plan, squad_value_summary
 import season_ledger
 from league_rules import economy_from_ledger
-from season_mode import KNOBS as SEASON_KNOBS, compute_season_mode
+from season_mode import KNOBS as SEASON_KNOBS, clause_exposure, clause_exposure_note, compute_season_mode
 
 logging.basicConfig(
     level=logging.INFO,
@@ -2941,6 +2942,35 @@ def build_season_mode(
         }
 
 
+def attach_clause_exposure(
+    season_mode: dict[str, Any],
+    squad: list[dict[str, Any]],
+    recommended_xi: dict[str, Any] | None,
+    league_rules: dict[str, Any] | None,
+) -> None:
+    """Expuestos a cláusula → season_mode y líneas que piden recambio. Nunca lanza."""
+    try:
+        if season_mode.get("status") not in ("ok", "thin"):
+            return
+        xi_ids = {
+            str(r.get("player_id"))
+            for r in ((recommended_xi or {}).get("xi") or [])
+            if isinstance(r, dict) and r.get("player_id")
+        }
+        rules = league_rules if isinstance(league_rules, dict) else {}
+        clause_rules = rules.get("clause_rules") if isinstance(rules.get("clause_rules"), dict) else {
+            "enabled": bool(rules.get("clauses")),
+            "block": bool(rules.get("clauses_block")),
+        }
+        exposure = clause_exposure(squad, season_mode.get("threats") or [], xi_ids, clause_rules)
+        season_mode["clause_exposure"] = exposure
+        set_depth_need_positions(
+            {x["position"] for x in exposure if x.get("line_left_without_starter")}
+        )
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Exposición a cláusula falló: %s", exc)
+
+
 def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
     t0 = datetime.now(timezone.utc)
     league_cfg = dict(league_cfg or config.get_league())
@@ -3718,6 +3748,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         )
     # Con los objetivos de los rivales ya calculados, el enfoque sabe qué negarles
     set_season_stance(season_mode, rival_upgrades=rival_upgrades if isinstance(rival_upgrades, list) else None)
+    attach_clause_exposure(season_mode, squad, recommended_xi, league_rules)
 
     owned = set(league.get("owned_across_league") or [])
     owned.update(p["id"] for p in squad)
@@ -4170,6 +4201,9 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
     )
     recommendations = playbook_to_recommendations(playbook)
     squad_notes = build_squad_notes(me, diagnosis, diagnostico_plantilla)
+    season_note = clause_exposure_note(season_mode.get("clause_exposure"))
+    if season_note:
+        squad_notes = [season_note] + list(squad_notes or [])
     log.info(
         "Playbook [%s]: fase=%s (%s) tareas=%s",
         slug,
