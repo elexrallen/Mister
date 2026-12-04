@@ -1578,6 +1578,10 @@ def build_recommended_gw_xi(
                 -float(x["gw"] or x["lp"] or 0),
             )
         )
+    w_rel = season_weight("xi_reliability")
+    if w_rel > 0:
+        for pos in by_pos:
+            by_pos[pos] = reliability_reorder(by_pos[pos], margin_xpts=0.5 * w_rel)
 
     picked_ids: set[str] = set()
     xi: list[dict[str, Any]] = []
@@ -2545,6 +2549,94 @@ CLOSING_PHASES = ("confirmacion", "visperas", "dia_partido")
 def set_matchday_phase(phase: str | None) -> None:
     global _MATCHDAY_PHASE
     _MATCHDAY_PHASE = str(phase or "ventana_compra")
+
+
+_SEASON_CTX: dict[str, Any] = {}
+
+
+def set_season_stance(
+    season_mode: dict[str, Any] | None,
+    *,
+    rival_upgrades: list[dict[str, Any]] | None = None,
+) -> None:
+    """
+    Enfoque de temporada (season_mode.py) para los ajustes del motor.
+    None o sin pesos → todos los ajustes apagados (comportamiento de siempre).
+    """
+    global _SEASON_CTX
+    sm = season_mode if isinstance(season_mode, dict) else {}
+    weights = sm.get("weights") if isinstance(sm.get("weights"), dict) else {}
+    threats = [t for t in sm.get("threats") or [] if isinstance(t, dict)]
+    gaps: set[str] = set()
+    for t in threats:
+        gaps.update(str(g).upper() for g in t.get("position_gaps") or [])
+    targets = {
+        str(u.get("player_id") or u.get("id"))
+        for u in rival_upgrades or []
+        if isinstance(u, dict)
+        and (u.get("player_id") or u.get("id"))
+        and str(u.get("position") or "").upper() in gaps
+    }
+    _SEASON_CTX = {
+        "stance": sm.get("stance"),
+        "weights": {str(k): float(v or 0) for k, v in weights.items()},
+        "threats": threats,
+        "threat_gap_positions": gaps,
+        "threat_target_ids": targets,
+        "depth_need_positions": set(),
+    }
+
+
+def season_weight(knob: str) -> float:
+    return float((_SEASON_CTX.get("weights") or {}).get(knob) or 0.0)
+
+
+def season_context() -> dict[str, Any]:
+    return _SEASON_CTX
+
+
+def set_depth_need_positions(positions: set[str] | None) -> None:
+    _SEASON_CTX["depth_need_positions"] = {str(p).upper() for p in positions or []}
+
+
+def reliability_reorder(
+    rows: list[dict[str, Any]],
+    *,
+    margin_xpts: float,
+) -> list[dict[str, Any]]:
+    """
+    Con ventaja que proteger: entre candidatos del mismo tramo a ≤margin xPts
+    del mejor, gana el de mayor suelo (xpts_floor) y luego más prob. de jugar.
+    Nunca elige por fiabilidad a quien no es titular (signal != start).
+    """
+
+    def _f(row: dict[str, Any], key: str) -> float:
+        try:
+            return float((row.get("player") or {}).get(key) or 0.0)
+        except (TypeError, ValueError):
+            return 0.0
+
+    remaining = list(rows)
+    out: list[dict[str, Any]] = []
+    while remaining:
+        head = remaining[0]
+        head_tier = is_xi_quality_starter(head.get("player"))
+        group = [head]
+        if head.get("signal") == "start":
+            top = _f(head, "xpts")
+            group = [
+                row
+                for row in remaining
+                if row.get("signal") == "start"
+                and is_xi_quality_starter(row.get("player")) == head_tier
+                and _f(row, "xpts") >= top - margin_xpts - 1e-9
+            ]
+        best = max(group, key=lambda row: (_f(row, "xpts_floor"), float(row.get("play") or 0.0)))
+        if best is not head and isinstance(best.get("player"), dict):
+            best["player"]["season_adjust"] = "xi_reliability"
+        out.append(best)
+        remaining.remove(best)
+    return out
 
 
 def is_closing_phase() -> bool:

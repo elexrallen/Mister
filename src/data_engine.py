@@ -87,6 +87,7 @@ from competitive_actions import (
     sells_settle_before_deadline,
     sells_settle_before_d1,
     set_matchday_phase,
+    set_season_stance,
     solvency_strict_window,
     tag_rival_market_listings,
     trade_asset_score,
@@ -3120,6 +3121,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         str(live_meta.get("id_uc") or (league.get("me") or {}).get("team_id") or ""),
         league_rules.get("economy") if isinstance(league_rules.get("economy"), dict) else None,
     )
+    set_season_stance(season_mode)
     league_cfg = merge_rules_into_league_cfg(league_cfg, league_rules)
     market_mode = config.league_market_mode(league_cfg)
     fixed_market = market_mode == "fixed"
@@ -3714,6 +3716,8 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
             league_rules=league_rules,
             gameweek_live=bool((matchday_early or {}).get("is_live")),
         )
+    # Con los objetivos de los rivales ya calculados, el enfoque sabe qué negarles
+    set_season_stance(season_mode, rival_upgrades=rival_upgrades if isinstance(rival_upgrades, list) else None)
 
     owned = set(league.get("owned_across_league") or [])
     owned.update(p["id"] for p in squad)

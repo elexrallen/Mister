@@ -1,0 +1,100 @@
+"""Regresión: ajustes del motor según el enfoque de temporada."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from competitive_actions import (  # noqa: E402
+    build_recommended_gw_xi,
+    reliability_reorder,
+    season_weight,
+    set_season_stance,
+)
+
+PROTECT = {"status": "ok", "stance": "proteger",
+           "weights": {"xi_reliability": 1.0, "deny_threats": 1.0,
+                       "clause_depth": 1.0, "churn_brake": 1.0},
+           "threats": [{"uc": "fr", "name": "Francisco", "bid_cap_est": 38_000_000,
+                        "position_gaps": ["GK", "DF"]}]}
+CONSOLIDATE = {**PROTECT, "stance": "consolidar",
+               "weights": {k: 0.5 for k in PROTECT["weights"]}}
+CHASE = {**PROTECT, "stance": "remontar",
+         "weights": {"xi_reliability": 0.0, "deny_threats": 0.0,
+                     "clause_depth": 1.0, "churn_brake": 1.0}}
+
+
+def r(pid: str, xpts: float, floor: float, *, signal: str = "start", play: float = 90.0) -> dict:
+    return {"player": {"id": pid, "xpts": xpts, "xpts_floor": floor, "xpts_p_play": play / 100,
+                       "gw_lineup_prob": play},
+            "score": xpts * 12, "play": play, "signal": signal}
+
+
+def _sq(pid: str, pos: str, xpts: float, floor: float, p_play: float = 0.9) -> dict:
+    return {"id": pid, "name": pid, "position": pos, "team": "T", "xpts": xpts,
+            "xpts_floor": floor, "xpts_p_play": p_play, "gw_lineup_prob": p_play * 100}
+
+
+def _squad() -> list[dict]:
+    sq = [_sq("gk1", "GK", 5.0, 3.0)]
+    sq += [_sq(f"df{i}", "DF", 4.0, 3.0) for i in range(1, 5)]
+    sq += [_sq(f"mf{i}", "MF", 5.0, 3.5) for i in range(1, 4)]
+    sq += [_sq("fw1", "FW", 7.0, 5.0), _sq("fw2", "FW", 6.0, 4.0),
+           _sq("fwA", "FW", 5.0, 1.5), _sq("fwB", "FW", 4.7, 4.2)]
+    return sq
+
+
+def _ids(out: dict) -> set[str]:
+    return {str(x["player_id"]) for x in out["xi"]}
+
+
+def test_reliability_prefers_floor_within_margin() -> None:
+    rows = [r("A", 6.0, 2.0), r("B", 5.7, 4.5), r("C", 4.0, 4.0)]
+    out = reliability_reorder(rows, margin_xpts=0.5)
+    assert [x["player"]["id"] for x in out] == ["B", "A", "C"]
+    assert out[0]["player"]["season_adjust"] == "xi_reliability"
+
+
+def test_reliability_never_picks_sit() -> None:
+    rows = [r("A", 6.0, 2.0), r("B", 5.9, 5.0, signal="sit", play=20)]
+    assert reliability_reorder(rows, margin_xpts=0.5)[0]["player"]["id"] == "A"
+
+
+def test_weight_zero_keeps_current_xi() -> None:
+    set_season_stance(CHASE)
+    a = build_recommended_gw_xi(_squad(), formation="4-3-3")
+    set_season_stance(None)
+    b = build_recommended_gw_xi(_squad(), formation="4-3-3")
+    assert _ids(a) == _ids(b)
+    assert "fwA" in _ids(b) and "fwB" not in _ids(b)
+
+
+def test_protect_swaps_to_reliable_forward() -> None:
+    set_season_stance(PROTECT)
+    try:
+        out = build_recommended_gw_xi(_squad(), formation="4-3-3")
+    finally:
+        set_season_stance(None)
+    assert "fwB" in _ids(out) and "fwA" not in _ids(out), _ids(out)
+
+
+def test_consolidate_uses_half_margin() -> None:
+    # 5.0 vs 4.7 = 0.3 > 0.25: en consolidar no cambia
+    set_season_stance(CONSOLIDATE)
+    try:
+        out = build_recommended_gw_xi(_squad(), formation="4-3-3")
+        assert season_weight("xi_reliability") == 0.5
+    finally:
+        set_season_stance(None)
+    assert "fwA" in _ids(out), _ids(out)
+
+
+if __name__ == "__main__":
+    for name, fn in list(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            fn()
+            set_season_stance(None)
+    print("OK")
