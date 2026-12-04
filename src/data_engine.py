@@ -58,6 +58,7 @@ from scrapers.ff_points import THIN_APPS, resolve_avg_scale, scale_threshold
 from scrapers.http_util import rate_limit_report, reset_rate_limits
 from competitive_actions import (
     annotate_market_budget_risk,
+    target_tier_from_budget_fit,
     build_gw_xi_advice,
     build_offer_actions,
     build_rival_upgrade_targets,
@@ -2004,7 +2005,7 @@ def build_action_plan(
         )
         bf = str(fin.get("budget_fit") or o.get("budget_fit") or "blocked")
         debt_risk = bool(fin.get("debt_risk") or o.get("debt_risk"))
-        solvency_blocked = bool(fin.get("solvency_blocked") or o.get("solvency_blocked"))
+        solvency_blocked = bool(fin.get("solvency_blocked"))
         residual_tight = cost > residual_cap + 1
         ceiling_txt = float(fin.get("bid_cap") or max_debt or 0)
 
@@ -2535,7 +2536,7 @@ def build_action_plan(
             "value_note": o.get("value_note"),
             "ff_prior_avg": o.get("ff_prior_avg") or (o.get("external") or {}).get("ff_prior_avg"),
             "ff_prior_apps": o.get("ff_prior_apps") or (o.get("external") or {}).get("ff_prior_apps"),
-            "target_tier": o.get("target_tier"),
+            "target_tier": target_tier_from_budget_fit(bf),
             "is_board_objective": is_objective,
             "is_primary_target": is_primary_obj,
             "is_key_market": is_key,
