@@ -1,0 +1,324 @@
+{
+ "version": 1,
+ "community_id": "2500716",
+ "updated_at": "2026-12-04T14:16:46.121964+00:00",
+ "managers": {
+  "15399113": {
+   "name": "Francisco"
+  },
+  "15399168": {
+   "name": "Emilio"
+  },
+  "15399131": {
+   "name": "Abel"
+  },
+  "15399715": {
+   "name": "Jponce13"
+  },
+  "15399759": {
+   "name": "Adriano de Dios Muñoz"
+  },
+  "15399697": {
+   "name": "PaitoPau"
+  },
+  "15402265": {
+   "name": "Ruben"
+  },
+  "15556877": {
+   "name": "Armando Jurado"
+  },
+  "15399848": {
+   "name": "Manuel"
+  }
+ },
+ "gameweeks": {
+  "4064": {
+   "jornada": 23,
+   "closed_at": "2026-12-03T10:52:26",
+   "card_created": "2026-12-03T10:52:26",
+   "source": "feed",
+   "rows": {
+    "15399113": {
+     "points": 41,
+     "rank": 1,
+     "team_value": 135005000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399168": {
+     "points": 41,
+     "rank": 2,
+     "team_value": 166827000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399131": {
+     "points": 13,
+     "rank": 3,
+     "team_value": 83660000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399715": {
+     "points": 11,
+     "rank": 4,
+     "team_value": 53806000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399759": {
+     "points": 8,
+     "rank": 5,
+     "team_value": 66899000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399697": {
+     "points": 8,
+     "rank": 6,
+     "team_value": 66944000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15402265": {
+     "points": 6,
+     "rank": 7,
+     "team_value": 101376000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15556877": {
+     "points": 3,
+     "rank": 8,
+     "team_value": 38757000,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399848": {
+     "points": 3,
+     "rank": 9,
+     "team_value": 89027000,
+     "payment": 0,
+     "pool_amount": 0
+    }
+   }
+  },
+  "4055": {
+   "jornada": 14,
+   "closed_at": "2026-12-01T10:58:03",
+   "card_created": "2026-12-01T10:58:03",
+   "source": "feed",
+   "rows": {
+    "15399168": {
+     "points": 73,
+     "rank": 1,
+     "team_value": 164624000,
+     "payment": 2250000,
+     "pool_amount": 1500000
+    },
+    "15399113": {
+     "points": 65,
+     "rank": 2,
+     "team_value": 126754000,
+     "payment": 2250000,
+     "pool_amount": 1200000
+    },
+    "15402265": {
+     "points": 56,
+     "rank": 3,
+     "team_value": 97945000,
+     "payment": 2200000,
+     "pool_amount": 1800000
+    },
+    "15399131": {
+     "points": 55,
+     "rank": 4,
+     "team_value": 72827000,
+     "payment": 3100000,
+     "pool_amount": 1500000
+    },
+    "15399697": {
+     "points": 50,
+     "rank": 5,
+     "team_value": 72008000,
+     "payment": 2650000,
+     "pool_amount": 0
+    },
+    "15399759": {
+     "points": 44,
+     "rank": 6,
+     "team_value": 65740000,
+     "payment": 2950000,
+     "pool_amount": 0
+    },
+    "15399848": {
+     "points": 34,
+     "rank": 7,
+     "team_value": 88171000,
+     "payment": 2600000,
+     "pool_amount": 0
+    },
+    "15556877": {
+     "points": 26,
+     "rank": 8,
+     "team_value": 38482000,
+     "payment": 2800000,
+     "pool_amount": 0
+    },
+    "15399715": {
+     "points": 20,
+     "rank": 9,
+     "team_value": 55798000,
+     "payment": 3000000,
+     "pool_amount": 0
+    }
+   }
+  },
+  "4054": {
+   "jornada": 13,
+   "closed_at": "2026-11-24T10:56:21",
+   "card_created": "2026-11-24T10:56:21",
+   "source": "feed",
+   "rows": {
+    "15399168": {
+     "points": 76,
+     "rank": 1,
+     "team_value": 152891000,
+     "payment": 2300000,
+     "pool_amount": 900000
+    },
+    "15399759": {
+     "points": 52,
+     "rank": 2,
+     "team_value": 65530000,
+     "payment": 2500000,
+     "pool_amount": 0
+    },
+    "15399697": {
+     "points": 47,
+     "rank": 3,
+     "team_value": 70639000,
+     "payment": 2300000,
+     "pool_amount": 0
+    },
+    "15402265": {
+     "points": 43,
+     "rank": 4,
+     "team_value": 113845000,
+     "payment": 2200000,
+     "pool_amount": 0
+    },
+    "15399848": {
+     "points": 42,
+     "rank": 5,
+     "team_value": 86080000,
+     "payment": 2300000,
+     "pool_amount": 1200000
+    },
+    "15399113": {
+     "points": 42,
+     "rank": 6,
+     "team_value": 123761000,
+     "payment": 2000000,
+     "pool_amount": 900000
+    },
+    "15399715": {
+     "points": 35,
+     "rank": 7,
+     "team_value": 58214000,
+     "payment": 3050000,
+     "pool_amount": 0
+    },
+    "15399131": {
+     "points": 29,
+     "rank": 8,
+     "team_value": 84743000,
+     "payment": 3250000,
+     "pool_amount": 1500000
+    },
+    "15556877": {
+     "points": 0,
+     "rank": 9,
+     "team_value": 49333000,
+     "payment": 0,
+     "pool_amount": 0
+    }
+   }
+  },
+  "4053": {
+   "jornada": 12,
+   "closed_at": "2026-11-09T10:56:20",
+   "card_created": "2026-11-09T10:56:20",
+   "source": "feed",
+   "rows": {
+    "15402265": {
+     "points": 67,
+     "rank": 1,
+     "team_value": 102236000,
+     "payment": 2300000,
+     "pool_amount": 0
+    },
+    "15399848": {
+     "points": 65,
+     "rank": 2,
+     "team_value": 60677000,
+     "payment": 1850000,
+     "pool_amount": 0
+    },
+    "15399113": {
+     "points": 60,
+     "rank": 3,
+     "team_value": 104090000,
+     "payment": 2700000,
+     "pool_amount": 1800000
+    },
+    "15399168": {
+     "points": 60,
+     "rank": 4,
+     "team_value": 148650000,
+     "payment": 1800000,
+     "pool_amount": 2100000
+    },
+    "15399131": {
+     "points": 42,
+     "rank": 5,
+     "team_value": 73120000,
+     "payment": 2200000,
+     "pool_amount": 1200000
+    },
+    "15399697": {
+     "points": 37,
+     "rank": 6,
+     "team_value": 70316000,
+     "payment": 2500000,
+     "pool_amount": 0
+    },
+    "15399759": {
+     "points": 32,
+     "rank": 7,
+     "team_value": 76301000,
+     "payment": 2600000,
+     "pool_amount": 0
+    },
+    "15399715": {
+     "points": 19,
+     "rank": 8,
+     "team_value": 61015000,
+     "payment": 2800000,
+     "pool_amount": 0
+    },
+    "15556877": {
+     "points": 0,
+     "rank": 9,
+     "team_value": 47345000,
+     "payment": 0,
+     "pool_amount": 0
+    }
+   }
+  }
+ },
+ "backfill": {
+  "oldest_jornada": 12,
+  "complete": false
+ }
+}
