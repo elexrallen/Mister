@@ -203,7 +203,8 @@ def _prize_cash_parts(prizes: Any) -> tuple[float, dict[str, float]]:
         return 0.0, {}
     parts: dict[str, float] = {}
     total = 0.0
-    for key in ("points", "goals", "best_xi", "fixed"):
+    # best_xi no es un ingreso seguro: solo lo cobra quien entra en el mejor once.
+    for key in ("points", "goals", "fixed"):
         try:
             val = float(prizes.get(key) or 0)
         except (TypeError, ValueError):
@@ -211,7 +212,65 @@ def _prize_cash_parts(prizes: Any) -> tuple[float, dict[str, float]]:
         if val > 0:
             parts[key] = val
             total += val
+    positions = prizes.get("positions")
+    if isinstance(positions, dict):
+        vals: list[float] = []
+        for raw in positions.values():
+            try:
+                v = float(raw or 0)
+            except (TypeError, ValueError):
+                continue
+            if v > 0:
+                vals.append(v)
+        if vals:
+            avg = sum(vals) / len(vals)
+            parts["positions_avg"] = avg
+            total += avg
     return total, parts
+
+
+def economy_from_ledger(
+    economy: dict[str, Any] | None,
+    ledger: dict[str, Any] | None,
+    my_uc: str | None,
+    *,
+    last_n: int = 5,
+    min_n: int = 3,
+) -> dict[str, Any]:
+    """
+    Ingreso esperado por jornada desde lo cobrado de verdad (premio + porra)
+    en las últimas `last_n` jornadas del historial. Sin muestra suficiente
+    devuelve la economía tal cual.
+    """
+    out = dict(economy or {})
+    if not isinstance(ledger, dict) or not my_uc:
+        return out
+    from season_ledger import closed_jornadas
+
+    per_uc: dict[str, list[float]] = {}
+    for gw in closed_jornadas(ledger):
+        if gw.get("source") != "feed":
+            continue
+        for uc, row in (gw.get("rows") or {}).items():
+            if not isinstance(row, dict) or row.get("payment") is None:
+                continue
+            per_uc.setdefault(str(uc), []).append(
+                float(row.get("payment") or 0) + float(row.get("pool_amount") or 0)
+            )
+    mine = per_uc.get(str(my_uc)) or []
+    if len(mine) < min_n:
+        return out
+    recent = mine[-last_n:]
+    out["expected_gw_cash"] = int(round(sum(recent) / len(recent)))
+    out["source"] = "ledger_real"
+    out["confidence"] = "high"
+    out["ledger_sample"] = len(recent)
+    out["expected_gw_cash_by_uc"] = {
+        uc: int(round(sum(v[-last_n:]) / len(v[-last_n:])))
+        for uc, v in per_uc.items()
+        if len(v) >= min_n
+    }
+    return out
 
 
 def resolve_economy(
@@ -272,7 +331,8 @@ def resolve_economy(
     expected = 0.0
     if gw_cash_bonus and prize_cash > 0:
         expected = prize_cash
-        confidence = "medium"
+        # El reparto por puesto es una media, no lo que te toca: estimación floja.
+        confidence = "low" if "positions_avg" in prize_parts else "medium"
     elif gw_cash_bonus:
         expected = 0.0
         confidence = "low"

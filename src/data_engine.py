@@ -123,6 +123,7 @@ from market_cycle import (
 )
 from cycle_plan import attach_value_trends, build_cycle_plan, squad_value_summary
 import season_ledger
+from league_rules import economy_from_ledger
 
 logging.basicConfig(
     level=logging.INFO,
@@ -3082,6 +3083,11 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         external_key=external_key,
         fg_cfg=live_meta.get("fg_cfg_rules") if isinstance(live_meta.get("fg_cfg_rules"), dict) else None,
     )
+    if isinstance(league_rules.get("economy"), dict):
+        # Premios: lo cobrado de verdad manda sobre la fórmula de normas
+        league_rules["economy"] = economy_from_ledger(
+            league_rules["economy"], season_led, str(live_meta.get("id_uc") or "")
+        )
     league_cfg = merge_rules_into_league_cfg(league_cfg, league_rules)
     market_mode = config.league_market_mode(league_cfg)
     fixed_market = market_mode == "fixed"
