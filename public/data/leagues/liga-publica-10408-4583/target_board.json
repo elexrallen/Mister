@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:33:04.766396+00:00",
+  "generated_at": "2026-12-04T19:13:45.072286+00:00",
   "league_slug": "liga-publica-10408-4583",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1105,10 +1105,10 @@
     "max_debt": 16185500.0,
     "bid_cap": 16185500.0,
     "max_squad": 25,
-    "n_free": 415,
+    "n_free": 407,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 17.9487409825
+    "hours_to_jornada": 17.270889531111113
   },
   "finance": {
     "ok": true,

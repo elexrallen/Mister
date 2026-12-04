@@ -33346,11 +33346,34 @@
           "why": "modo proteger: sin reventa nueva"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T19:12:13.983462+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 1,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 8205800,
+          "status": "descartada",
+          "why": "modo proteger: sin reventa nueva"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 370,
+      "bids": 371,
       "won": 156,
       "lost": 26,
       "lists": 7,
@@ -33376,12 +33399,12 @@
         },
         {
           "why": "modo proteger: sin reventa nueva",
-          "count": 9
+          "count": 10
         }
       ]
     },
     "d14": {
-      "bids": 636,
+      "bids": 637,
       "won": 302,
       "lost": 47,
       "lists": 17,
@@ -33407,10 +33430,10 @@
         },
         {
           "why": "modo proteger: sin reventa nueva",
-          "count": 9
+          "count": 10
         }
       ]
     }
   },
-  "updated_at": "2026-12-04T18:30:25.837039+00:00"
+  "updated_at": "2026-12-04T19:12:13.983462+00:00"
 }
