@@ -1408,8 +1408,44 @@ def test_allow_new_false_opens_nothing() -> None:
     _assert(why == ["modo proteger: sin reventa nueva"], plan["flip_skipped"])
 
 
+def test_frozen_player_on_sale_is_withdrawn() -> None:
+    """Caso real (Liga del patio, 4-dic): De Jong, Koundé y R. Hernández,
+    congelados, quedaron en venta. La reventa los retira y no toca sus ofertas."""
+    book = fresh_book()
+    book["active"] = True
+    book["frozen_ids"] = ["1", "2"]
+    squad = [
+        # Sin marca en la fila: el listado solo consta en sales_state, como en producción.
+        _player("1", name="Koundé", vm=5.4 * M, ask=5.4 * M),
+        _player("2", name="Quieto", vm=3 * M, ask=3 * M),
+    ]
+    plan, book = build_flip_cycle(
+        book=book,
+        enabled=True,
+        squad=squad,
+        market=[],
+        sales_state={
+            "listed_ids": ["1"],
+            "pending_offers": [
+                {"player_id": "1", "name": "Koundé", "amount": 5.5 * M, "status": "pending"}
+            ],
+        },
+        me={"balance": 10 * M},
+        league_rules=_rules(),
+        now=NOW,
+    )
+    kinds = [(m["player_id"], m["kind"]) for m in plan["moves"]]
+    _assert(kinds == [("1", "unlist")], kinds)
+    withdrawn = plan["moves"][0]
+    _assert(withdrawn.get("flip_play") is True and withdrawn.get("amount") is None, withdrawn)
+    _assert("congelad" in (withdrawn.get("why") or "").lower(), withdrawn)
+    _assert(book["frozen_ids"] == ["1", "2"], book["frozen_ids"])
+    _assert("1" not in book["manual_ids"], book["manual_ids"])
+
+
 def main() -> None:
     test_allow_new_false_opens_nothing()
+    test_frozen_player_on_sale_is_withdrawn()
     test_daily_change_is_euros()
     test_bid_premium_and_margin()
     test_cash_keeps_the_wider_margin()

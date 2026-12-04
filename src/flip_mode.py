@@ -442,6 +442,16 @@ def _sync_book(
         if player is None or pid in queued or not _listed(player):
             continue
         pull_off.append(player)
+        queued.add(pid)
+    # La plantilla congelada no se vende: si un congelado está en el mercado
+    # (listado a mano o por otro camino), se retira. Sus ofertas no se tocan.
+    for pid in order:
+        if pid in queued or pid not in frozen or pid in open_ids:
+            continue
+        player = by_id[pid]
+        if _listed(player):
+            pull_off.append(player)
+            queued.add(pid)
     return book, pull_off
 
 
@@ -702,10 +712,16 @@ def build_flip_cycle(
     posiciones abiertas y sus renovaciones siguen su curso.
     """
     now_iso = _now_iso(now)
-    squad = [p for p in (squad or []) if isinstance(p, dict)]
+    state = sales_state if isinstance(sales_state, dict) else {}
+    # El listado real viene en sales_state; la fila de plantilla puede no traer la marca.
+    state_listed = {str(raw) for raw in state.get("listed_ids") or [] if raw}
+    squad = [
+        {**p, "on_sale": True} if _pid(p) in state_listed and not _listed(p) else p
+        for p in (squad or [])
+        if isinstance(p, dict)
+    ]
     book, manual_listed = _sync_book(book, enabled=enabled, squad=squad, now_iso=now_iso)
     rules = league_rules or {}
-    state = sales_state if isinstance(sales_state, dict) else {}
     me = me if isinstance(me, dict) else {}
     cap = _max_squad(rules, max_squad)
     sale_limit = _sale_limit(rules)
@@ -734,12 +750,17 @@ def build_flip_cycle(
     cash_in = 0.0
 
     if active:
+        manual_ids = {str(pid) for pid in book.get("manual_ids") or []}
         for player in manual_listed:
             row = _move(
                 player,
                 kind=KIND_UNLIST,
                 amount=0,
-                why="Fichaje a mano: se retira del mercado. La reventa no lo vende.",
+                why=(
+                    "Fichaje a mano: se retira del mercado. La reventa no lo vende."
+                    if _pid(player) in manual_ids
+                    else "Plantilla congelada: se retira del mercado. La reventa no lo vende."
+                ),
             )
             row["amount"] = None
             row["price"] = None
