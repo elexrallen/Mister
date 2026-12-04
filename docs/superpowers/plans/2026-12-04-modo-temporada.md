@@ -332,7 +332,7 @@ def test_weight_zero_keeps_current_xi():
 **Interfaces:**
 - Produces:
   - `apply_churn_brake(plan: list[dict], *, weight: float, depth_need_positions: set[str], threshold: float = 1_000_000) -> tuple[list[dict], list[dict]]` → (plan filtrado, descartados). Con `weight ≥ 1.0` descarta `action == "buy_now"` con coste (`bid` o `price`) `< threshold` salvo `fills_need`, `fills_coverage_gap`, o `position ∈ depth_need_positions`. Los descartados se añaden con `action: "wait"`, `season_adjust: "churn_brake"`, `why: "Vas primero: no compensa mover jugadores de menos de 1 M que no tapan hueco del once."`
-  - `build_flip_cycle(allow_new=False)`: no abre posiciones nuevas (las abiertas siguen su curso); cada candidata va a `flip_skipped` con `why: "modo proteger: sin reventa nueva"`. `data_engine` pasa `allow_new = season_weight("churn_brake") < 1.0`.
+  - `build_flip_cycle(allow_new=False)`: no abre posiciones nuevas (las abiertas siguen su curso); cada candidata va a `flip_skipped` con `why: "modo proteger: sin reventa nueva"`. `data_engine` pasa `allow_new = season_weight("churn_brake") < 1.0`. **Cambio 4-dic:** `data_engine` pasa `allow_new=True`; proteger ya no frena la reventa (solo el plan normal).
 
 - [ ] **Step 1: Failing tests** `test_brake_drops_cheap_non_need` (160k sin need → descartado), `test_brake_keeps_fills_need` (160k con `fills_need` → se queda), `test_brake_off_in_consolidar` (peso 0.5 → nada cambia), y en `test_flip_mode.py` `test_allow_new_false_opens_nothing`.
 - [ ] **Step 2–4:** Ejecutar → falla; implementar; `OK` + `python scripts/test_flip_mode.py` + `python scripts/test_package_lines.py` → `OK`.
