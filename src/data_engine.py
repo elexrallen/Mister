@@ -66,6 +66,7 @@ from competitive_actions import (
     detect_points_phase,
     estimate_gap_funding,
     evaluate_bid_finance,
+    available_xi_bodies,
     captain_buy_bonus,
     current_captain_gain,
     finalize_action_plan,
@@ -2854,10 +2855,14 @@ def build_action_plan(
     # Evitar contradicciones: avoid gana sobre buy/swap del mismo jugador
     plan = reconcile_avoid_conflicts(plan)
     # Fichar para puntuar exige minutos: sin ellos es un cero comprado.
+    # Excepción solo si no llegas a 11 cuerpos: `bootstrap.slots_short` cuenta
+    # titulares fiables (11 − titulares) y dejaba pasar suplentes al 18%.
     plan = gate_low_play_buys(
         plan,
         p_play_by_id,
-        xi_short=bool(bootstrap.get("active")) and int(bootstrap.get("slots_short") or 0) > 0,
+        xi_short=available_xi_bodies(
+            me.get("squad") if isinstance(me.get("squad"), list) else None
+        ) < 11,
     )
 
     xi_gap_total = sum(xi_gap_slots(diagnostico_plantilla, structural_needs).values())

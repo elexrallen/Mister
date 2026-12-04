@@ -37,10 +37,26 @@ def test_override_wins() -> None:
     assert sorteo == date(2026, 7, 24) and budget == 40_000_000 and source == "override"
 
 
-def test_fg_user_timestamp_before_admin() -> None:
-    ts = 1_764_028_800  # 2025-11-25 UTC
-    sorteo, _b, source = resolve_league_start({}, {"created_ts": ts}, ADMIN)
-    assert source == "fg_user" and sorteo == date(2025, 11, 25), (sorteo, source)
+def test_account_creation_is_ignored() -> None:
+    # Caso real: _FG_user.created_ts = alta de la CUENTA (24-jul-2026), no de
+    # la liga. Con él la caja propia salía 23,9 M en vez de 4,9 M.
+    account_ts = 1_784_902_607  # 2026-07-24
+    sorteo, _b, source = resolve_league_start({}, {"created_ts": account_ts}, ADMIN)
+    assert source == "admin_created" and sorteo == date(2026, 11, 25), (sorteo, source)
+    sorteo, _b, source = resolve_league_start({}, {"created_ts": account_ts}, None)
+    assert source == "default", (sorteo, source)
+
+
+def test_admin_created_before_uc_created() -> None:
+    join_ts = 1_796_083_200  # 2026-12-01 UTC: alta del usuario en la liga
+    sorteo, _b, source = resolve_league_start({}, {"uc_created": join_ts}, ADMIN)
+    assert source == "admin_created" and sorteo == date(2026, 11, 25), (sorteo, source)
+
+
+def test_uc_created_when_no_admin() -> None:
+    join_ts = 1_796_083_200  # 2026-12-01 UTC
+    sorteo, _b, source = resolve_league_start({}, {"uc_created": join_ts}, None)
+    assert source == "uc_created" and sorteo == date(2026, 12, 1), (sorteo, source)
 
 
 def test_admin_starting_balance_used() -> None:

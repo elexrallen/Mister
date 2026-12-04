@@ -1571,11 +1571,15 @@ def resolve_league_start(
     """
     Fecha del reparto inicial y saldo de salida de la liga.
 
-    Orden: override de config → `created_ts`/`uc_created` de _FG_user →
-    `community.created` del panel admin → DEFAULT_SORTEO. Una liga creada a
-    mitad de temporada (p. ej. 25-nov) no puede valorar su plantilla inicial
-    con los precios del 24-jul: el VM de entonces no es el de hoy y la caja
-    estimada se desvía decenas de millones.
+    Orden: override de config → `community.created` del panel admin (fecha
+    de la liga, la misma para todos los mánagers) → `uc_created` de _FG_user
+    (tu alta en esa liga) → DEFAULT_SORTEO. Una liga creada a mitad de
+    temporada (p. ej. 25-nov) no puede valorar su plantilla inicial con los
+    precios del 24-jul: el VM de entonces no es el de hoy y la caja estimada
+    se desvía decenas de millones.
+
+    `created_ts` / `created` de _FG_user NO sirven: son el alta de la cuenta
+    de Mister (van junto al nombre y el email), no de la liga.
     """
     ov = override if isinstance(override, dict) else {}
     fg = fg_user if isinstance(fg_user, dict) else {}
@@ -1589,15 +1593,13 @@ def resolve_league_start(
         if sorteo:
             source = "override"
     if sorteo is None:
-        ts_raw = fg.get("created_ts") or fg.get("uc_created")
-        if ts_raw:
-            from_ts = sorteo_date_from_ts(ts_raw, fallback=date.min)
-            if from_ts != date.min:
-                sorteo, source = from_ts, "fg_user"
-    if sorteo is None:
         created = parse_es_date(comm.get("created"))
         if created:
             sorteo, source = created, "admin_created"
+    if sorteo is None and fg.get("uc_created"):
+        from_ts = sorteo_date_from_ts(fg.get("uc_created"), fallback=date.min)
+        if from_ts != date.min:
+            sorteo, source = from_ts, "uc_created"
     if sorteo is None:
         sorteo = DEFAULT_SORTEO
 
