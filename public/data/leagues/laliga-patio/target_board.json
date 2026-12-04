@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:41:45.828913+00:00",
+  "generated_at": "2026-12-04T06:20:37.533880+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1161,7 +1161,7 @@
       "name": "P. Barrios 💥",
       "position": "MF",
       "amount": 13204000.0,
-      "why": "Lista para equilibrar el 15; el siguiente ciclo aceptas y cobra."
+      "why": "Lista, pero el cobro no llega al KO: no financia este destino."
     },
     {
       "kind": "list",
@@ -1170,7 +1170,7 @@
       "name": "Y. Fofana 💥",
       "position": "MF",
       "amount": 10156000.0,
-      "why": "Lista para equilibrar el 15; el siguiente ciclo aceptas y cobra."
+      "why": "Lista, pero el cobro no llega al KO: no financia este destino."
     },
     {
       "kind": "list",
@@ -1179,7 +1179,7 @@
       "name": "F. De Jong 💥",
       "position": "MF",
       "amount": 6737000.0,
-      "why": "Lista para equilibrar el 15; el siguiente ciclo aceptas y cobra."
+      "why": "Lista, pero el cobro no llega al KO: no financia este destino."
     },
     {
       "kind": "list",
@@ -1188,13 +1188,13 @@
       "name": "J. Koundé",
       "position": "DF",
       "amount": 5403000.0,
-      "why": "Lista para equilibrar el 15; el siguiente ciclo aceptas y cobra."
+      "why": "Lista, pero el cobro no llega al KO: no financia este destino."
     }
   ],
   "constraints": {
     "cycles_left": 1,
     "cash_lag_hours": 12.0,
-    "settle_before_ko": true,
+    "settle_before_ko": false,
     "sale_limit": 5,
     "sale_remaining": 5,
     "max_debt": 62424445.0,
@@ -1203,7 +1203,7 @@
     "n_free": 202,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 14.309633607777778
+    "hours_to_jornada": 13.661702815555556
   },
   "finance": {
     "ok": true,
@@ -1843,7 +1843,7 @@
   },
   "daily_patches": [],
   "cash_reserved": 0.0,
-  "residual_after_reserve": 39805445.0,
+  "residual_after_reserve": 3411445.0,
   "primary_targets": [],
   "aspirational_targets": [],
   "slots": [],
