@@ -33277,13 +33277,36 @@
           "why": "modo proteger: sin reventa nueva"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T17:29:45.800704+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 1,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 8205800,
+          "status": "descartada",
+          "why": "modo proteger: sin reventa nueva"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 377,
-      "won": 161,
-      "lost": 31,
+      "bids": 372,
+      "won": 158,
+      "lost": 28,
       "lists": 7,
       "accepts": 4,
       "profit": 1746350,
@@ -33295,7 +33318,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 60
+          "count": 54
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -33307,22 +33330,22 @@
         },
         {
           "why": "modo proteger: sin reventa nueva",
-          "count": 6
+          "count": 7
         }
       ]
     },
     "d14": {
-      "bids": 635,
-      "won": 303,
+      "bids": 634,
+      "won": 302,
       "lost": 47,
       "lists": 17,
-      "accepts": 13,
-      "profit": 5695640,
-      "short_offers": 6,
+      "accepts": 12,
+      "profit": 5430920,
+      "short_offers": 4,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 102
+          "count": 101
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -33338,10 +33361,10 @@
         },
         {
           "why": "modo proteger: sin reventa nueva",
-          "count": 6
+          "count": 7
         }
       ]
     }
   },
-  "updated_at": "2026-12-04T15:26:59.787410+00:00"
+  "updated_at": "2026-12-04T17:29:45.800704+00:00"
 }
