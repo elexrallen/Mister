@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:29:46.208970+00:00",
+  "generated_at": "2026-12-04T18:26:30.983295+00:00",
   "default_slug": "laliga-patio",
   "leagues": [
     {
@@ -10,7 +10,7 @@
       "id_competition": 1,
       "season_start": "2026-08-15",
       "default": true,
-      "generated_at": "2026-12-04T17:29:46.003792+00:00",
+      "generated_at": "2026-12-04T18:20:59.122663+00:00",
       "path": "leagues/laliga-patio/latest_data.json",
       "balance": 3411445,
       "rank": 1,
@@ -55,6 +55,62 @@
       "automated": false,
       "automation_dry_run": false,
       "flip_mode": true
+    },
+    {
+      "slug": "liga-publica-10408-4583",
+      "name": "Liga pública #10408",
+      "competition": "Premier League",
+      "id_community": "2564583",
+      "id_competition": 3,
+      "season_start": null,
+      "default": false,
+      "generated_at": "2026-12-04T18:26:30.920667+00:00",
+      "path": "leagues/liga-publica-10408-4583/latest_data.json",
+      "balance": 4914000,
+      "rank": 2,
+      "market_mode": "auction",
+      "max_squad": 25,
+      "provider": "mr",
+      "provider_label": "SofaScore",
+      "clauses": true,
+      "loans": true,
+      "factors": [
+        "scoring_sofascore",
+        "auction_urgency",
+        "clause_bids",
+        "loans_liquidity",
+        "max_squad_25",
+        "fast_market",
+        "gw_cash_bonus",
+        "sale_limit_5",
+        "transfer_wait_1",
+        "captain_by_value"
+      ],
+      "rules": {
+        "provider": "mr",
+        "provider_label": "SofaScore",
+        "max_squad": 25,
+        "market_mode": "auction",
+        "clauses": true,
+        "loans": true,
+        "market_speed": 3,
+        "factors": [
+          "scoring_sofascore",
+          "auction_urgency",
+          "clause_bids",
+          "loans_liquidity",
+          "max_squad_25",
+          "fast_market",
+          "gw_cash_bonus",
+          "sale_limit_5",
+          "transfer_wait_1",
+          "captain_by_value"
+        ],
+        "source": "fg_user+admin"
+      },
+      "automated": false,
+      "automation_dry_run": false,
+      "flip_mode": false
     }
   ]
 }

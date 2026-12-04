@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "community_id": "2564583",
+ "updated_at": "2026-12-04T18:23:32.084868+00:00",
+ "managers": {},
+ "gameweeks": {},
+ "backfill": {
+  "oldest_jornada": null,
+  "complete": false
+ }
+}

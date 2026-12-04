@@ -1,0 +1,42 @@
+{
+  "league": "liga-publica-10408-4583",
+  "cycles": [
+    {
+      "at": "2026-12-04T18:26:30.919025+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": []
+    }
+  ],
+  "summary": {
+    "d7": {
+      "bids": 0,
+      "won": 0,
+      "lost": 0,
+      "lists": 0,
+      "accepts": 0,
+      "profit": 0,
+      "short_offers": 0,
+      "top_skips": []
+    },
+    "d14": {
+      "bids": 0,
+      "won": 0,
+      "lost": 0,
+      "lists": 0,
+      "accepts": 0,
+      "profit": 0,
+      "short_offers": 0,
+      "top_skips": []
+    }
+  },
+  "updated_at": "2026-12-04T18:26:30.919025+00:00"
+}
