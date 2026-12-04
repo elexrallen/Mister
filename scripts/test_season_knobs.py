@@ -273,6 +273,14 @@ def test_brake_queue_cleans_daily_package() -> None:
     assert out3[0]["action"] == "buy_now" and pkg3 is pkg
 
 
+def test_brake_keeps_structural_cycle_bid() -> None:
+    from competitive_actions import apply_churn_brake
+
+    moves = [{"kind": "bid", "player_id": "s", "position": "DF", "amount": 300_000, "fills_structural": True}]
+    out, braked = apply_churn_brake(moves, weight=1.0, depth_need_positions=set())
+    assert braked == [] and [m["player_id"] for m in out] == ["s"]
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

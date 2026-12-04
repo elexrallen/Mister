@@ -82,6 +82,7 @@ def test_postponed_jornada_counts_as_closed() -> None:
 def test_standings_diff_only_when_finished_and_missing() -> None:
     led = empty_ledger("1")
     ingest_feed_cards(led, [card(4055, 14, "1", 70, created="2026-11-30 22:00:00")])
+    led["backfill"]["complete"] = True  # la resta solo vale con historial desde J1
     rows = [{"team_id": "1", "manager": "A", "points": 140}]
     assert ingest_standings_diff(led, rows, jornada=15, gameweek_status="ongoing") is False
     assert ingest_standings_diff(led, rows, jornada=15, gameweek_status="finished") is True
@@ -140,6 +141,27 @@ def test_update_season_ledger_failsoft() -> None:
             assert season_ledger.load_ledger("55")["gameweeks"]
         finally:
             season_ledger.LEDGER_DIR = orig
+
+
+def test_feed_card_replaces_standings_diff() -> None:
+    led = empty_ledger("1")
+    ingest_feed_cards(led, [card(4055, 14, "1", 70, created="2026-11-30 22:00:00")])
+    led["backfill"]["complete"] = True
+    ingest_standings_diff(led, [{"team_id": "1", "manager": "A", "points": 130}],
+                          jornada=15, gameweek_status="finished")
+    ingest_feed_cards(led, [card(4056, 15, "1", 61, created="2026-12-08 22:00:00")])
+    assert [g["jornada"] for g in closed_jornadas(led)] == [14, 15], closed_jornadas(led)
+    assert manager_series(led)["1"] == [70, 61]
+
+
+def test_standings_diff_needs_complete_history() -> None:
+    led = empty_ledger("1")
+    ingest_feed_cards(led, [card(4050 + j, j, "1", 60, created=f"2026-10-{j:02d} 22:00:00")
+                            for j in (6, 7, 8)])
+    assert led["backfill"]["complete"] is False
+    ingest_standings_diff(led, [{"team_id": "1", "manager": "A", "points": 540}],
+                          jornada=9, gameweek_status="finished")
+    assert closed_jornadas(led)[-1]["rows"]["1"]["points"] is None
 
 
 if __name__ == "__main__":

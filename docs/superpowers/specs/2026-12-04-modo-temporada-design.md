@@ -169,7 +169,7 @@ Entrada: ledger + standings actuales + jornadas restantes.
 Patrón: igual que `set_matchday_phase()` en `competitive_actions.py`, un
 `set_season_stance(season_mode)` de módulo que los puntos de puntuación leen.
 En `consolidar` los ajustes valen la mitad; en `remontar` 1 y 2 no actúan
-(v1 no añade "más riesgo"); 3 y 4 siguen.
+(v1 no añade "más riesgo"); 3 sigue y 4 no actúa (el freno solo al proteger).
 
 1. **Once fiable** (`_xi_play_score` / `build_recommended_gw_xi`): entre
    candidatos del mismo hueco con xPts a ≤0,5 del mejor, gana mayor

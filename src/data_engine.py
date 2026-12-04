@@ -2921,11 +2921,22 @@ def update_season_ledger(
     return led
 
 
+def played_jornadas_floor(matchday: dict[str, Any] | None) -> int | None:
+    """Jornadas ya disputadas según el calendario (la en curso no cuenta hasta cerrar)."""
+    md = matchday if isinstance(matchday, dict) else {}
+    try:
+        j = int(md.get("jornada"))
+    except (TypeError, ValueError):
+        return None
+    return j if str(md.get("gameweek_status") or "") == "finished" else max(0, j - 1)
+
+
 def build_season_mode(
     ledger: dict[str, Any],
     league: dict[str, Any],
     my_uc: str,
     economy: dict[str, Any] | None,
+    matchday: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Probabilidad de título y enfoque. Nunca lanza: si falla, enfoque neutral."""
     try:
@@ -2935,6 +2946,7 @@ def build_season_mode(
             my_uc,
             rivals=[r for r in league.get("rivals") or [] if isinstance(r, dict)],
             economy=economy,
+            played_floor=played_jornadas_floor(matchday),
         )
     except Exception as exc:  # noqa: BLE001
         log.warning("Modo temporada falló: %s", exc)
@@ -3220,6 +3232,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         league if isinstance(league, dict) else {},
         str(live_meta.get("id_uc") or (league.get("me") or {}).get("team_id") or ""),
         league_rules.get("economy") if isinstance(league_rules.get("economy"), dict) else None,
+        gw_bundle.get("matchday") if isinstance(gw_bundle, dict) else None,
     )
     set_season_stance(season_mode)
     league_cfg = merge_rules_into_league_cfg(league_cfg, league_rules)

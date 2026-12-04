@@ -171,6 +171,9 @@ def test_free_slot_bids_same_cycle() -> None:
     )
     _assert(any(m["kind"] == KIND_BID and m["name"] == "Hot" for m in plan["moves"]), plan["moves"])
     _assert(plan["constraints"]["free_slots"] == 2, plan["constraints"])
+    # El freno de temporada lee estas marcas: una puja que tapa hueco no se frena
+    hot = next(m for m in plan["moves"] if m["kind"] == KIND_BID and m["name"] == "Hot")
+    _assert(hot.get("fills_need") is True, hot)
 
 
 def test_does_not_bid_falling_gap_filler() -> None:

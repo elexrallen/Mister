@@ -36,11 +36,12 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "knobs": {k: True for k in KNOBS},
 }
 
-# Peso de cada ajuste por enfoque (remontar: once fiable y negar fichajes no actúan).
+# Peso de cada ajuste por enfoque. Remontar: solo la profundidad frente a cláusulas;
+# el freno a la compraventa solo actúa al proteger (peso 1).
 STANCE_WEIGHTS: dict[str, dict[str, float]] = {
     "proteger": {k: 1.0 for k in KNOBS},
     "consolidar": {k: 0.5 for k in KNOBS},
-    "remontar": {"xi_reliability": 0.0, "deny_threats": 0.0, "clause_depth": 1.0, "churn_brake": 1.0},
+    "remontar": {"xi_reliability": 0.0, "deny_threats": 0.0, "clause_depth": 1.0, "churn_brake": 0.0},
 }
 
 
@@ -109,7 +110,12 @@ def compute_season_mode(
     rivals: list[dict[str, Any]] | None = None,
     economy: dict[str, Any] | None = None,
     cfg: dict[str, Any] | None = None,
+    played_floor: int | None = None,
 ) -> dict[str, Any]:
+    """
+    played_floor: jornadas ya disputadas según el calendario de Mister. Si el
+    historial empezó tarde (feed corto), evita creer que queda más temporada.
+    """
     cfg = cfg or load_season_config()
     if os.environ.get("MISTER_SEASON_MODE_OFF") == "1" or not cfg.get("enabled", True):
         return _base("off", cfg)
@@ -131,7 +137,11 @@ def compute_season_mode(
         if isinstance(info, dict) and info.get("name"):
             names.setdefault(str(uc), str(info["name"]))
 
-    played = len(gws)
+    # Jornadas distintas registradas (+ las que llegaron sin número)
+    recorded = len({g.get("jornada") for g in gws if g.get("jornada") is not None}) + sum(
+        1 for g in gws if g.get("jornada") is None
+    )
+    played = max(recorded, int(played_floor or 0))
     total_j = int(cfg.get("total_jornadas") or 38)
     remaining = max(0, total_j - played)
 
@@ -182,7 +192,8 @@ def compute_season_mode(
     lead = int(round(totals[my_uc] - totals[best_other]))
     need = round(max(0, lead) / remaining, 1) if remaining else None
 
-    status = "ok" if played >= int(cfg.get("min_jornadas") or 4) else "thin"
+    # La suficiencia de datos se mide con lo registrado, no con el calendario
+    status = "ok" if recorded >= int(cfg.get("min_jornadas") or 4) else "thin"
     stance = _stance_for(p_title[my_uc], cfg) if status == "ok" else "consolidar"
     weights = _zero_weights()
     if status == "ok":
@@ -235,7 +246,7 @@ def compute_season_mode(
             f"necesitas +{per}/jornada"
         )
     if status == "thin":
-        why = f"Historial corto ({played} jornadas): enfoque neutral"
+        why = f"Historial corto ({recorded} jornadas): enfoque neutral"
 
     return {
         **_base(status, cfg),

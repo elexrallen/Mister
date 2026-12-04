@@ -86,6 +86,8 @@ def test_far_behind_chases() -> None:
     assert sm["stance"] == "remontar" and sm["lead"] == -150
     assert sm["weights"]["xi_reliability"] == 0 and sm["weights"]["deny_threats"] == 0
     assert sm["weights"]["clause_depth"] == 1.0 and sm["lead_per_gw_needed"] == 0
+    # Persiguiendo no se frena la compraventa (spec §4.4: solo en proteger)
+    assert sm["weights"]["churn_brake"] == 0
 
 
 def test_thin_is_neutral() -> None:
@@ -144,6 +146,21 @@ def test_pipeline_helper_failsoft() -> None:
     assert sm["status"] == "unavailable"
     broken = build_season_mode({"gameweeks": {"1": "basura"}}, {"rivals": "x"}, "me", None)
     assert broken["status"] == "unavailable" and all(v == 0 for v in broken["weights"].values())
+
+
+def test_played_floor_from_calendar() -> None:
+    # Historial parcial (5 jornadas) a mitad de temporada: el calendario manda
+    led = ledger({"me": wave(63, 5), "fr": wave(48, 5)}, NAMES)
+    sm = compute_season_mode(led, standings({"me": 949, "fr": 727}, NAMES), "me", played_floor=15)
+    assert sm["status"] == "ok" and sm["jornadas_jugadas"] == 15 and sm["jornadas_restantes"] == 23
+
+
+def test_played_floor_helper() -> None:
+    from data_engine import played_jornadas_floor
+
+    assert played_jornadas_floor({"jornada": 15, "gameweek_status": "unstarted"}) == 14
+    assert played_jornadas_floor({"jornada": 15, "gameweek_status": "finished"}) == 15
+    assert played_jornadas_floor(None) is None
 
 
 if __name__ == "__main__":

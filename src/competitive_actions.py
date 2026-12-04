@@ -2769,6 +2769,7 @@ def apply_churn_brake(
         covers = bool(
             item.get("fills_need")
             or item.get("fills_coverage_gap")
+            or item.get("fills_structural")
             or item.get("closes_gw_target")
             or str(item.get("position") or "").upper() in needs
         )

@@ -160,6 +160,11 @@ def ingest_feed_cards(ledger: dict[str, Any], cards: list[dict[str, Any]] | None
         closed = created
         if prev.get("closed_at") and (not created or str(prev["closed_at"]) < created):
             closed = prev["closed_at"]
+        if jornada is not None:
+            # La tarjeta real sustituye a la jornada deducida de /standings
+            for key in [k for k in gws if str(k).startswith("diff-")]:
+                if _int_or_none((gws.get(key) or {}).get("jornada")) == jornada:
+                    del gws[key]
         gws[gw_id] = {
             "jornada": jornada,
             "closed_at": closed,
@@ -227,7 +232,9 @@ def ingest_standings_diff(
             ledger.setdefault("managers", {}).setdefault(uc, {})["name"] = str(st["manager"])
         prev = series.get(uc)
         pts = None
-        if prev and all(p is not None for p in prev):
+        # Solo con historial completo desde J1: si no, la resta mezcla jornadas que faltan
+        complete = bool((ledger.get("backfill") or {}).get("complete"))
+        if complete and prev and all(p is not None for p in prev):
             pts = total - sum(int(p) for p in prev)
         rows[uc] = {"points": pts, "rank": None, "team_value": None, "payment": 0, "pool_amount": 0}
     if not rows:
