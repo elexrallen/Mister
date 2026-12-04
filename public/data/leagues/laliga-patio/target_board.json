@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:22:18.738521+00:00",
+  "generated_at": "2026-12-04T12:20:01.534616+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1203,7 +1203,7 @@
     "n_free": 191,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 8.633598385277777
+    "hours_to_jornada": 7.6717344875
   },
   "finance": {
     "ok": true,
