@@ -4865,7 +4865,10 @@ def _apply_flip_mode(
         cycle_hours=_hours(clock.get("cycle_hours")),
         transfer_wait_hours=wait_h,
         now=now,
-        allow_new=season_weight("churn_brake") < 1.0,
+        # El freno de compraventa del modo proteger no aplica a la reventa: solo
+        # usa plazas libres, no toca la plantilla congelada ni el once y exige
+        # margen sobre la máquina. Proteger sigue frenando el plan normal.
+        allow_new=True,
     )
     try:
         save_book(slug, book)
