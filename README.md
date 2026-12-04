@@ -71,6 +71,27 @@ El JSON incluye `recommendations[]` según:
 - Libres TOP con alto PPG histórico aún sin fichar
 - Chollos con track record vs “humo” de mercado
 
+### Modo temporada
+
+El objetivo es **asegurar el título**: cuando más puntos esperados y más
+opciones de ganar la liga chocan, manda lo segundo.
+
+- **Historial de liga** (`src/season_ledger.py` → `cache/season_ledger/<id>.json`):
+  puntos, puesto, valor y premio de cada mánager por jornada, desde las tarjetas
+  de fin de jornada del feed de Mister (la primera ejecución lee el feed entero).
+- **Premios reales**: el ingreso esperado por jornada es la media de lo cobrado
+  (premio + porra) en las últimas 5 jornadas (`economy.source = ledger_real`).
+- **Probabilidad de título** (`src/season_mode.py`): simulación de las jornadas
+  restantes con la media y regularidad reales de cada mánager. Enfoque:
+  ≥80% `proteger`, 35–80% `consolidar`, <35% `remontar`; con menos de 4
+  jornadas de historial, neutral.
+- **Ajustes del motor** (interruptores en `config/season_mode.json`,
+  `MISTER_SEASON_MODE_OFF=1` lo apaga todo):
+  once fiable (a igualdad de xPts gana el de más suelo), fichajes que necesita
+  tu perseguidor, aviso de cláusula con fichaje de recambio en la línea (sin
+  blindajes: cuestan créditos) y freno a la compraventa de menos de 1 M.
+- Panel **Temporada** arriba en Hoy.
+
 ## Estructura
 
 ```

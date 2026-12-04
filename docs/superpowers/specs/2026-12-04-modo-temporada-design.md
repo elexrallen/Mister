@@ -84,7 +84,9 @@ Se construye en dos fases: (1) historial + premios + simulación + panel,
 
 ### 1. Historial de liga — `src/season_ledger.py` (nuevo)
 
-Archivo: `public/data/leagues/<slug>/season_ledger.json`
+Archivo: `cache/season_ledger/<id_community>.json` (cambio en el plan: el
+cliente solo conoce el id de comunidad; los workflows lo commitean como
+`cache/rival_finances/`).
 
 ```json
 {

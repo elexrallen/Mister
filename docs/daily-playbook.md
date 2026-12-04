@@ -97,3 +97,20 @@ no haya ninguna acción de mercado pendiente.
    esperados que guardó el snapshot con los reales y señala en qué te pasaste y
    en qué te quedaste corto (`meta.model_calibration` tiene el desglose por tramo
    de probabilidad de jugar).
+
+## Enfoque de temporada
+
+Además del reloj de la jornada, el motor mira la tabla. `season_mode` (ver
+[`src/season_mode.py`](../src/season_mode.py)) calcula tu probabilidad de
+título y elige un enfoque. En `proteger`:
+
+- el once prefiere al titular con más suelo cuando la diferencia de xPts es
+  de medio punto o menos;
+- los fichajes que cubren un hueco de tu perseguidor suben en la cola;
+- si un rival puede pagar la cláusula de un titular y esa línea se quedaría sin
+  recambio, la cola prioriza un titular para esa línea;
+- las compras de menos de 1 M que no tapan hueco pasan a esperar, y la reventa
+  no abre posiciones nuevas.
+
+En `consolidar` los ajustes actúan a mitad de fuerza; en `remontar` no se
+fuerza fiabilidad ni se niegan fichajes.
