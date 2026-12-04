@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:32:00.285633+00:00",
+  "generated_at": "2026-12-04T11:22:18.738521+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1200,10 +1200,10 @@
     "max_debt": 62424445.0,
     "bid_cap": 62424445.0,
     "max_squad": 25,
-    "n_free": 203,
+    "n_free": 191,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 9.472202843611111
+    "hours_to_jornada": 8.633598385277777
   },
   "finance": {
     "ok": true,
@@ -1729,23 +1729,6 @@
     "buy": [],
     "sell": [
       {
-        "player_id": "18186",
-        "name": "J. Koundé",
-        "position": "DF",
-        "ep_score": 8.5,
-        "xpts": 0.1,
-        "price": 5403000.0,
-        "delta_5d": 0.0116,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~5,403,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 5403000.0,
-        "expected_proceeds": 5403000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "17453",
         "name": "F. De Jong 💥",
         "position": "MF",
@@ -1774,6 +1757,23 @@
         "why": "Fuera del 15 al KO · lista a ~10,156,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 10156000.0,
         "expected_proceeds": 10156000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
+        "player_id": "18186",
+        "name": "J. Koundé",
+        "position": "DF",
+        "ep_score": 27.5,
+        "xpts": 0.91,
+        "price": 5403000.0,
+        "delta_5d": 0.0116,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~5,403,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 5403000.0,
+        "expected_proceeds": 5403000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
