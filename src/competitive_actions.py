@@ -8198,7 +8198,12 @@ def finalize_action_plan(
         else:
             item["action"] = "wait"
             item["queue_role"] = "also_good"
-            item["alt_for"] = primary.get("player_id") if primary else None
+            # Solo es «alternativa» de alguien de su misma posición.
+            item["alt_for"] = (
+                primary.get("player_id")
+                if primary and primary.get("position") == item.get("position")
+                else None
+            )
             if funded_intent_ids:
                 item["package_note"] = "También válido — ya hay otros fichajes priorizados"
             elif any(x.get("action") == "sell" for x in plan):
