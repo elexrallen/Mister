@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "captured_at": "2026-12-04T19:30:28.402259+00:00",
+  "captured_at": "2026-12-04T19:41:53.113994+00:00",
   "cycle_hour_utc": 19,
   "league_slug": "liga-publica-10408-4583",
   "jornada": 14,
@@ -6748,46 +6748,28 @@
         "name": "M. Yalcouyé"
       },
       {
-        "player_id": "59385",
-        "action": "buy_now",
-        "price": 197000.0,
-        "name": "J. Cuenca"
-      },
-      {
         "player_id": "5215626",
         "action": "buy_now",
         "price": 1067000.0,
         "name": "Y. Gboho"
       },
       {
-        "player_id": "2380536",
-        "action": "buy_now",
-        "price": 202000.0,
-        "name": "P. David"
+        "player_id": "59385",
+        "action": "wait",
+        "price": 197000.0,
+        "name": "J. Cuenca"
       },
       {
         "player_id": "54963",
-        "action": "buy_now",
+        "action": "wait",
         "price": 421000.0,
         "name": "D. Udogie"
       },
       {
-        "player_id": "68427",
+        "player_id": "2380536",
         "action": "wait",
-        "price": 172000.0,
-        "name": "S. Lacey"
-      },
-      {
-        "player_id": "71655",
-        "action": "wait",
-        "price": 160000.0,
-        "name": "C. Palacios"
-      },
-      {
-        "player_id": "55670",
-        "action": "wait",
-        "price": 160000.0,
-        "name": "I. Sangaré"
+        "price": 202000.0,
+        "name": "P. David"
       },
       {
         "player_id": "65344",
@@ -6881,6 +6863,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 81.4
+    "pipeline_seconds": 200.9
   }
 }
