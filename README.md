@@ -50,7 +50,7 @@ Sobre esa base el pipeline calcula:
 - `fdr` / `fdr_label` / `fdr_why` / `opponent_name` / `is_home` (`src/fixture_difficulty.py`): dificultad del rival en escala 1..5. La fuerza de cada equipo encadena clasificación real → prior de calidad de plantilla (valor del pool + media FF previa, disponible desde J1) → puntos fantasy que concede cada equipo por posición. El rival mueve hasta ±22% los puntos esperados y la localía ~5% por lado; nunca se devuelve un neutro plano si hay prior.
 - `xpts` / `xpts_floor` / `xpts_why` (`src/expected_points.py`): puntos esperados de la jornada como `p_juega × producción_base × ajuste_fdr`, escalados por el `provider` de la liga.
 - `recommended_xi` con **capitán** elegido por `xpts × (multiplicador − 1)` y desempate por probabilidad de jugar y rival, si la liga tiene capitán activo.
-- `gw_target_xi`: once de máximo xPts **de todo el pool** (sin filtro de dueño ni caja), cobertura dual vs tu once y contexto de cruce. Antes de armarlo se fusionan previa FF y flags de mercado del día (un listado de hoy no se pinta como rival inalcanzable). Es el hero de Hoy; hasta pulsar **Actualizar** el JSON puede no traerlo y Hoy cae a tu once.
+- `gw_target_xi`: once de máximo xPts **de todo el pool** (sin filtro de dueño ni caja), cobertura dual vs tu once y contexto de cruce. Antes de armarlo se fusionan previa FF y flags de mercado del día (un listado de hoy no se pinta como rival inalcanzable). En Hoy se ve a demanda con «Comparar con el once ideal»: por defecto Hoy enseña tu once recomendado.
 - `target_board` (pestaña **Plantilla**): 15 ideal en tres modos — operable (EP/€), aspiracional (máx EP) y **cláusulas** (rivales solo si la cláusula es conocida y cabe en saldo + ventas). El modo cláusulas no mueve Hoy ni el ciclo; hasta **Actualizar** el botón no aparece.
 - `risky_slots[]` y `formation_switch`: huecos del once que un jugador con poca probabilidad de jugar convertiría en cero, y la formación alternativa que los evita.
 - `meta.model_calibration` (`src/model_calibration.py`): sesgo y error medio del xPts contra los puntos reales de las jornadas ya cerradas, desglosado por tramo de probabilidad de jugar, más los mayores aciertos y desvíos del último ciclo. El snapshot diario guarda la predicción para poder juzgarla después.
@@ -90,7 +90,25 @@ opciones de ganar la liga chocan, manda lo segundo.
   once fiable (a igualdad de xPts gana el de más suelo), fichajes que necesita
   tu perseguidor, aviso de cláusula con fichaje de recambio en la línea (sin
   blindajes: cuestan créditos) y freno a la compraventa de menos de 1 M.
-- Panel **Temporada** arriba en Hoy.
+- Hoy abre con la **franja de estado** (puesto, ventaja, % de título, saldo y
+  cuenta atrás a la jornada); el panel **Enfoque de temporada** va después de
+  los movimientos y solo lista las 3 cláusulas expuestas con más xPts.
+
+### Pantallas
+
+- **Hoy**: estado → tu once (capitán, ceros en riesgo, Δ con el once ideal) →
+  movimientos del ciclo → enfoque de temporada → oportunidades → registro de
+  automatización.
+- **Plantilla**: salud de la plantilla con desglose, líneas, consejos (máx. 4;
+  los aciertos en una línea), plantilla objetivo «15 al KO» plegada y tabla
+  (valor, media, xPts, alineación).
+- **Salud de la plantilla** (`salud_score` + `salud_breakdown`,
+  `src/squad_analyzer.py`): Once 50 (xPts de tu once frente al once ideal de la
+  liga; 90% ya es nota máxima porque el ideal es inalcanzable, −4 por cero en
+  riesgo) + Cobertura 30 (titular y recambio por línea) + Estructura 20
+  (banquillo con valor parado, parches). El reparto de «estrellas TOP» solo
+  puntúa en pretemporada. Un consejo «ok» de una línea no se muestra si esa
+  línea tiene una carencia.
 
 ## Estructura
 

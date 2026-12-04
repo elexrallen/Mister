@@ -32,6 +32,9 @@
     return String(mode).toLowerCase() === "fixed";
   }
 
+  /** Hoy enseña tu once; el ideal de la liga es una comparación a demanda. */
+  let MATCHDAY_MODE = "mine";
+
   /** Estado de ordenación por listado */
   const SORT = {
     market: { key: "priority", dir: "asc" },
@@ -57,12 +60,11 @@
     ],
     squad: [
       { key: "position", label: "Posición" },
-      { key: "price", label: "Precio" },
+      { key: "xpts", label: "Puntos esperados" },
+      { key: "form", label: "Media" },
+      { key: "price", label: "Valor" },
       { key: "delta", label: "Tendencia" },
-      { key: "form", label: "Forma" },
       { key: "lineup", label: "Alineación" },
-      { key: "mister", label: "Media Mister" },
-      { key: "fotmob", label: "FotMob" },
       { key: "name", label: "Nombre" },
     ],
     upgrades: [
@@ -142,15 +144,7 @@
         return ff != null ? Number(ff) : -1;
       },
       lineup: (p) => (p.lineup_prob != null ? Number(p.lineup_prob) : -1),
-      fotmob: (p) => {
-        const fm = p.fotmob_stats || {};
-        const v = fm.rating_promedio ?? (p.external || {}).recent_rating;
-        return v != null ? Number(v) : -1;
-      },
-      mister: (p) => {
-        const v = p.ff_mister_avg ?? (p.external || {}).ff_mister_avg;
-        return v != null ? Number(v) : -1;
-      },
+      xpts: (p) => (p.xpts != null ? Number(p.xpts) : -1),
     },
     upgrades: {
       name: (p) => String(p.name || "").toLowerCase(),
@@ -897,35 +891,28 @@
     const total = sm.total_jornadas || 38;
     const stance = STANCE_LABEL[sm.stance] || "";
     const head = `<div class="season-head">
-        <p class="campaign-kicker">Temporada · J${esc(String(sm.jornadas_jugadas ?? "—"))} de ${esc(String(total))}</p>
+        <p class="campaign-kicker">Enfoque de temporada · J${esc(String(sm.jornadas_jugadas ?? "—"))} de ${esc(String(total))}</p>
         ${stance ? `<span class="season-chip season-chip--${esc(sm.stance)}">${stance}</span>` : ""}
       </div>`;
     let body;
     if (sm.status === "thin") {
       body = `<p class="campaign-phase">Historial corto (${esc(String(sm.jornadas_jugadas ?? 0))} jornadas): enfoque neutral</p>`;
     } else {
-      const pct = sm.p_title != null ? `${Math.round(Number(sm.p_title) * 100)}% título` : "—";
-      const lead = Number(sm.lead);
-      const second = esc(sm.second_name || "");
-      const leadTxt = Number.isFinite(lead)
-        ? lead >= 0
-          ? `+${lead} pts al 2º (${second})`
-          : `${lead} pts con el 1º (${second})`
-        : "";
-      const exposed = (sm.clause_exposure || [])
+      const all = (sm.clause_exposure || []).slice().sort((a, b) => Number(b.xpts || 0) - Number(a.xpts || 0));
+      const exposed = all
         .slice(0, 3)
-        .map((x) => `${esc(x.name)}${x.threats && x.threats.length ? ` (${esc(x.threats.join(", "))} puede)` : ""}`)
+        .map((x) => `${esc(x.name)}${x.threats && x.threats.length ? ` (${esc(x.threats.join(", "))})` : ""}`)
         .join(" · ");
+      const more = all.length > 3 ? ` y ${all.length - 3} más` : "";
       const eco = ((data.league || {}).rules || {}).economy || {};
       const income =
         eco.source === "ledger_real" && eco.expected_gw_cash != null
           ? `<p class="season-line">Ingreso real por jornada: ~${esc(formatMoney(eco.expected_gw_cash))}</p>`
           : "";
-      body = `<p class="campaign-countdown">${esc(pct)}</p>
-        <p class="season-line">${esc(leadTxt)}</p>
-        ${sm.stance_why ? `<p class="campaign-phase">${esc(sm.stance_why)}</p>` : ""}
-        ${seasonSparkline(sm.series)}
-        ${exposed ? `<p class="season-line season-line--warn">Expuestos a cláusula: ${exposed}</p>` : ""}
+      const spark = seasonSparkline(sm.series);
+      body = `${sm.stance_why ? `<p class="season-why">${esc(sm.stance_why)}</p>` : ""}
+        ${spark ? `<div class="season-spark-wrap">${spark}<span class="season-spark-label">Ventaja sobre el 2º por jornada</span></div>` : ""}
+        ${exposed ? `<p class="season-line season-line--warn">Cláusulas a vigilar: ${exposed}${esc(more)}</p>` : ""}
         ${income}`;
     }
     el.innerHTML = head + body;
@@ -1026,7 +1013,21 @@
     const view = currentView();
     const target = data.gw_target_xi || {};
     const yours = data.recommended_xi || {};
-    const useTarget = view === "today" && Array.isArray(target.xi) && target.xi.length;
+    const hasTarget = view === "today" && Array.isArray(target.xi) && target.xi.length > 0;
+    const useTarget = hasTarget && MATCHDAY_MODE === "target";
+    const toggle = document.getElementById("matchday-mode-toggle");
+    if (toggle) {
+      toggle.hidden = !hasTarget;
+      toggle.setAttribute("aria-pressed", useTarget ? "true" : "false");
+      const tgap = (target.coverage || {}).xpts_gap;
+      toggle.textContent = useTarget
+        ? "Volver a mi once"
+        : `Comparar con el once ideal${tgap != null ? ` (+${Number(tgap).toFixed(1)} xPts)` : ""}`;
+      toggle.onclick = () => {
+        MATCHDAY_MODE = MATCHDAY_MODE === "target" ? "mine" : "target";
+        renderMatchday(data);
+      };
+    }
     const rec = useTarget ? target : yours;
     const xi = Array.isArray(rec.xi) ? rec.xi : [];
     const bench = Array.isArray(rec.bench) ? rec.bench : [];
@@ -1043,8 +1044,8 @@
     const kicker = document.getElementById("matchday-kicker");
     if (kicker) {
       kicker.textContent = useTarget
-        ? "Once objetivo de la jornada"
-        : "Tu once óptimo con la plantilla actual";
+        ? "Once ideal de la liga · referencia"
+        : "Tu jornada · once recomendado";
     }
     const title = document.getElementById("matchday-title");
     if (title) title.textContent = `${j} · ${form}`;
@@ -1057,8 +1058,8 @@
       const n = xi.length;
       const gw = (rec.summary && rec.summary.with_gw_signal) || 0;
       const bits = useTarget
-        ? [`Da igual si los tienes (${n}/11)`]
-        : [`Once óptimo desde tu plantilla (${n}/11)`];
+        ? [`Mejor once posible de toda la liga, sea de quien sea`]
+        : [`Lo mejor que puedes alinear (${n}/11)`];
       if (useTarget && coverage.owned_count != null) {
         bits.unshift(`${coverage.owned_count}/${n} en plantilla`);
       }
@@ -1090,15 +1091,17 @@
       elXpts.textContent =
         sum.xpts_total != null ? Number(sum.xpts_total).toFixed(1) : "—";
     }
+    const ownedWrap = document.getElementById("matchday-owned-wrap");
+    if (ownedWrap) ownedWrap.hidden = !useTarget;
     if (elOwned) {
       elOwned.textContent = useTarget
         ? `${coverage.owned_count != null ? coverage.owned_count : 0}/${xi.length || 11}`
         : "—";
     }
     if (elGap) {
-      const gap = coverage.xpts_gap;
-      elGap.textContent = useTarget && gap != null ? Number(gap).toFixed(1) : "—";
-      elGap.classList.toggle("is-alert", useTarget && Number(gap || 0) >= 4);
+      const gap = (target.coverage || {}).xpts_gap;
+      elGap.textContent = hasTarget && gap != null ? `−${Number(gap).toFixed(1)}` : "—";
+      elGap.classList.remove("is-alert");
     }
     if (elRisk) {
       elRisk.textContent = String(sum.risk_slots || 0);
@@ -1241,7 +1244,7 @@
                   : "";
               return `<div class="matchday-xi-card${r.slot_risk ? " is-risk" : ""}${
                 r.ownership === "owned" ? " is-owned" : ""
-              }">
+              }" title="${escapeHtml(r.why || "")}">
                 ${signalBadge(r.signal)}${own}${nearChip}
                 <button type="button" class="player-link" data-player-id="${escapeHtml(
                   String(r.player_id || "")
@@ -1332,13 +1335,59 @@
     }
   }
 
+  function hoursLabel(h) {
+    const n = Number(h);
+    if (!Number.isFinite(n)) return "";
+    if (n <= 0) return "en juego";
+    if (n < 1) return `en ${Math.max(1, Math.round(n * 60))} min`;
+    if (n < 48) {
+      const hh = Math.floor(n);
+      const mm = Math.round((n - hh) * 60);
+      return mm ? `en ${hh} h ${mm} min` : `en ${hh} h`;
+    }
+    return `en ${Math.round(n / 24)} días`;
+  }
+
+  /** Franja de estado: lo que importa al entrar (puesto, ventaja, título, caja). */
   function renderKpis(data) {
     const k = data.kpis || {};
-    document.getElementById("kpi-balance").textContent = formatMoney(k.balance);
-    document.getElementById("kpi-value").textContent = formatMoney(k.squad_value);
-    document.getElementById("kpi-rank").textContent = k.rank != null ? `${k.rank}º` : "—";
-    document.getElementById("kpi-free").textContent =
-      k.top_free_remaining != null ? String(k.top_free_remaining) : "—";
+    const me = data.me || {};
+    const sm = data.season_mode || {};
+    const smOk = seasonActive(sm) && sm.status === "ok";
+    const set = (id, txt) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = txt;
+    };
+    const rank = k.rank ?? me.rank;
+    set("kpi-rank", rank != null ? `${rank}º` : "—");
+    set("kpi-rank-sub", me.points != null ? `${me.points} pts` : "");
+
+    const lead = Number(sm.lead);
+    const leadEl = document.getElementById("kpi-lead");
+    if (smOk && Number.isFinite(lead)) {
+      set("kpi-lead", lead >= 0 ? `+${lead}` : String(lead));
+      set("kpi-lead-sub", sm.second_name ? (lead >= 0 ? `sobre ${sm.second_name}` : `con ${sm.second_name}`) : "pts");
+      if (leadEl) leadEl.classList.toggle("is-negative", lead < 0);
+    } else {
+      set("kpi-lead", "—");
+      set("kpi-lead-sub", "");
+    }
+
+    if (smOk && sm.p_title != null) {
+      set("kpi-title", `${Math.round(Number(sm.p_title) * 100)}%`);
+    } else {
+      set("kpi-title", "—");
+    }
+    const total = sm.total_jornadas || 38;
+    set(
+      "kpi-title-sub",
+      sm.jornadas_jugadas != null ? `J${sm.jornadas_jugadas} de ${total}` : ""
+    );
+
+    set("kpi-balance", formatMoney(k.balance));
+    const gw = hoursLabel(k.hours_to_jornada ?? me.hours_to_jornada);
+    set("kpi-balance-sub", gw ? `Jornada ${gw}` : `Plantilla ${formatMoney(k.squad_value)}`);
+
     renderCampaign(data);
     renderMatchday(data);
     renderObjectives(data);
@@ -1347,15 +1396,18 @@
   function renderObjectives(data) {
     const panel = document.getElementById("objectives-panel");
     if (!panel) return;
+    const collapse = document.getElementById("objectives-collapse");
     const board = data && data.target_board;
     const named = (board && (board.destination_15 || board.perfect_squad)) || [];
     const players = named.filter((r) => r && r.status !== "flex" && r.player_id);
     const flex = (board && board.flex_slots) || named.filter((r) => r && r.status === "flex");
     if (!board || !players.length) {
       panel.hidden = true;
+      if (collapse) collapse.hidden = true;
       return;
     }
     panel.hidden = false;
+    if (collapse) collapse.hidden = false;
 
     const totals = board.totals || {};
     const summary = board.summary || {};
@@ -2770,6 +2822,33 @@
     scoreEl.className = `health-score ${
       score >= 75 ? "health-good" : score >= 50 ? "health-mid" : "health-bad"
     }`;
+    const preseason = (diag.points_phase || "") === "preseason";
+    const breakdown = Array.isArray(diag.salud_breakdown) ? diag.salud_breakdown : [];
+    let bdEl = document.getElementById("health-breakdown");
+    if (!bdEl) {
+      bdEl = document.createElement("div");
+      bdEl.id = "health-breakdown";
+      bdEl.className = "health-breakdown";
+      barsEl.parentNode.insertBefore(bdEl, barsEl);
+    }
+    bdEl.innerHTML = breakdown.length
+      ? breakdown
+          .map((b) => {
+            const max = Number(b.max) || 1;
+            const val = Math.max(0, Math.min(max, Number(b.score) || 0));
+            const ratio = val / max;
+            const tone = ratio >= 0.8 ? "good" : ratio >= 0.5 ? "mid" : "bad";
+            return `<div class="health-bd-row">
+              <span class="health-bd-label">${escapeHtml(b.label || "")}</span>
+              <span class="health-bd-track"><span class="health-bd-fill is-${tone}" style="width:${Math.round(
+                ratio * 100
+              )}%"></span></span>
+              <span class="health-bd-score">${val}/${max}</span>
+              <span class="health-bd-why">${escapeHtml(b.why || "")}</span>
+            </div>`;
+          })
+          .join("")
+      : "";
 
     const fin = diag.financiero || {};
     const dist = fin.budget_distribution || {};
@@ -2814,14 +2893,14 @@
           .join("")}
       </ul>
       ${
-        fin.top_check
+        fin.top_check && preseason
           ? `<p class="budget-note">${escapeHtml(fin.top_check.message || "")}${
               fin.top_check.basis === "ff_mister_mixto" ? " · Base: FF Mister Mixto" : ""
             }</p>`
           : ""
       }
       ${
-        (fin.top_players || []).length
+        (fin.top_players || []).length && preseason
           ? `<ul class="top-players-list">${(fin.top_players || [])
               .slice(0, 6)
               .map((tp) => {
@@ -2837,15 +2916,15 @@
     const lineas = diag.lineas || {};
     const labels = { GK: "Portería", DF: "Defensa", MF: "Medio", FW: "Delantera" };
     const covBadge = (cov) => {
-      if (cov === "critical") return ["badge-alta", "critical"];
-      if (cov === "thin") return ["badge-media", "thin"];
-      return ["badge-mint", "ok"];
+      if (cov === "critical") return ["badge-alta", "critical", "Crítica"];
+      if (cov === "thin") return ["badge-media", "thin", "Justa"];
+      return ["badge-mint", "ok", "OK"];
     };
     linesEl.innerHTML = ["GK", "DF", "MF", "FW"]
       .map((pos) => {
         const L = lineas[pos] || {};
         const cov = L.coverage || (L.status === "critical" ? "critical" : L.status === "warning" ? "thin" : "ok");
-        const [badgeCls, covKey] = covBadge(cov);
+        const [badgeCls, covKey, covLabel] = covBadge(cov);
         const starters = L.starters_real ?? L.starters ?? 0;
         const starterTgt = L.starters_target ?? { GK: 1, DF: 3, MF: 3, FW: 2 }[pos];
         const alts = L.alternates || [];
@@ -2870,23 +2949,25 @@
         return `<div class="line-chip status-${covKey}">
           <div class="line-chip-top">
             <span>${labels[pos]}</span>
-            <span class="badge ${badgeCls}">${cov}</span>
+            <span class="badge ${badgeCls}">${covLabel}</span>
           </div>
-          <p>${escapeHtml(L.message || "—")}</p>
-          <p class="line-depth">Titulares ${starters}/${starterTgt} · usable ${usable}/${ideal}</p>
+          <p>${escapeHtml(L.xi_slot_message || L.message || "—")}</p>
+          <p class="line-depth">Titulares ${starters}/${starterTgt} · útiles ${usable}/${ideal}</p>
           ${altHtml}
         </div>`;
       })
       .join("");
 
     const parches = diag.parches || {};
-    const tips = diag.consejos || [];
+    const allTips = diag.consejos || [];
+    const okTips = allTips.filter((t) => (t.level || "suggestion") === "ok");
+    const tips = allTips.filter((t) => (t.level || "suggestion") !== "ok").slice(0, 4);
     const levelClass = { ok: "tip-ok", suggestion: "tip-suggestion", alert: "tip-alert" };
     const levelIcon = { ok: "Acierto", suggestion: "Sugerencia", alert: "Alerta" };
     const patchTone =
       parches.status === "ok" ? "ok" : parches.status === "critical" ? "alert" : "suggestion";
     tipsEl.innerHTML =
-      (parches.message
+      (parches.message && parches.status === "critical"
         ? `<div class="tip-card tip-${patchTone}">
             <div class="tip-label">Parches · ${parches.count ?? 0}/${parches.ideal ?? 3}</div>
             <p>${escapeHtml(parches.message)}</p>
@@ -2906,7 +2987,10 @@
           </article>`;
             })
             .join("")
-        : `<p class="text-slate-500 text-sm">Sin consejos adicionales.</p>`);
+        : `<p class="text-slate-500 text-sm">Sin carencias: nada que corregir.</p>`) +
+      (okTips.length
+        ? `<p class="tip-ok-summary">Bien: ${okTips.map((t) => escapeHtml(t.title || "")).join(" · ")}</p>`
+        : "");
 
     tipsEl.querySelectorAll("[data-focus-id]").forEach((el) => {
       const go = () => focusPlayer(el.getAttribute("data-focus-id"), "squad");
@@ -2921,7 +3005,13 @@
     renderSquadHealth();
     const diagnosis = DATA.squad_diagnosis || {};
     const alertsBox = document.getElementById("squad-alerts");
-    const alerts = diagnosis.alerts || [];
+    // Las alertas estructurales ya están en el panel de salud: aquí solo bajas y avisos propios.
+    const seenAlert = new Set();
+    const alerts = (diagnosis.alerts || []).filter((a) => {
+      if (a.source === "structural" || seenAlert.has(a.message)) return false;
+      seenAlert.add(a.message);
+      return true;
+    });
     alertsBox.innerHTML = alerts.length
       ? alerts
           .map(
@@ -2930,7 +3020,7 @@
             </div>`
           )
           .join("")
-      : `<p class="text-slate-500 text-sm">Sin alertas de carencia.</p>`;
+      : "";
 
     const f = getFilters();
     const tbody = document.querySelector("#table-squad tbody");
@@ -2953,9 +3043,9 @@
                 p.decelerating ? ` <span class="text-xs text-amber-400">frena</span>` : ""
               }</td>
               <td>${formCell(p)}</td>
+              <td>${p.xpts != null ? Number(p.xpts).toFixed(1) : "—"}</td>
               <td>${p.lineup_prob != null ? `${Math.round(Number(p.lineup_prob) * 100)}%` : "—"}</td>
-              <td>${fotmobCell(p)}</td>
-              <td>${externalStatusBadge(p)} ${signalChips(p)} ${ffAvgLine(p)}</td>
+              <td>${externalStatusBadge(p)} ${signalChips(p)}</td>
             </tr>`
           )
           .join("")
@@ -2983,11 +3073,11 @@
                       kicker: escapeHtml(p.position || "—"),
                       badge: `${externalStatusBadge(p)} ${clauseRankBadge(p)}`,
                       sub: escapeHtml(p.team || ""),
-                      meta: `${ffAvgLine(p)}${signalChips(p)}`,
+                      meta: `${signalChips(p)}`,
                       stats:
-                        tacticalStat("Precio", formatMoney(p.price)) +
-                        tacticalStat("Δ", trendDeltaLabel(p), trendDeltaClass(p)) +
-                        tacticalStat("Forma", formPlain(p)) +
+                        tacticalStat("Valor", formatMoney(p.price)) +
+                        tacticalStat("Media", formPlain(p)) +
+                        tacticalStat("xPts", p.xpts != null ? Number(p.xpts).toFixed(1) : "—") +
                         tacticalStat(
                           "Once",
                           p.lineup_prob != null ? `${Math.round(Number(p.lineup_prob) * 100)}%` : "—"

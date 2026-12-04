@@ -58,7 +58,9 @@ async function load(browser, body) {
   const visible = await page.locator("#season-panel").isVisible();
   const out = await page.evaluate(() => {
     const b = document.getElementById("campaign-banner");
+    const k = document.getElementById("tactical-kpis");
     return { hidden: b.hidden, text: b.textContent.replace(/\s+/g, " "), svg: !!b.querySelector("svg"),
+      kpis: k.textContent.replace(/\s+/g, " "),
       title: document.getElementById("actions-title").textContent };
   });
   await ctx.close();
@@ -72,9 +74,10 @@ function assert(cond, msg) { if (!cond) { console.error("FAIL:", msg); process.e
   try {
     const p = await load(browser, fixture(PROTECT));
     assert(!p.hidden && p.visible, "panel temporada visible de verdad en Hoy");
-    assert(p.text.includes("97% título"), `97% título en: ${p.text}`);
+    assert(p.kpis.includes("Título 97%"), `97% título en la franja: ${p.kpis}`);
     assert(p.text.includes("PROTEGER"), "chip PROTEGER");
-    assert(p.text.includes("+222 pts al 2º (Francisco)"), "ventaja al 2º");
+    assert(p.kpis.includes("+222 sobre Francisco"), `ventaja al 2º en la franja: ${p.kpis}`);
+    assert(!p.text.includes("97%"), "el panel no repite el % de la franja");
     assert(p.text.includes("Mbappé"), "expuesto a cláusula");
     assert(!/blind/i.test(p.text), "nunca sugiere blindar");
     assert(p.text.includes("3.8 M") || p.text.includes("3,8 M"), `ingreso real en: ${p.text}`);
@@ -87,6 +90,7 @@ function assert(cond, msg) { if (!cond) { console.error("FAIL:", msg); process.e
 
     const n = await load(browser, fixture(undefined));
     assert(!n.text.includes("PROTEGER") && !n.text.includes("título"), "sin season_mode: sin panel temporada");
+    assert(n.kpis.includes("Título —"), `sin season_mode la franja no inventa título: ${n.kpis}`);
     assert(n.title === "Movimientos para acercarte", `título por defecto: ${n.title}`);
     assert(n.errors.length === 0, `errores consola sin season_mode: ${n.errors.join(" | ")}`);
   } finally {

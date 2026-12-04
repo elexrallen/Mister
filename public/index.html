@@ -35,7 +35,7 @@
       },
     };
   </script>
-  <link rel="stylesheet" href="./styles.css?v=74" />
+  <link rel="stylesheet" href="./styles.css?v=75" />
   <title>Mister Fantasy Advisor</title>
 </head>
 <body class="bg-ink-950 text-slate-100 font-sans antialiased min-h-screen pb-mobile-nav" data-view="today">
@@ -98,6 +98,29 @@
   </header>
 
   <main class="tactical-main relative max-w-6xl mx-auto px-4 pb-8">
+    <section aria-label="Cómo vas" class="kpi-strip status-strip" id="tactical-kpis">
+      <article class="kpi-card">
+        <p class="kpi-label">Puesto</p>
+        <p id="kpi-rank" class="kpi-value">—</p>
+        <p id="kpi-rank-sub" class="kpi-sub"></p>
+      </article>
+      <article class="kpi-card">
+        <p class="kpi-label">Ventaja</p>
+        <p id="kpi-lead" class="kpi-value">—</p>
+        <p id="kpi-lead-sub" class="kpi-sub"></p>
+      </article>
+      <article class="kpi-card">
+        <p class="kpi-label">Título</p>
+        <p id="kpi-title" class="kpi-value">—</p>
+        <p id="kpi-title-sub" class="kpi-sub"></p>
+      </article>
+      <article class="kpi-card">
+        <p class="kpi-label">Saldo</p>
+        <p id="kpi-balance" class="kpi-value">—</p>
+        <p id="kpi-balance-sub" class="kpi-sub"></p>
+      </article>
+    </section>
+
     <section id="campaign-banner" class="campaign-banner" aria-label="Campeonato" hidden>
       <div id="season-panel" class="season-panel" aria-label="Temporada" hidden></div>
       <div class="campaign-main">
@@ -127,31 +150,24 @@
         <p id="matchday-title" class="matchday-title">Jornada —</p>
         <p id="matchday-summary" class="matchday-summary">—</p>
         <p id="matchday-form-hint" class="matchday-form-hint" hidden></p>
+        <button type="button" id="matchday-mode-toggle" class="matchday-mode-toggle" aria-pressed="false" hidden>Comparar con el once ideal</button>
       </div>
       <div class="matchday-stats">
-        <div>
-          <span class="matchday-stat-label">Formación</span>
-          <span id="matchday-formation" class="matchday-stat-value">—</span>
-        </div>
         <div>
           <span class="matchday-stat-label">xPts del once</span>
           <span id="matchday-xpts" class="matchday-stat-value">—</span>
         </div>
-        <div>
+        <div id="matchday-owned-wrap">
           <span class="matchday-stat-label">En plantilla</span>
           <span id="matchday-owned" class="matchday-stat-value">—</span>
         </div>
         <div>
-          <span class="matchday-stat-label">Δ xPts vs tú</span>
+          <span class="matchday-stat-label" id="matchday-gap-label">Δ vs once ideal</span>
           <span id="matchday-gap" class="matchday-stat-value">—</span>
         </div>
         <div>
           <span class="matchday-stat-label">Ceros en riesgo</span>
           <span id="matchday-risk-count" class="matchday-stat-value">—</span>
-        </div>
-        <div>
-          <span class="matchday-stat-label">Con previa</span>
-          <span id="matchday-start" class="matchday-stat-value">—</span>
         </div>
       </div>
       <div id="matchday-captain" class="matchday-captain" aria-label="Capitán recomendado" hidden></div>
@@ -163,61 +179,6 @@
         <p id="matchday-yours-summary" class="matchday-yours-summary">—</p>
         <div id="matchday-yours-xi" class="matchday-yours-xi"></div>
       </div>
-    </section>
-
-    <section id="objectives-panel" class="objectives-panel" aria-label="15 al KO" hidden>
-      <div class="objectives-main">
-        <p class="objectives-kicker" id="objectives-kicker">15 al KO · once por xPts</p>
-        <p id="objectives-title" class="objectives-title">15 al KO</p>
-        <p id="objectives-summary" class="objectives-summary">—</p>
-      </div>
-      <div class="objectives-stats">
-        <div>
-          <span class="objectives-stat-label">Ciclos</span>
-          <span id="objectives-cycles" class="objectives-stat-value">—</span>
-        </div>
-        <div>
-          <span class="objectives-stat-label">xPts destino</span>
-          <span id="objectives-ep" class="objectives-stat-value">—</span>
-        </div>
-        <div>
-          <span class="objectives-stat-label">Equilibrio</span>
-          <span id="objectives-balance-fit" class="objectives-stat-value">—</span>
-        </div>
-        <div>
-          <span class="objectives-stat-label">Huecos flex</span>
-          <span id="objectives-flex" class="objectives-stat-value">—</span>
-        </div>
-      </div>
-      <div id="objectives-grid" class="objectives-grid" aria-label="Plantilla por líneas"></div>
-      <p id="objectives-sells" class="objectives-sells text-xs text-slate-400" hidden></p>
-      <div id="objectives-watch-wrap" class="objectives-watch-wrap" hidden>
-        <p class="objectives-watch-title">Vigilancia libres</p>
-        <ul id="objectives-watch" class="objectives-watch"></ul>
-      </div>
-      <details id="objectives-path-wrap" class="objectives-path-wrap" hidden>
-        <summary>Próximos ciclos</summary>
-        <ul id="objectives-path" class="objectives-path"></ul>
-      </details>
-    </section>
-
-    <section aria-label="Indicadores clave" class="kpi-strip" id="tactical-kpis">
-      <article class="kpi-card">
-        <p class="kpi-label">Saldo</p>
-        <p id="kpi-balance" class="kpi-value">—</p>
-      </article>
-      <article class="kpi-card">
-        <p class="kpi-label">Valor</p>
-        <p id="kpi-value" class="kpi-value">—</p>
-      </article>
-      <article class="kpi-card">
-        <p class="kpi-label">Ranking</p>
-        <p id="kpi-rank" class="kpi-value">—</p>
-      </article>
-      <article class="kpi-card">
-        <p class="kpi-label">Libres</p>
-        <p id="kpi-free" class="kpi-value">—</p>
-      </article>
     </section>
 
     <section aria-labelledby="actions-title" class="panel panel-flush" id="daily-plan-panel">
@@ -316,13 +277,6 @@
     </section>
 
     <section class="panel !p-0 overflow-hidden" id="browse-section">
-      <div class="tab-bar desktop-tabs" role="tablist" aria-label="Secciones">
-        <button class="tab active" role="tab" aria-selected="true" data-tab="today">Hoy</button>
-        <button class="tab" role="tab" aria-selected="false" data-tab="market">Mercado</button>
-        <button class="tab" role="tab" aria-selected="false" data-tab="squad">Plantilla</button>
-        <button class="tab" role="tab" aria-selected="false" data-tab="radar">Rivales</button>
-      </div>
-
       <div id="tab-market" class="tab-panel active p-3 md:p-6" role="tabpanel">
         <div class="browse-heading tactical-view-head">
           <div>
@@ -369,8 +323,8 @@
           <div class="health-head">
             <div>
               <p class="section-kicker">Estructura</p>
-              <h3 id="health-title" class="section-title">Salud táctica</h3>
-              <p class="section-hint">Lo que tienes ahora · titulares + alternativas por línea</p>
+              <h3 id="health-title" class="section-title">Salud de la plantilla</h3>
+              <p class="section-hint">Nota sobre 100: once (50) · cobertura por líneas (30) · estructura (20)</p>
               <p id="squad-dest-hint" class="section-hint" hidden></p>
             </div>
             <div class="health-score" id="health-score" title="Salud de plantilla">—</div>
@@ -379,6 +333,47 @@
           <div id="line-status" class="line-status mt-4" aria-label="Estado por líneas"></div>
           <div id="health-tips" class="health-tips mt-4" aria-live="polite"></div>
         </section>
+        <details class="plan-collapse mb-6" id="objectives-collapse" hidden>
+          <summary>
+            <span class="section-kicker">Planificación</span>
+            <span class="plan-collapse-title">Plantilla objetivo (15 al KO) y próximos ciclos</span>
+          </summary>
+        <section id="objectives-panel" class="objectives-panel" aria-label="15 al KO" hidden>
+          <div class="objectives-main">
+            <p class="objectives-kicker" id="objectives-kicker">15 al KO · once por xPts</p>
+            <p id="objectives-title" class="objectives-title">15 al KO</p>
+            <p id="objectives-summary" class="objectives-summary">—</p>
+          </div>
+          <div class="objectives-stats">
+            <div>
+              <span class="objectives-stat-label">Ciclos</span>
+              <span id="objectives-cycles" class="objectives-stat-value">—</span>
+            </div>
+            <div>
+              <span class="objectives-stat-label">xPts destino</span>
+              <span id="objectives-ep" class="objectives-stat-value">—</span>
+            </div>
+            <div>
+              <span class="objectives-stat-label">Equilibrio</span>
+              <span id="objectives-balance-fit" class="objectives-stat-value">—</span>
+            </div>
+            <div>
+              <span class="objectives-stat-label">Huecos flex</span>
+              <span id="objectives-flex" class="objectives-stat-value">—</span>
+            </div>
+          </div>
+          <div id="objectives-grid" class="objectives-grid" aria-label="Plantilla por líneas"></div>
+          <p id="objectives-sells" class="objectives-sells text-xs text-slate-400" hidden></p>
+          <div id="objectives-watch-wrap" class="objectives-watch-wrap" hidden>
+            <p class="objectives-watch-title">Vigilancia libres</p>
+            <ul id="objectives-watch" class="objectives-watch"></ul>
+          </div>
+          <details id="objectives-path-wrap" class="objectives-path-wrap" hidden>
+            <summary>Próximos ciclos</summary>
+            <ul id="objectives-path" class="objectives-path"></ul>
+          </details>
+        </section>
+        </details>
         <div id="squad-alerts" class="space-y-2 mb-4"></div>
         <div class="list-sort" data-list="squad" aria-label="Ordenar plantilla"></div>
         <div id="squad-cards" class="card-list"></div>
@@ -388,12 +383,12 @@
               <tr>
                 <th><button type="button" class="th-sort" data-list="squad" data-key="name">Jugador</button></th>
                 <th><button type="button" class="th-sort" data-list="squad" data-key="position">Pos</button></th>
-                <th><button type="button" class="th-sort" data-list="squad" data-key="price">Precio</button></th>
+                <th><button type="button" class="th-sort" data-list="squad" data-key="price">Valor</button></th>
                 <th><button type="button" class="th-sort" data-list="squad" data-key="delta">Δ</button></th>
-                <th><button type="button" class="th-sort" data-list="squad" data-key="form">Forma</button></th>
+                <th><button type="button" class="th-sort" data-list="squad" data-key="form">Media</button></th>
+                <th><button type="button" class="th-sort" data-list="squad" data-key="xpts">xPts</button></th>
                 <th><button type="button" class="th-sort" data-list="squad" data-key="lineup">Alineación</button></th>
-                <th><button type="button" class="th-sort" data-list="squad" data-key="fotmob">FotMob</button></th>
-                <th><button type="button" class="th-sort" data-list="squad" data-key="mister">Mister</button></th>
+                <th>Estado</th>
               </tr>
             </thead>
             <tbody></tbody>
@@ -556,6 +551,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=78" defer></script>
+  <script src="./app.js?v=79" defer></script>
 </body>
 </html>

@@ -532,6 +532,12 @@ def _enrich_line_depth(
     out = {
         **line,
         "status": status,
+        # Si falta recambio, el mensaje de la línea no puede sonar a «cubierta».
+        **(
+            {"message": f"Titular fijo, pero sin recambio útil ({len(usable)}/{ideal_n} jugadores que juegan)."}
+            if starters_ok and not depth_ok
+            else {}
+        ),
         "starters_real": len(starters),
         "starters_target": starter_tgt,
         "alternates_count": len(alternates),

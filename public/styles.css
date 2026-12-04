@@ -3228,8 +3228,7 @@ body[data-view="radar"] .tactical-main > section[aria-label="Filtros"],
 body[data-view="squad"] #daily-plan-panel,
 body[data-view="squad"] #tactical-kpis,
 body[data-view="squad"] #today-opportunities-panel,
-body[data-view="squad"] #campaign-banner,
-body[data-view="squad"] #objectives-panel {
+body[data-view="squad"] #campaign-banner {
   display: none !important;
 }
 
@@ -5263,5 +5262,197 @@ body.action-detail-open {
     max-height: min(82vh, 36rem);
     border-radius: 0.35rem;
     border-bottom: 1px solid #2a3946;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Claridad v75: franja de estado, Hoy en orden de decisión, salud explicada   */
+/* -------------------------------------------------------------------------- */
+
+/* Orden de Hoy: cómo vas → tu jornada → qué hacer → enfoque → mercado */
+body[data-view="today"] #tactical-kpis { order: 0; }
+body[data-view="today"] #matchday-panel { order: 1; }
+body[data-view="today"] #daily-plan-panel { order: 2; }
+body[data-view="today"] #campaign-banner.campaign-banner--season { order: 3; }
+body[data-view="today"] #today-opportunities-panel { order: 4; }
+body[data-view="today"] #automation-panel { order: 5; }
+
+/* Plantilla: sin el once (vive en Hoy) ni filtros de mercado */
+body[data-view="squad"] #matchday-panel,
+body[data-view="squad"] .tactical-main > section[aria-label="Filtros"] {
+  display: none !important;
+}
+
+/* Franja de estado: 4 cifras, 2×2 en móvil */
+body[data-view="today"] #tactical-kpis.status-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 768px) {
+  body[data-view="today"] #tactical-kpis.status-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+body[data-view="today"] #tactical-kpis.status-strip .kpi-card:nth-child(4) {
+  display: block;
+}
+.status-strip .kpi-sub {
+  margin: 0.15rem 0 0;
+  font-size: 0.72rem;
+  color: #8d9aa5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.status-strip .kpi-value.is-negative {
+  color: #fb7185;
+}
+
+/* Conmutador once propio ↔ once ideal */
+.matchday-mode-toggle {
+  margin-top: 0.6rem;
+  align-self: flex-start;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(15, 23, 42, 0.6);
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.matchday-mode-toggle:hover,
+.matchday-mode-toggle[aria-pressed="true"] {
+  border-color: rgba(45, 212, 191, 0.6);
+  color: #5eead4;
+}
+#matchday-owned-wrap[hidden] {
+  display: none !important;
+}
+
+/* Panel de temporada sin cifras repetidas */
+.season-why {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: #e2e8f0;
+}
+.season-spark-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+.season-spark-label {
+  font-size: 0.7rem;
+  color: #8d9aa5;
+}
+
+/* Planificación colapsada en Plantilla */
+.plan-collapse {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 1rem;
+  background: rgba(7, 11, 20, 0.55);
+}
+.plan-collapse > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.9rem 1rem;
+}
+.plan-collapse > summary::-webkit-details-marker {
+  display: none;
+}
+.plan-collapse > summary::after {
+  content: "Mostrar";
+  font-size: 0.72rem;
+  color: #5eead4;
+}
+.plan-collapse[open] > summary::after {
+  content: "Ocultar";
+}
+.plan-collapse-title {
+  font-weight: 600;
+  color: #e2e8f0;
+}
+.plan-collapse > .objectives-panel {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 0 0 1rem 1rem;
+}
+
+/* Desglose de la nota de salud */
+.health-breakdown {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+.health-bd-row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr 3rem;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  font-size: 0.8rem;
+}
+.health-bd-label {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+.health-bd-track {
+  height: 0.45rem;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.15);
+  overflow: hidden;
+}
+.health-bd-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+.health-bd-fill.is-good { background: #2dd4bf; }
+.health-bd-fill.is-mid { background: #fbbf24; }
+.health-bd-fill.is-bad { background: #fb7185; }
+.health-bd-score {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #e2e8f0;
+}
+.health-bd-why {
+  grid-column: 2 / -1;
+  font-size: 0.72rem;
+  color: #8d9aa5;
+}
+.tip-ok-summary {
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  color: #8d9aa5;
+}
+
+/* Bloques vacíos del panel de jornada (capitán desactivado, sin riesgos) */
+#matchday-panel [hidden] {
+  display: none !important;
+}
+
+/* El «por qué» (fórmula de xPts) va en el tooltip de la tarjeta: la lista cabe de un vistazo */
+.matchday-xi-card .matchday-why,
+.matchday-bench .matchday-why {
+  display: none;
+}
+
+/* El registro de automatización es auditoría: solo al final de Hoy */
+body[data-view="market"] #automation-panel,
+body[data-view="squad"] #automation-panel,
+body[data-view="radar"] #automation-panel {
+  display: none !important;
+}
+
+/* Once en dos columnas en móvil: cabe de un vistazo */
+@media (max-width: 767px) {
+  .matchday-xi-rows {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
   }
 }
