@@ -84,6 +84,7 @@ from competitive_actions import (
     resolve_hours_to_jornada,
     resolve_solvency_deadline,
     rival_demand_for_position,
+    planned_sale_coverage,
     sells_settle_before_deadline,
     sells_settle_before_d1,
     set_matchday_phase,
@@ -1941,7 +1942,11 @@ def build_action_plan(
         cash_lag_hours=cash_lag,
     ):
         sell_proceeds_timely = float(funding.get("funding_shortfall") or 0)
-        liquidity_coverage = offer_coverage + listed_vm * 0.5
+        liquidity_coverage = (
+            offer_coverage
+            + listed_vm * 0.5
+            + planned_sale_coverage(funding, listed_vm=listed_vm)
+        )
 
     for o in opportunities:
         ext = o.get("external") or {}
@@ -2373,9 +2378,16 @@ def build_action_plan(
                 )
             else:
                 buy_now = False
-                if solvency_blocked or bf == "blocked":
+                if fin.get("block_reason") == "ko_cover":
+                    why_parts.append(
+                        "te dejaría en negativo al empezar la jornada "
+                        f"(caja {balance:,.0f} €, cuesta {cost:,.0f} €)"
+                    )
+                elif solvency_blocked or bf == "blocked":
                     why_parts.append(
                         f"supera techo Mister ({ceiling_txt:,.0f} €)"
+                        if cost > ceiling_txt
+                        else f"fuera de margen (hace falta ~{cost:,.0f} €)"
                     )
                 elif crowds_out:
                     why_parts.append(
@@ -2570,7 +2582,12 @@ def build_action_plan(
                 ff = o.get("ff_mister_avg")
                 if ff is not None:
                     wait_bits.append(f"FF media {float(ff):.1f}")
-            if bf == "blocked":
+            if bf == "blocked" and fin.get("block_reason") == "ko_cover":
+                wait_bits.append(
+                    "te dejaría en negativo al empezar la jornada: "
+                    "lista una venta que cobre antes"
+                )
+            elif bf == "blocked":
                 wait_bits.append(
                     f"supera techo Mister (~{float(fin.get('bid_cap') or 0):,.0f} €)"
                     if cost > float(fin.get("bid_cap") or 0)

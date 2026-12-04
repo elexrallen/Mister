@@ -364,6 +364,31 @@ def sells_settle_before_deadline(
     return lag <= max(0.0, float(hours_to_deadline) - buffer)
 
 
+# Venta planificada aún sin listar: misma prudencia que un listado (oferta CPU
+# por debajo del VM o que no llegue a tiempo).
+PLANNED_SALE_HAIRCUT = 0.5
+
+
+def planned_sale_coverage(funding: dict[str, Any] | None, *, listed_vm: float = 0.0) -> float:
+    """
+    Caja que aportarían las ventas que el propio plan recomienda.
+
+    `funding.totals.sell_to_fund` es el VM de los descartes del 15 objetivo.
+    Sin contarlo, un fichaje financiado con esa venta salía «fuera de caja»
+    aunque el cobro llegase antes de la jornada (Okafor vs Yalcouyé, 4-dic).
+    Lo ya listado se descuenta: ese VM entra por `listed_vm`.
+    """
+    if not isinstance(funding, dict):
+        return 0.0
+    totals = funding.get("totals") if isinstance(funding.get("totals"), dict) else {}
+    try:
+        planned = float(totals.get("sell_to_fund") or funding.get("sell_to_fund") or 0)
+    except (TypeError, ValueError):
+        return 0.0
+    pending = max(0.0, planned - max(0.0, float(listed_vm or 0)))
+    return round(pending * PLANNED_SALE_HAIRCUT, 0)
+
+
 def sells_settle_before_d1(
     *,
     hours_to_jornada: float | None,

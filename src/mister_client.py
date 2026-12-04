@@ -2819,38 +2819,22 @@ def fetch_live_league(community_id: str | int | None = None) -> dict[str, Any] |
     debt_lvl = comm_row.get("max_debt") if comm_row else None
     if debt_lvl is None:
         debt_lvl = (admin_data or {}).get("max_debt") if isinstance(admin_data, dict) else None
+    if debt_lvl is None and isinstance(admin_data, dict):
+        debt_lvl = (admin_data.get("community") or {}).get("max_debt") if isinstance(admin_data.get("community"), dict) else None
     try:
-        from datetime import date as date_cls
-
         from rival_finances import (
             load_finance_snapshot,
             parse_feed_ajax_cards,
             parse_feed_prizes,
             parse_feed_transfers,
+            resolve_league_start,
             run_rival_finances,
             snapshot_needs_bootstrap,
-            sorteo_date_from_ts,
             start_mode_for_league,
         )
 
         ov = dict(config.LEAGUE_OVERRIDES.get(cid) or {})
-        raw_sorteo = ov.get("sorteo_date")
-        if isinstance(raw_sorteo, str) and raw_sorteo:
-            try:
-                y, m, d = (int(x) for x in raw_sorteo.split("-")[:3])
-                sorteo = date_cls(y, m, d)
-            except (TypeError, ValueError):
-                sorteo = sorteo_date_from_ts(
-                    fg_user.get("created_ts") or fg_user.get("uc_created")
-                )
-        else:
-            sorteo = sorteo_date_from_ts(
-                fg_user.get("created_ts") or fg_user.get("uc_created")
-            )
-        start_budget = float(
-            ov.get("starting_budget")
-            or getattr(config, "DEFAULT_STARTING_BUDGET", 50_000_000)
-        )
+        sorteo, start_budget, sorteo_source = resolve_league_start(ov, fg_user, admin_data)
         smode = start_mode_for_league(
             str(fg_user.get("type") or ""),
             str(fg_user.get("mode") or ""),
@@ -2939,6 +2923,7 @@ def fetch_live_league(community_id: str | int | None = None) -> dict[str, Any] |
         )
         finance_meta["profiles_meta"] = prof_meta
         finance_meta["feed_ajax"] = feed_ajax_meta
+        finance_meta["sorteo_source"] = sorteo_source
         log.info(
             "Finanzas rivales: mode=%s reason=%s profiles=%s ledger=%s prizes=%s me_est=%s me_err=%s",
             finance_meta.get("update_mode"),

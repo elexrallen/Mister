@@ -53,11 +53,13 @@ _id_cache: dict[str, int | None] = {}
 
 
 def _defaults(*, source: str = "skip") -> dict[str, Any]:
+    # Sin dato es None, no 0: «0 minutos» se lee como «no juega» en ventas,
+    # titularidad real y suelo de alineación.
     return {
         "rating_promedio": None,
-        "minutos_ultimos_5": 0,
-        "goles_ultimos_5": 0,
-        "xg_promedio": 0.0,
+        "minutos_ultimos_5": None,
+        "goles_ultimos_5": None,
+        "xg_promedio": None,
         "fotmob_id": None,
         "matched_name": None,
         "match_score": 0,
@@ -309,6 +311,14 @@ def _match_xg(m: dict[str, Any]) -> float | None:
 
 
 def _stats_from_matches(recent: list[dict[str, Any]]) -> dict[str, Any]:
+    if not recent:
+        # Ningún partido parseado: no sabemos cuánto jugó.
+        return {
+            "rating_promedio": None,
+            "minutos_ultimos_5": None,
+            "goles_ultimos_5": None,
+            "xg_promedio": None,
+        }
     played = [m for m in recent if _match_minutes(m) > 0][:5]
     if not played:
         # algunos feeds ponen rating sin minutes explícitos
