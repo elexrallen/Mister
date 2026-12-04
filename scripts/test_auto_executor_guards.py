@@ -201,6 +201,30 @@ def test_flip_runs_without_league_automation() -> None:
     _assert(_ids(d) == ["21"], d.get("skipped"))
 
 
+def test_flip_on_skips_non_flip_moves() -> None:
+    """Caso real (Liga del patio, 4-dic): Koundé y R. Hernández, congelados,
+    se listaron porque una venta de la cola normal se coló en el plan de reventa."""
+    flip_move = _bid("21", 1 * M, flip_play=True, is_xi_starter=False, rising=True, delta_5d=0.006)
+    frozen_sale = _listing("18186", 5.4 * M, name="J. Koundé", source="action_plan", is_xi_starter=False)
+    d = ax.plan_operations(
+        cycle_plan={
+            "flip": {"enabled": True},
+            "constraints": {
+                "balance": 10 * M,
+                "spendable": 10 * M,
+                "free_slots_after_accepts": 4,
+                "sale_remaining": 5,
+            },
+            "moves": [flip_move, frozen_sale],
+        },
+        settings=_settings(enabled=False, kill_switch_off=True, league_registered=False, env_killed=False),
+        now=NOW,
+    )
+    _assert("18186" not in _ids(d), d["operations"])
+    _assert("reventa" in _skip_reason(d, "18186"), d["skipped"])
+    _assert(_ids(d) == ["21"], d["skipped"])
+
+
 def test_env_kill_blocks_flip_too() -> None:
     d = ax.plan_operations(
         cycle_plan={"flip": {"enabled": True}, "constraints": {"balance": 20 * M, "spendable": 20 * M, "free_slots_after_accepts": 2}, "moves": [_bid("1", M, flip_play=True)]},
@@ -1331,6 +1355,7 @@ TESTS = [
     test_kill_switch_blocks_everything,
     test_unregistered_league_never_runs,
     test_flip_runs_without_league_automation,
+    test_flip_on_skips_non_flip_moves,
     test_env_kill_blocks_flip_too,
     test_flip_leagues_join_the_run_list,
     test_action_not_in_allowed_actions_is_skipped,
