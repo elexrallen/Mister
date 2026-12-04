@@ -1,6 +1,6 @@
 # Modo temporada, historial de clasificación y premios reales
 
-Fecha: 2026-12-04 · Estado: borrador para aprobación
+Fecha: 2026-12-04 · Estado: aprobado
 
 ## Intención
 
@@ -30,7 +30,7 @@ Situación que lo motiva (J15, Liga del patio): 949 pts vs 727 del 2º, ~68 vs
 - Optimizar cada decisión simulando su efecto en P(título) (opción C,
   descartada: el modelo de xPts aún falla ~2,3 pts de MAE).
 - Arreglar el sesgo del xPts o la auditoría `xi_vs_naive` (trabajo aparte).
-- Ejecutar blindajes o subidas de cláusula (cuestan créditos; ver Preguntas).
+- Recomendar o ejecutar blindajes o subidas de cláusula: cuestan créditos y el usuario no los usa.
 - Rediseñar la pestaña Hoy entera; solo se añade el panel.
 
 ## Anti-objetivos (sería un fracaso aunque funcione)
@@ -180,10 +180,11 @@ En `consolidar` los ajustes valen la mitad; en `remontar` 1 y 2 no actúan
 3. **Exposición a cláusula** (nuevo bloque en `squad_notes` + panel): por cada
    jugador propio clausulable ahora (sin escudo, reglas de cláusula
    permitidas), si `cláusula ≤ bid_cap_estimated` de una amenaza → riesgo,
-   ordenado por xPts que perderías en el once. Recomendación textual
-   ("blíndalo con créditos si los usas" / "ten un recambio titular en la
-   línea"). Si la línea quedaría sin titular, el motor sube la prioridad de
-   un fichaje de profundidad en esa línea.
+   ordenado por xPts que perderías en el once. El usuario no usa créditos:
+   no se sugiere blindar. La protección es **profundidad**: si un robo dejaría
+   la línea sin titular, el motor marca `depth_need` en esa línea y sube la
+   prioridad de un fichaje titular para ella (+25 en `priority_score_buy`),
+   con el porqué ("cubre a Mbappé, clausulable por Francisco").
 4. **Freno a la compraventa**: en `proteger`, no se abren posiciones nuevas
    de flip y se descartan `buy_now` < 1 M que no cubran hueco del once ni
    profundidad marcada por el punto 3 (motivo visible en `flip_skipped` /
@@ -227,6 +228,7 @@ Los títulos "Movimientos para acercarte" / "Reventa" cambian según enfoque
 
 - Enfoque B, en dos fases.
 - Cuando chocan, manda asegurar el título. No hay bote final.
+- No usa créditos: la protección frente a cláusulas es profundidad, no blindaje.
 
 ## Decisiones mías (corregibles)
 
