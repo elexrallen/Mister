@@ -1,0 +1,12 @@
+{
+  "$comment": "Modo temporada: probabilidad de título y enfoque. protect_at/chase_below son cortes de P(título). knobs: interruptor por ajuste del motor. MISTER_SEASON_MODE_OFF=1 lo apaga todo.",
+  "enabled": true,
+  "total_jornadas": 38,
+  "simulations": 10000,
+  "seed": 20261204,
+  "shrink_k": 6,
+  "min_jornadas": 4,
+  "protect_at": 0.80,
+  "chase_below": 0.35,
+  "knobs": {"xi_reliability": true, "deny_threats": true, "clause_depth": true, "churn_brake": true}
+}

@@ -157,6 +157,12 @@ def slim_decisions(payload: dict[str, Any]) -> dict[str, Any]:
         "squad_ids": squad_ids,
         "actions": actions,
         "allocation": slim_allocation(payload),
+        "stance": (payload.get("season_mode") or {}).get("stance")
+        if isinstance(payload.get("season_mode"), dict)
+        else None,
+        "season_knobs": (payload.get("season_mode") or {}).get("weights")
+        if isinstance(payload.get("season_mode"), dict)
+        else None,
     }
 
 

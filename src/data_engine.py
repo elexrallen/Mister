@@ -124,6 +124,7 @@ from market_cycle import (
 from cycle_plan import attach_value_trends, build_cycle_plan, squad_value_summary
 import season_ledger
 from league_rules import economy_from_ledger
+from season_mode import KNOBS as SEASON_KNOBS, compute_season_mode
 
 logging.basicConfig(
     level=logging.INFO,
@@ -2914,6 +2915,31 @@ def update_season_ledger(
     return led
 
 
+def build_season_mode(
+    ledger: dict[str, Any],
+    league: dict[str, Any],
+    my_uc: str,
+    economy: dict[str, Any] | None,
+) -> dict[str, Any]:
+    """Probabilidad de título y enfoque. Nunca lanza: si falla, enfoque neutral."""
+    try:
+        return compute_season_mode(
+            ledger,
+            _standings_rows(league),
+            my_uc,
+            rivals=[r for r in league.get("rivals") or [] if isinstance(r, dict)],
+            economy=economy,
+        )
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Modo temporada falló: %s", exc)
+        return {
+            "status": "unavailable",
+            "error": str(exc),
+            "stance": "consolidar",
+            "weights": {k: 0.0 for k in SEASON_KNOBS},
+        }
+
+
 def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
     t0 = datetime.now(timezone.utc)
     league_cfg = dict(league_cfg or config.get_league())
@@ -3088,6 +3114,12 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         league_rules["economy"] = economy_from_ledger(
             league_rules["economy"], season_led, str(live_meta.get("id_uc") or "")
         )
+    season_mode = build_season_mode(
+        season_led,
+        league if isinstance(league, dict) else {},
+        str(live_meta.get("id_uc") or (league.get("me") or {}).get("team_id") or ""),
+        league_rules.get("economy") if isinstance(league_rules.get("economy"), dict) else None,
+    )
     league_cfg = merge_rules_into_league_cfg(league_cfg, league_rules)
     market_mode = config.league_market_mode(league_cfg)
     fixed_market = market_mode == "fixed"
@@ -4443,6 +4475,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         "clauses_ranking": clauses_ranking,
         "recommendations": recommendations,
         "squad_notes": squad_notes,
+        "season_mode": season_mode,
         "daily_playbook": playbook,
         "matchday": matchday_meta,
         "gw_xi_advice": gw_xi_advice,
