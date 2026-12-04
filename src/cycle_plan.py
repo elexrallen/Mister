@@ -2164,6 +2164,11 @@ def merge_action_plan_moves(
     """
     if not isinstance(cycle_plan, dict):
         return cycle_plan
+    flip = cycle_plan.get("flip")
+    if isinstance(flip, dict) and flip.get("enabled"):
+        # Reventa encendida: la plantilla está congelada y el ciclo es el del
+        # libro de reventa. La cola normal no puede listar ni fichar por encima.
+        return cycle_plan
     rows_by_id = rows_by_id or {}
     moves = list(cycle_plan.get("moves") or [])
     have = {(m.get("kind"), str(m.get("player_id") or "")) for m in moves}

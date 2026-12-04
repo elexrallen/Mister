@@ -58,6 +58,20 @@ def test_nothing_to_add_keeps_plan() -> None:
     assert out is EMPTY
 
 
+def test_flip_on_keeps_frozen_squad_out() -> None:
+    """Caso real (Liga del patio, 4-dic): con la reventa encendida se listaron
+    Koundé y R. Hernández, congelados, porque la cola normal se colaba en el ciclo."""
+    flip_plan = {
+        "narrative": "Plantilla congelada (23).",
+        "moves": [],
+        "counts": {"bid": 0, "list": 0, "clause": 0, "accept": 0},
+        "flip": {"enabled": True, "frozen_count": 23},
+    }
+    out = merge_action_plan_moves(flip_plan, ACTION_PLAN)
+    assert out is flip_plan
+    assert out["moves"] == []
+
+
 def main() -> None:
     tests = [v for k, v in globals().items() if k.startswith("test_") and callable(v)]
     for fn in tests:

@@ -511,6 +511,12 @@ def plan_operations(
         if kind == KIND_BID and _is_offer_to_rival(move):
             # Las pujas son solo a libres. Un listado de rival no se convierte en oferta.
             continue
+        if flip_on and not move.get("flip_play"):
+            # Con la reventa encendida solo manda el libro de reventa: un
+            # movimiento ajeno (p. ej. una venta de la cola normal) podría
+            # tocar la plantilla congelada.
+            skip(move, kind, "reventa encendida: solo se ejecutan movimientos de reventa")
+            continue
         if kind in by_phase:
             by_phase[kind].append(move)
 
