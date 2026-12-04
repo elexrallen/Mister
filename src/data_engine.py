@@ -122,6 +122,7 @@ from market_cycle import (
     resolve_market_cycle,
 )
 from cycle_plan import attach_value_trends, build_cycle_plan, squad_value_summary
+import season_ledger
 
 logging.basicConfig(
     level=logging.INFO,
@@ -2855,6 +2856,63 @@ def build_action_plan(
 # Orquestación
 # ---------------------------------------------------------------------------
 
+def _standings_rows(league: dict[str, Any]) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    me = league.get("me") if isinstance(league.get("me"), dict) else {}
+    if me.get("team_id") and me.get("points") is not None:
+        rows.append({"team_id": me.get("team_id"), "manager": me.get("manager"), "points": me.get("points")})
+    for r in league.get("rivals") or []:
+        if isinstance(r, dict) and r.get("team_id") and r.get("points") is not None:
+            rows.append({"team_id": r.get("team_id"), "manager": r.get("manager"), "points": r.get("points")})
+    return rows
+
+
+def honest_live_early(mister_source: str | None, live_meta: dict[str, Any]) -> bool:
+    """Solo datos reales de Mister alimentan el historial (el mock no)."""
+    return mister_source == "api" or bool(live_meta.get("honest_mode"))
+
+
+def update_season_ledger(
+    community_id: str | None,
+    cards: list[dict[str, Any]] | None,
+    standings: list[dict[str, Any]] | None,
+    matchday: dict[str, Any] | None,
+) -> dict[str, Any]:
+    """Carga, ingiere y guarda el historial de liga. Nunca lanza."""
+    cid = str(community_id or "").strip()
+    if not cid:
+        return season_ledger.empty_ledger("")
+    try:
+        led = season_ledger.load_ledger(cid)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Historial de liga: no se pudo cargar (%s)", exc)
+        return season_ledger.empty_ledger(cid)
+    try:
+        clean = [c for c in (cards or []) if isinstance(c, dict)]
+        added = season_ledger.ingest_feed_cards(led, clean)
+        md = matchday if isinstance(matchday, dict) else {}
+        jornada = md.get("jornada")
+        try:
+            jornada_i = int(jornada) if jornada is not None else None
+        except (TypeError, ValueError):
+            jornada_i = None
+        diff = season_ledger.ingest_standings_diff(
+            led, standings or [], jornada=jornada_i, gameweek_status=md.get("gameweek_status")
+        )
+        if added or diff or not season_ledger.ledger_path(cid).exists():
+            season_ledger.save_ledger(led)
+        log.info(
+            "Historial de liga %s: +%s jornadas feed, diff=%s, total=%s",
+            cid,
+            added,
+            diff,
+            len(led.get("gameweeks") or {}),
+        )
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Historial de liga falló: %s", exc)
+    return led
+
+
 def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
     t0 = datetime.now(timezone.utc)
     league_cfg = dict(league_cfg or config.get_league())
@@ -2903,6 +2961,13 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         raw_sales = league.pop("sales_state", None)
         if isinstance(raw_sales, dict):
             sales_state = raw_sales
+    feed_cards = league.pop("feed_cards", None) if isinstance(league, dict) else None
+    season_led = update_season_ledger(
+        str(live_meta.get("id_community") or league_cfg.get("id_community") or "") if honest_live_early(mister_source, live_meta) else None,
+        feed_cards if isinstance(feed_cards, list) else [],
+        _standings_rows(league) if isinstance(league, dict) else [],
+        gw_bundle.get("matchday") if isinstance(gw_bundle, dict) else None,
+    )
     honest_live = mister_source == "api" or bool(live_meta.get("honest_mode"))
 
     # Preferir competición real de la sesión si vino en live_meta

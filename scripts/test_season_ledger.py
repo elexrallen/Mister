@@ -121,6 +121,27 @@ def test_save_load_roundtrip_and_backfill_flag() -> None:
             season_ledger.LEDGER_DIR = orig
 
 
+def test_update_season_ledger_failsoft() -> None:
+    from data_engine import update_season_ledger
+
+    with tempfile.TemporaryDirectory() as tmp:
+        orig = season_ledger.LEDGER_DIR
+        season_ledger.LEDGER_DIR = Path(tmp)
+        try:
+            led = update_season_ledger(
+                "55",
+                [{"category": "gameweek_end", "data": "basura"}, None, 7],
+                [],
+                {"jornada": 15, "gameweek_status": "unstarted"},
+            )
+            assert led["gameweeks"] == {}
+            led = update_season_ledger("55", [card(4044, 3, "1", 60)], [], None)
+            assert led["gameweeks"]["4044"]["rows"]["1"]["points"] == 60
+            assert season_ledger.load_ledger("55")["gameweeks"]
+        finally:
+            season_ledger.LEDGER_DIR = orig
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

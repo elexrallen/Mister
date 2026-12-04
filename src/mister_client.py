@@ -2793,6 +2793,7 @@ def fetch_live_league(community_id: str | int | None = None) -> dict[str, Any] |
         id_competition_i = None
 
     finance_meta: dict[str, Any] = {}
+    feed_cards_out: list[dict[str, Any]] = []
     cid = str(community)
     comms = fg_user.get("communities") if isinstance(fg_user.get("communities"), dict) else {}
     comm_row = comms.get(cid) if isinstance(comms.get(cid), dict) else {}
@@ -2850,12 +2851,19 @@ def fetch_live_league(community_id: str | int | None = None) -> dict[str, Any] |
         seen_ids = set(str(x) for x in (snap or {}).get("seen_ids") or [])
         seen_fps = set(str(x) for x in (snap or {}).get("seen_fps") or [])
         # Incremental: paramos al llegar a tarjetas ya aplicadas. Bootstrap: feed entero.
+        try:
+            from season_ledger import needs_backfill
+
+            ledger_boot = needs_backfill(cid)
+        except Exception:  # noqa: BLE001
+            ledger_boot = False
         feed_cards, feed_ajax_meta = fetch_feed_cards(
-            stop_on_caught_up=not need_boot,
+            stop_on_caught_up=not need_boot and not ledger_boot,
             seen_ids=seen_ids,
             seen_fps=seen_fps,
         )
         feed_tx, feed_pr = parse_feed_ajax_cards(feed_cards)
+        feed_cards_out = [c for c in feed_cards if isinstance(c, dict) and str(c.get("category") or "").startswith("gameweek_end")]
         if not feed_tx and not feed_pr:
             feed_tx = parse_feed_transfers(feed_html)
             feed_pr = parse_feed_prizes(feed_html)
@@ -3015,6 +3023,7 @@ def fetch_live_league(community_id: str | int | None = None) -> dict[str, Any] |
         "owned_across_league": sorted(owned),
         "pool_top": free_pool,
         "pool_all": full_pool,
+        "feed_cards": feed_cards_out,
         "gameweek": gameweek,
         "_live_meta": {
             "balance_ok": bool(balance_data or bal),

@@ -252,6 +252,7 @@ jobs:
           git add public/data/latest_data.json public/data/leagues.json public/data/leagues/ || true
           git add public/data/leagues/*/flip_mode.json || true
           git add cache/rival_finances/ || true
+          git add cache/season_ledger/ || true
           echo "flip_mode.json en el commit:"
           git diff --cached --name-only | grep flip_mode || echo "(ninguno)"
           if git diff --staged --quiet; then
