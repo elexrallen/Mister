@@ -1388,7 +1388,28 @@ def test_late_floor_does_not_sell_after_flip_is_off() -> None:
     _assert("Reventa apagada." in (plan.get("narrative") or ""), plan.get("narrative"))
 
 
+def test_allow_new_false_opens_nothing() -> None:
+    squad = [_player(str(i), name=f"P{i}", vm=1 * M, ask=1 * M) for i in range(18)]
+    market = [_player("21", name="Soler", vm=6 * M, ask=6 * M, prev=6 * M - 50_000)]
+    plan, _book = build_flip_cycle(
+        book=fresh_book(),
+        enabled=True,
+        squad=squad,
+        market=market,
+        sales_state={},
+        me={"balance": 30 * M},
+        league_rules=_rules(max_squad=25),
+        now=NOW,
+        allow_new=False,
+        **_open_window(),
+    )
+    _assert(not any(m["kind"] == "bid" for m in plan["moves"]), plan["moves"])
+    why = [s.get("why") for s in plan["flip_skipped"] if s.get("player_id") == "21"]
+    _assert(why == ["modo proteger: sin reventa nueva"], plan["flip_skipped"])
+
+
 def main() -> None:
+    test_allow_new_false_opens_nothing()
     test_daily_change_is_euros()
     test_bid_premium_and_margin()
     test_cash_keeps_the_wider_margin()

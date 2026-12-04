@@ -87,6 +87,10 @@ from competitive_actions import (
     sells_settle_before_deadline,
     sells_settle_before_d1,
     set_matchday_phase,
+    CHURN_BRAKE_WHY,
+    apply_churn_brake,
+    season_context,
+    season_weight,
     set_depth_need_positions,
     set_season_stance,
     solvency_strict_window,
@@ -2971,6 +2975,72 @@ def attach_clause_exposure(
         log.warning("Exposición a cláusula falló: %s", exc)
 
 
+def _brake_args() -> dict[str, Any]:
+    return {
+        "weight": season_weight("churn_brake"),
+        "depth_need_positions": season_context().get("depth_need_positions") or set(),
+    }
+
+
+def brake_queue(
+    action_plan: list[dict[str, Any]],
+    daily_package: dict[str, Any] | None,
+) -> tuple[list[dict[str, Any]], dict[str, Any] | None]:
+    """Freno a la compraventa sobre la cola y el paquete diario. Nunca lanza."""
+    try:
+        plan, braked = apply_churn_brake(action_plan, **_brake_args())
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Freno a la compraventa (cola) falló: %s", exc)
+        return action_plan, daily_package
+    if not braked or not isinstance(daily_package, dict):
+        return plan, daily_package
+    ids = {str(b.get("player_id")) for b in braked}
+
+    def _pid(x: Any) -> str:
+        return str((x or {}).get("player_id")) if isinstance(x, dict) else ""
+
+    pkg = dict(daily_package)
+    lines = []
+    for line in pkg.get("lines") or []:
+        if not isinstance(line, dict) or _pid(line.get("intent")) in ids:
+            continue
+        if _pid(line.get("hedge")) in ids:
+            line = {**line, "hedge": None, "hedge_status": "not_needed"}
+        lines.append(line)
+    pkg["lines"] = lines
+    for key in ("primary", "secondary"):
+        if _pid(pkg.get(key)) in ids:
+            pkg[key] = None
+    pkg["n_intents"] = len(lines)
+    pkg["n_buys"] = len(lines) + sum(1 for ln in lines if ln.get("hedge"))
+    pkg["season_braked"] = sorted(ids)
+    return plan, pkg
+
+
+def brake_cycle_plan(cycle_plan: dict[str, Any]) -> dict[str, Any]:
+    """Freno a la compraventa sobre las pujas del plan del ciclo. Nunca lanza."""
+    if not isinstance(cycle_plan, dict):
+        return cycle_plan
+    try:
+        moves, braked = apply_churn_brake(list(cycle_plan.get("moves") or []), **_brake_args())
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Freno a la compraventa (ciclo) falló: %s", exc)
+        return cycle_plan
+    if not braked:
+        return cycle_plan
+    out = dict(cycle_plan)
+    out["moves"] = moves
+    counts = dict(out.get("counts") or {})
+    counts["bid"] = sum(1 for m in moves if isinstance(m, dict) and m.get("kind") == "bid")
+    out["counts"] = counts
+    out["season_skipped"] = [
+        {"kind": "bid", "player_id": b.get("player_id"), "name": b.get("name"),
+         "amount": b.get("amount"), "why": CHURN_BRAKE_WHY, "status": "descartada"}
+        for b in braked
+    ]
+    return out
+
+
 def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
     t0 = datetime.now(timezone.utc)
     league_cfg = dict(league_cfg or config.get_league())
@@ -4080,6 +4150,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         recommended_xi=recommended_xi,
         gw_target_xi=gw_target_xi,
     )
+    action_plan, daily_package = brake_queue(action_plan, daily_package)
 
     # Recursos visuales oficiales. El índice del pool completa team_id/escudo
     # para acciones que solo conservan player_id, sin obligar al frontend a
@@ -4130,6 +4201,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         ),
         path=(target_board.get("path") if isinstance(target_board, dict) else None) or None,
     )
+    cycle_plan = brake_cycle_plan(cycle_plan)
     cycle_plan = _apply_flip_mode(
         slug=slug,
         cycle_plan=cycle_plan,
@@ -4686,6 +4758,7 @@ def _apply_flip_mode(
         cycle_hours=_hours(clock.get("cycle_hours")),
         transfer_wait_hours=wait_h,
         now=now,
+        allow_new=season_weight("churn_brake") < 1.0,
     )
     try:
         save_book(slug, book)

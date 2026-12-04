@@ -2732,6 +2732,58 @@ def priority_score_buy(item: dict[str, Any]) -> int:
     return score
 
 
+CHURN_BRAKE_WHY = (
+    "Vas primero: no compensa mover jugadores de menos de 1 M que no tapan hueco del once."
+)
+
+
+def apply_churn_brake(
+    plan: list[dict[str, Any]],
+    *,
+    weight: float,
+    depth_need_positions: set[str],
+    threshold: float = 1_000_000,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """
+    Freno a la compraventa al proteger la ventaja. Afecta a compras baratas
+    (cola: action=buy_now; plan de ciclo: kind=bid) que no tapan hueco del
+    once ni dan profundidad pedida por una cláusula. En la cola pasan a
+    'wait' con el motivo; en el plan de ciclo se retiran. Devuelve
+    (lista resultante, frenados).
+    """
+    if weight < 1.0:
+        return list(plan or []), []
+    needs = {str(p).upper() for p in depth_need_positions or set()}
+    out: list[dict[str, Any]] = []
+    braked: list[dict[str, Any]] = []
+    for item in plan or []:
+        if not isinstance(item, dict):
+            out.append(item)
+            continue
+        is_queue_buy = item.get("action") == "buy_now"
+        is_cycle_bid = item.get("kind") == "bid"
+        if not (is_queue_buy or is_cycle_bid):
+            out.append(item)
+            continue
+        cost = _money(item.get("bid") or item.get("amount") or item.get("price"))
+        covers = bool(
+            item.get("fills_need")
+            or item.get("fills_coverage_gap")
+            or item.get("closes_gw_target")
+            or str(item.get("position") or "").upper() in needs
+        )
+        if cost <= 0 or cost >= threshold or covers:
+            out.append(item)
+            continue
+        braked.append(item)
+        if is_queue_buy:
+            item["action"] = "wait"
+            item["season_adjust"] = "churn_brake"
+            item["why"] = CHURN_BRAKE_WHY
+            out.append(item)
+    return out, braked
+
+
 def season_buy_adjust(item: dict[str, Any]) -> int:
     """Puntos extra de compra por el enfoque de temporada (0 sin enfoque)."""
     ctx = _SEASON_CTX

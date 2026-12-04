@@ -694,8 +694,13 @@ def build_flip_cycle(
     cycle_hours: float | None = None,
     transfer_wait_hours: float | None = None,
     now: datetime | None = None,
+    allow_new: bool = True,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
-    """Plan de reventa y libro ya actualizado. Con el modo apagado el libro queda vacío."""
+    """
+    Plan de reventa y libro ya actualizado. Con el modo apagado el libro queda vacío.
+    allow_new=False (modo temporada: proteger) no abre pujas nuevas; las
+    posiciones abiertas y sus renovaciones siguen su curso.
+    """
     now_iso = _now_iso(now)
     squad = [p for p in (squad or []) if isinstance(p, dict)]
     book, manual_listed = _sync_book(book, enabled=enabled, squad=squad, now_iso=now_iso)
@@ -1058,6 +1063,18 @@ def build_flip_cycle(
         [(True, *item) for item in renewals] + [(False, *item) for item in quotes]
     ):
         pid = _pid(row)
+        if not renewing and not allow_new:
+            skipped.append(
+                {
+                    "kind": KIND_BID,
+                    "player_id": pid,
+                    "name": row.get("name"),
+                    "amount": quote["bid"],
+                    "why": "modo proteger: sin reventa nueva",
+                    "status": "descartada",
+                }
+            )
+            continue
         if not renewing and taken >= bid_room:
             skipped.append(
                 {

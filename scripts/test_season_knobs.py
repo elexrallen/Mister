@@ -210,6 +210,69 @@ def test_note_never_mentions_blindar() -> None:
     assert clause_exposure_note([]) is None
 
 
+def _cheap(pid: str, **extra) -> dict:
+    d = {"player_id": pid, "name": pid, "position": "FW", "action": "buy_now", "bid": 160_000}
+    d.update(extra)
+    return d
+
+
+def test_brake_drops_cheap_non_need() -> None:
+    from competitive_actions import apply_churn_brake
+
+    plan = [_cheap("a"), _cheap("big", bid=5_000_000), {"player_id": "s", "action": "sell", "price": 1}]
+    out, braked = apply_churn_brake(plan, weight=1.0, depth_need_positions=set())
+    acts = {x["player_id"]: x["action"] for x in out}
+    assert acts == {"a": "wait", "big": "buy_now", "s": "sell"}, acts
+    assert [b["player_id"] for b in braked] == ["a"]
+    a = next(x for x in out if x["player_id"] == "a")
+    assert a["season_adjust"] == "churn_brake" and "1 M" in a["why"]
+
+
+def test_brake_keeps_fills_need() -> None:
+    from competitive_actions import apply_churn_brake
+
+    plan = [_cheap("n", fills_need=True), _cheap("g", fills_coverage_gap=True), _cheap("d", position="DF")]
+    out, braked = apply_churn_brake(plan, weight=1.0, depth_need_positions={"DF"})
+    assert braked == [] and all(x["action"] == "buy_now" for x in out)
+
+
+def test_brake_removes_cycle_bid_moves() -> None:
+    from competitive_actions import apply_churn_brake
+
+    moves = [{"kind": "bid", "player_id": "m", "position": "FW", "amount": 300_000},
+             {"kind": "bid", "player_id": "x", "position": "FW", "amount": 300_000, "closes_gw_target": True},
+             {"kind": "list", "player_id": "l", "amount": 100_000}]
+    out, braked = apply_churn_brake(moves, weight=1.0, depth_need_positions=set())
+    assert [m["player_id"] for m in out] == ["x", "l"] and [b["player_id"] for b in braked] == ["m"]
+
+
+def test_brake_off_in_consolidar() -> None:
+    from competitive_actions import apply_churn_brake
+
+    plan = [_cheap("a")]
+    out, braked = apply_churn_brake(plan, weight=0.5, depth_need_positions=set())
+    assert braked == [] and out[0]["action"] == "buy_now"
+
+
+def test_brake_queue_cleans_daily_package() -> None:
+    from data_engine import brake_queue
+
+    set_season_stance(PROTECT)
+    plan = [_cheap("santos", position="DF"), _cheap("otorbi", bid=1_244_100)]
+    pkg = {"n_buys": 3, "n_intents": 2,
+           "lines": [{"intent": {"player_id": "santos"}, "hedge": {"player_id": "x"}},
+                     {"intent": {"player_id": "otorbi"}, "hedge": {"player_id": "santos"}}],
+           "primary": {"player_id": "santos"}}
+    out, pkg2 = brake_queue(plan, pkg)
+    assert [x["action"] for x in out] == ["wait", "buy_now"]
+    assert [ln["intent"]["player_id"] for ln in pkg2["lines"]] == ["otorbi"]
+    assert pkg2["lines"][0]["hedge"] is None and pkg2["primary"] is None
+    assert pkg2["n_intents"] == 1 and pkg2["season_braked"] == ["santos"]
+    set_season_stance(None)
+    out3, pkg3 = brake_queue([_cheap("z")], pkg)
+    assert out3[0]["action"] == "buy_now" and pkg3 is pkg
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
