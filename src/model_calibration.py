@@ -87,6 +87,7 @@ def collect_pairs(snapshots: list[dict[str, Any]]) -> dict[Any, dict[str, dict[s
             row["quality"] = quality
             row["xpts"] = xpts
             row["p_play"] = _num(payload[1]) if len(payload) > 1 else None
+            row["p_source"] = str(payload[2]) if len(payload) > 2 and payload[2] else None
             row["predicted_on"] = date
 
         for pid, pts in (snap.get("gw_points") or {}).items():
@@ -109,6 +110,8 @@ def build_calibration(
 
     all_errors: list[float] = []
     band_errors: dict[str, list[float]] = {name: [] for name, _, _ in P_PLAY_BANDS}
+    source_errors: dict[str, list[float]] = {}
+    source_p_play: dict[str, list[float]] = {}
     per_jornada: list[dict[str, Any]] = []
 
     for jornada in sorted(pairs, key=lambda j: (j is None, j)):
@@ -125,6 +128,11 @@ def build_calibration(
         errors = [r["xpts"] - r["real"] for _, r in rows]
         all_errors.extend(errors)
         for pid, r in rows:
+            src = r.get("p_source")
+            if src:
+                source_errors.setdefault(src, []).append(r["xpts"] - r["real"])
+                if r.get("p_play") is not None:
+                    source_p_play.setdefault(src, []).append(r["p_play"])
             p_play = r.get("p_play")
             if p_play is None:
                 continue
@@ -175,9 +183,27 @@ def build_calibration(
         "jornadas_measured": [j["jornada"] for j in per_jornada],
         **overall,
         "by_p_play": {name: _stats(errs) for name, errs in band_errors.items()},
+        "by_source": _by_source(source_errors, source_p_play),
         "last_closed": last_report,
         "reading": _reading(status, overall, band_errors),
     }
+
+
+def _by_source(
+    errors: dict[str, list[float]],
+    p_plays: dict[str, list[float]],
+) -> dict[str, dict[str, Any]]:
+    """
+    Error del xPts según la señal que fijó p_jugar. Una fuente con sesgo
+    alto o MAE peor que las demás es la que hay que rebajar de peso.
+    """
+    out: dict[str, dict[str, Any]] = {}
+    for src in sorted(errors, key=lambda k: -len(errors[k])):
+        row = _stats(errors[src])
+        pp = p_plays.get(src) or []
+        row["mean_p_play"] = round(sum(pp) / len(pp), 2) if pp else None
+        out[src] = row
+    return out
 
 
 def _reading(status: str, overall: dict[str, Any], bands: dict[str, list[float]]) -> str:

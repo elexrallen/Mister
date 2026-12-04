@@ -66,7 +66,10 @@ from competitive_actions import (
     detect_points_phase,
     estimate_gap_funding,
     evaluate_bid_finance,
+    captain_buy_bonus,
+    current_captain_gain,
     finalize_action_plan,
+    gate_low_play_buys,
     harvest_blocks_on_critical_need,
     is_key_market_candidate,
     liquidity_balance,
@@ -84,6 +87,7 @@ from competitive_actions import (
     resolve_hours_to_jornada,
     resolve_solvency_deadline,
     rival_demand_for_position,
+    planned_sale_coverage,
     sells_settle_before_deadline,
     sells_settle_before_d1,
     set_matchday_phase,
@@ -418,7 +422,11 @@ def _player_points_from_payload(payload: dict[str, Any]) -> tuple[dict[str, list
 
 
 def _player_xpts_from_payload(payload: dict[str, Any]) -> dict[str, list[float]]:
-    """id → `[xpts, p_play]` predichos hoy, para poder juzgarlos tras la jornada."""
+    """
+    id → `[xpts, p_play, fuente]` predichos hoy, para poder juzgarlos tras la
+    jornada. La fuente es la señal que decidió p_jugar (Mister, Predicted11,
+    FPL…): con ella la calibración mide qué fuente acierta.
+    """
     out: dict[str, list[float]] = {}
 
     def _absorb(items: Any) -> None:
@@ -438,7 +446,11 @@ def _player_xpts_from_payload(payload: dict[str, Any]) -> dict[str, list[float]]
                 p_play = round(float(p.get("xpts_p_play")), 2)
             except (TypeError, ValueError):
                 p_play = None
-            out[pid] = [xpts, p_play] if p_play is not None else [xpts]
+            if p_play is None:
+                out[pid] = [xpts]
+                continue
+            src = p.get("xpts_p_source")
+            out[pid] = [xpts, p_play, str(src)] if src else [xpts, p_play]
 
     _absorb((payload.get("me") or {}).get("squad"))
     _absorb(payload.get("market_opportunities"))
@@ -1819,6 +1831,18 @@ def build_action_plan(
     except (TypeError, ValueError):
         balance_future = None
     eco = rules.get("economy") if isinstance(rules.get("economy"), dict) else {}
+    captain_rule = rules.get("captain") if isinstance(rules.get("captain"), dict) else None
+    cur_captain_gain = current_captain_gain(
+        recommended_xi, me.get("squad") if isinstance(me.get("squad"), list) else None, captain_rule
+    )
+    p_play_by_id: dict[str, float] = {}
+    for _o in opportunities or []:
+        _pp = _o.get("xpts_p_play")
+        if _o.get("id") is not None and _pp is not None:
+            try:
+                p_play_by_id[str(_o["id"])] = float(_pp)
+            except (TypeError, ValueError):
+                pass
     debt_level = me.get("max_debt_level")
     if debt_level is None:
         debt_level = eco.get("max_debt")
@@ -1941,7 +1965,11 @@ def build_action_plan(
         cash_lag_hours=cash_lag,
     ):
         sell_proceeds_timely = float(funding.get("funding_shortfall") or 0)
-        liquidity_coverage = offer_coverage + listed_vm * 0.5
+        liquidity_coverage = (
+            offer_coverage
+            + listed_vm * 0.5
+            + planned_sale_coverage(funding, listed_vm=listed_vm)
+        )
 
     for o in opportunities:
         ext = o.get("external") or {}
@@ -2373,9 +2401,16 @@ def build_action_plan(
                 )
             else:
                 buy_now = False
-                if solvency_blocked or bf == "blocked":
+                if fin.get("block_reason") == "ko_cover":
+                    why_parts.append(
+                        "te dejaría en negativo al empezar la jornada "
+                        f"(caja {balance:,.0f} €, cuesta {cost:,.0f} €)"
+                    )
+                elif solvency_blocked or bf == "blocked":
                     why_parts.append(
                         f"supera techo Mister ({ceiling_txt:,.0f} €)"
+                        if cost > ceiling_txt
+                        else f"fuera de margen (hace falta ~{cost:,.0f} €)"
                     )
                 elif crowds_out:
                     why_parts.append(
@@ -2448,9 +2483,19 @@ def build_action_plan(
             # Sin clave: premiar puntaje + capacidad de trueque en carencias
             if fills_gap_any and not is_key:
                 prio_i += min(25, int(trade_asset_score(o)))
+        cap_bonus, cap_extra = captain_buy_bonus(
+            o, current_gain=cur_captain_gain, captain_rule=captain_rule
+        )
+        if cap_bonus and prio_i is not None:
+            prio_i += cap_bonus
+        if cap_extra:
+            why_parts.append(
+                f"de capitán suma +{cap_extra:.1f} pts/jornada sobre tu mejor capitán"
+            )
 
         asset_score = trade_asset_score(o)
         common = {
+            "captain_gain_extra": cap_extra or None,
             "crowds_out_gaps": crowds_out,
             "leaves_gap_budget": leaves_budget,
             "residual_budget": residual if residual >= 0 else None,
@@ -2570,7 +2615,12 @@ def build_action_plan(
                 ff = o.get("ff_mister_avg")
                 if ff is not None:
                     wait_bits.append(f"FF media {float(ff):.1f}")
-            if bf == "blocked":
+            if bf == "blocked" and fin.get("block_reason") == "ko_cover":
+                wait_bits.append(
+                    "te dejaría en negativo al empezar la jornada: "
+                    "lista una venta que cobre antes"
+                )
+            elif bf == "blocked":
                 wait_bits.append(
                     f"supera techo Mister (~{float(fin.get('bid_cap') or 0):,.0f} €)"
                     if cost > float(fin.get("bid_cap") or 0)
@@ -2803,6 +2853,12 @@ def build_action_plan(
     )
     # Evitar contradicciones: avoid gana sobre buy/swap del mismo jugador
     plan = reconcile_avoid_conflicts(plan)
+    # Fichar para puntuar exige minutos: sin ellos es un cero comprado.
+    plan = gate_low_play_buys(
+        plan,
+        p_play_by_id,
+        xi_short=bool(bootstrap.get("active")) and int(bootstrap.get("slots_short") or 0) > 0,
+    )
 
     xi_gap_total = sum(xi_gap_slots(diagnostico_plantilla, structural_needs).values())
     if isinstance(funding, dict):
@@ -3270,6 +3326,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
             "futbolfantasy": "skip",
             "jornadaperfecta": "skip",
             "predicted11": "skip",
+            "fpl": "skip",
             "ff_matchday": "skip",
             "matched": 0,
             "cache_used": False,
@@ -3428,12 +3485,14 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
 
     me = {**me_raw, "squad": squad}
     log.info(
-        "External match %s/%s (FF=%s JP=%s Pred11=%s FotMob=%s filled=%s FFpts=%s tops=%s cache=%s)",
+        "External match %s/%s (FF=%s JP=%s Pred11=%s FPL=%s/%s FotMob=%s filled=%s FFpts=%s tops=%s cache=%s)",
         external_meta.get("matched"),
         len(universe),
         external_meta.get("futbolfantasy"),
         external_meta.get("jornadaperfecta"),
         external_meta.get("predicted11"),
+        external_meta.get("fpl"),
+        external_meta.get("fpl_matched"),
         external_meta.get("fotmob"),
         external_meta.get("fotmob_filled"),
         external_meta.get("ff_points"),
@@ -4372,12 +4431,17 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
 
     external_notes = [
         "Fútbol Fantasy: estado (lesión/sanción) y % de titularidad previsto; Jornada Perfecta solo si FF falla.",
-        "FotMob: rating/minutos/goles/xG de los últimos 5 partidos, acotado a plantilla y candidatos del board.",
+        (
+            "FotMob: rating/minutos/goles/xG de los últimos 5 partidos, acotado a plantilla y candidatos del board."
+            if external_meta.get("fotmob") != "off"
+            else "FotMob apagado (MISTER_FOTMOB=1 lo reactiva): su API ya no sirve fichas. Minutos y titularidades reales de Premier: FPL."
+        ),
         (
             f"External matched={external_meta.get('matched')} "
             f"FF={external_meta.get('futbolfantasy')} "
             f"JP={external_meta.get('jornadaperfecta')} "
             f"Pred11={external_meta.get('predicted11')} "
+            f"FPL={external_meta.get('fpl', 'skip')}({external_meta.get('fpl_matched', 0)}) "
             f"FotMob={external_meta.get('fotmob')} "
             f"notas={external_meta.get('fotmob_filled', 0)}"
             + (" (caché FF/JP)" if external_meta.get("cache_used") else "")
@@ -4445,6 +4509,8 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
                 "futbolfantasy": external_meta.get("futbolfantasy", "fail"),
                 "jornadaperfecta": external_meta.get("jornadaperfecta", "skip"),
                 "predicted11": external_meta.get("predicted11", "skip"),
+                "fpl": external_meta.get("fpl", "skip"),
+                "fpl_matched": external_meta.get("fpl_matched", 0),
                 "ff_matchday": external_meta.get("ff_matchday", "fail"),
                 "fotmob": external_meta.get("fotmob", "skip"),
                 "matched": external_meta.get("matched", 0),

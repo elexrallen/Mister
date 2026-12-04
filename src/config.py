@@ -793,3 +793,19 @@ MISTER_FINANCE_FEED_MAX_AGE_DAYS = 25
 MISTER_FEED_PAGE_SIZE = 20
 MISTER_FEED_MAX_PAGES = 40
 DEFAULT_STARTING_BUDGET = 50_000_000
+
+# --- Fichar para puntuar (dic-2026) ---
+# Un «comprar ya» para jugar exige esta probabilidad de jugar (xPts p_play).
+# Las jugadas de reventa (revalorización, harvest CPU, flip) no pasan por aquí.
+BUY_NOW_MIN_P_PLAY = 0.40
+# Capitán: valor del fichaje según los puntos extra que daría de capitán
+# frente al mejor capitán actual (x3 <5M, x2 5-10M, x1,5 ≥10M).
+CAPTAIN_BUY_BONUS = True
+CAPTAIN_BUY_PTS_WEIGHT = 6  # puntos de prioridad por punto de capitán/jornada
+CAPTAIN_BUY_MAX_BONUS = 40
+CAPTAIN_MIN_P_PLAY = 0.6
+# Por encima de este precio el x3 está a punto de caer a x2: mitad de bonus.
+CAPTAIN_TIER_EDGE = 4_200_000
+# Duelo: quitarle un jugador a un rival resta sus puntos a ese rival. El peso
+# es 1/rivales (en una liga de 2, la cláusula cuenta doble).
+DUEL_CLAUSE_DENIAL = True

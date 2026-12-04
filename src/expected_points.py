@@ -96,17 +96,50 @@ def _minutes_share(player: dict[str, Any]) -> float | None:
     return played / float(len(streak))
 
 
+def _fpl_share(ext: dict[str, Any]) -> float | None:
+    share = _num(ext.get("fpl_start_share"))
+    if share is None:
+        return None
+    return max(0.0, min(1.0, share))
+
+
 def probability_of_playing(player: dict[str, Any]) -> tuple[float, str]:
     """
     Probabilidad de que el jugador dispute la jornada, con el motivo.
-    Mister manda cuando publica el once probable; FF aporta el matiz del %.
+
+    Orden de señales: once confirmado Mister > baja oficial FPL > previa
+    (FF / Predicted11) > titularidad habitual > titularidades reales FPL >
+    minutos Mister > desconocido. El % oficial de FPL (`chance_of_playing`)
+    limita el resultado salvo once confirmado.
     """
     ext = _ext(player)
+    confirmed_xi = player.get("gw_probable_xi") is True and bool(player.get("gw_confirmed"))
+    base, why = _probability_core(player, ext, confirmed_xi=confirmed_xi)
+    chance = _num(ext.get("fpl_chance"))
+    if (
+        chance is not None
+        and 0 < chance < 100
+        and not confirmed_xi
+        and base > chance / 100.0
+    ):
+        return chance / 100.0, f"{why} · FPL {chance:.0f}% ({ext.get('fpl_news') or 'duda'})"
+    return base, why
+
+
+def _probability_core(
+    player: dict[str, Any],
+    ext: dict[str, Any],
+    *,
+    confirmed_xi: bool,
+) -> tuple[float, str]:
     if player.get("gw_blank") or ext.get("gw_blank"):
         return P_PLAY_UNAVAILABLE, "Sin partido esta jornada (blank)"
     avail = str(ext.get("availability") or ("injured" if player.get("injury") else "")).lower()
-    if avail in ("injured", "suspended"):
-        return P_PLAY_UNAVAILABLE, f"Baja ({avail})"
+    # Baja que solo viene de FPL: el once confirmado de Mister la desmiente.
+    fpl_only = str(ext.get("availability_source") or "") == "fpl"
+    if avail in ("injured", "suspended") and not (fpl_only and confirmed_xi):
+        src = " · FPL" if fpl_only else ""
+        return P_PLAY_UNAVAILABLE, f"Baja ({avail}{src})"
     # gw_out es blank Mister (sin partido). No aplicar si el propio Mister
     # tiene al jugador en el once probable: la previa no puede "descartarlo".
     if (player.get("gw_out") or ext.get("gw_out")) and player.get("gw_probable_xi") is not True:
@@ -140,6 +173,16 @@ def probability_of_playing(player: dict[str, Any]) -> tuple[float, str]:
             why = f"{why} ({prev_label} {ff_prob * 100:.0f}%)"
         return base, why
 
+    share = _fpl_share(ext)
+    if ff_prob is not None and ext.get("gw_prob_inferred") and share is not None:
+        # «No sale en el once de Pred11» no es un % publicado: se contrasta
+        # con lo que de verdad ha jugado.
+        base = min(0.6, (ff_prob + share) / 2.0)
+        return base, (
+            f"Fuera del once de {prev_label} · titular {share * 100:.0f}% "
+            "de las jornadas (FPL)"
+        )
+
     if ff_prob is not None:
         return ff_prob, f"{prev_label} {ff_prob * 100:.0f}% titular"
 
@@ -148,6 +191,12 @@ def probability_of_playing(player: dict[str, Any]) -> tuple[float, str]:
         season_prob = season_prob if season_prob <= 1 else season_prob / 100.0
         return max(0.0, min(1.0, season_prob)), "Titularidad habitual (sin previa)"
 
+    if share is not None:
+        return (
+            max(0.05, min(0.90, share)),
+            f"Titular {share * 100:.0f}% de las jornadas (FPL, sin previa)",
+        )
+
     share = _minutes_share(player)
     if share is not None:
         return max(0.10, min(0.90, share)), "Minutos recientes en Mister"
@@ -155,6 +204,38 @@ def probability_of_playing(player: dict[str, Any]) -> tuple[float, str]:
     if avail == "doubt":
         return 0.35, "Duda física"
     return P_PLAY_UNKNOWN, "Sin señal de titularidad"
+
+
+# Etiqueta corta de la señal que decidió p_jugar: se guarda en el snapshot
+# para medir después qué fuente acierta (model_calibration.by_source).
+_PLAY_SOURCE_RULES: tuple[tuple[str, str], ...] = (
+    ("Sin partido", "blank"),
+    ("Baja (", "baja"),
+    ("Descartado", "descartado"),
+    ("Once confirmado", "mister_confirmado"),
+    ("Once probable", "mister_probable"),
+    ("Fuera del once probable de Mister", "mister_fuera"),
+    ("Fuera del once de Predicted11", "pred11_omitido_fpl"),
+    ("Fuera del once de FF", "ff_omitido_fpl"),
+    ("Predicted11", "predicted11"),
+    ("FF ", "ff_previa"),
+    ("Titularidad habitual", "habitual"),
+    ("(FPL, sin previa)", "fpl_titularidades"),
+    ("Minutos recientes", "mister_minutos"),
+    ("Duda física", "duda"),
+)
+
+
+def play_source_tag(why: str | None) -> str:
+    text = str(why or "")
+    tag = "sin_senal"
+    for needle, label in _PLAY_SOURCE_RULES:
+        if needle in text:
+            tag = label
+            break
+    if " · FPL " in text and "%" in text.split(" · FPL ", 1)[1][:5]:
+        tag = f"{tag}+fpl_cap"
+    return tag
 
 
 def _historic_avg(player: dict[str, Any]) -> float | None:
@@ -317,6 +398,7 @@ def expected_points(
         "xpts": round(xpts, 2),
         "xpts_floor": round(xpts_floor, 2),
         "xpts_p_play": round(p_play, 3),
+        "xpts_p_source": play_source_tag(play_why),
         "xpts_base": round(base, 2),
         "xpts_scale": scale,
         "xpts_why": why,

@@ -163,6 +163,12 @@ _EXTERNAL_KEYS = (
     "ff_prior_avg",
     "ff_prior_apps",
     "is_top_ff",
+    "gw_prob_inferred",
+    "fpl_status",
+    "fpl_chance",
+    "fpl_news",
+    "fpl_start_share",
+    "fpl_minutes",
 )
 
 _FOTMOB_KEYS = ("rating_promedio", "minutos_ultimos_5", "goles_ultimos_5")

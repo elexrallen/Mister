@@ -364,6 +364,31 @@ def sells_settle_before_deadline(
     return lag <= max(0.0, float(hours_to_deadline) - buffer)
 
 
+# Venta planificada aún sin listar: misma prudencia que un listado (oferta CPU
+# por debajo del VM o que no llegue a tiempo).
+PLANNED_SALE_HAIRCUT = 0.5
+
+
+def planned_sale_coverage(funding: dict[str, Any] | None, *, listed_vm: float = 0.0) -> float:
+    """
+    Caja que aportarían las ventas que el propio plan recomienda.
+
+    `funding.totals.sell_to_fund` es el VM de los descartes del 15 objetivo.
+    Sin contarlo, un fichaje financiado con esa venta salía «fuera de caja»
+    aunque el cobro llegase antes de la jornada (Okafor vs Yalcouyé, 4-dic).
+    Lo ya listado se descuenta: ese VM entra por `listed_vm`.
+    """
+    if not isinstance(funding, dict):
+        return 0.0
+    totals = funding.get("totals") if isinstance(funding.get("totals"), dict) else {}
+    try:
+        planned = float(totals.get("sell_to_fund") or funding.get("sell_to_fund") or 0)
+    except (TypeError, ValueError):
+        return 0.0
+    pending = max(0.0, planned - max(0.0, float(listed_vm or 0)))
+    return round(pending * PLANNED_SALE_HAIRCUT, 0)
+
+
 def sells_settle_before_d1(
     *,
     hours_to_jornada: float | None,
@@ -1357,6 +1382,135 @@ def _slot_risk(item: dict[str, Any]) -> tuple[bool, str | None]:
     if prob < XI_RISK_P_PLAY:
         return True, f"Solo {prob * 100:.0f}% de jugar"
     return False, None
+
+
+def _captain_multiplier(price: Any, captain_rule: dict[str, Any] | None) -> float | None:
+    rule = captain_rule if isinstance(captain_rule, dict) else {}
+    if not rule.get("enabled"):
+        return None
+    if str(rule.get("mode") or "by_market_value") == "fixed":
+        try:
+            return float(rule.get("multiplier")) if rule.get("multiplier") is not None else None
+        except (TypeError, ValueError):
+            return None
+    return captain_multiplier_for_price(price)
+
+
+def captain_gain(player: dict[str, Any], captain_rule: dict[str, Any] | None) -> float:
+    """Puntos que añade de capitán: `xpts × (mult − 1)`; 0 si no es capitaneable."""
+    mult = _captain_multiplier(player.get("price") or player.get("market_value"), captain_rule)
+    if not mult or mult <= 1:
+        return 0.0
+    try:
+        xpts = float(player.get("xpts") or 0)
+    except (TypeError, ValueError):
+        return 0.0
+    p_play = player.get("xpts_p_play")
+    if p_play is None:
+        p_play = player.get("p_play")
+    try:
+        if p_play is not None and float(p_play) < float(getattr(config, "CAPTAIN_MIN_P_PLAY", 0.6)):
+            return 0.0
+    except (TypeError, ValueError):
+        pass
+    return max(0.0, xpts * (mult - 1.0))
+
+
+def current_captain_gain(
+    recommended_xi: dict[str, Any] | None,
+    squad: list[dict[str, Any]] | None,
+    captain_rule: dict[str, Any] | None,
+) -> float:
+    """Ganancia del mejor capitán que ya tienes (once recomendado o plantilla)."""
+    cap = (recommended_xi or {}).get("captain") if isinstance(recommended_xi, dict) else None
+    if isinstance(cap, dict) and cap.get("expected_gain") is not None:
+        try:
+            return max(0.0, float(cap["expected_gain"]))
+        except (TypeError, ValueError):
+            pass
+    return max((captain_gain(p, captain_rule) for p in (squad or []) if isinstance(p, dict)), default=0.0)
+
+
+def captain_buy_bonus(
+    cand: dict[str, Any],
+    *,
+    current_gain: float,
+    captain_rule: dict[str, Any] | None,
+) -> tuple[int, float]:
+    """
+    (bonus de prioridad, puntos extra de capitán por jornada).
+
+    El capitán es uno por jornada: un fichaje solo suma si su ganancia de
+    capitán supera la del mejor capitán que ya tienes. Con el x3 por debajo
+    de 5 M, un titular barato y productivo vale más de lo que dice su xPts.
+    """
+    if not getattr(config, "CAPTAIN_BUY_BONUS", True):
+        return 0, 0.0
+    extra = captain_gain(cand, captain_rule) - max(0.0, float(current_gain or 0))
+    if extra <= 0.05:
+        return 0, 0.0
+    weight = float(getattr(config, "CAPTAIN_BUY_PTS_WEIGHT", 6))
+    bonus = extra * weight
+    mult = _captain_multiplier(cand.get("price") or cand.get("market_value"), captain_rule) or 0
+    try:
+        price = float(cand.get("price") or cand.get("market_value") or 0)
+    except (TypeError, ValueError):
+        price = 0.0
+    if mult >= 3 and price >= float(getattr(config, "CAPTAIN_TIER_EDGE", 4_200_000)):
+        bonus *= 0.5  # a punto de pasar de 5 M: el x3 dura poco
+    bonus = min(float(getattr(config, "CAPTAIN_BUY_MAX_BONUS", 40)), bonus)
+    return int(round(bonus)), round(extra, 2)
+
+
+def gate_low_play_buys(
+    plan: list[dict[str, Any]],
+    p_play_by_id: dict[str, float],
+    *,
+    min_p: float | None = None,
+    xi_short: bool = False,
+) -> list[dict[str, Any]]:
+    """
+    Un «comprar ya» para puntuar con poca probabilidad de jugar es un cero
+    comprado: pasa a `wait`. No aplica a jugadas de reventa (revalorización,
+    harvest CPU, flip) ni cuando faltan jugadores para alinear 11 (un cuerpo
+    en el once es mejor que un hueco vacío).
+    """
+    if xi_short:
+        return plan
+    threshold = float(min_p if min_p is not None else getattr(config, "BUY_NOW_MIN_P_PLAY", 0.40))
+    out: list[dict[str, Any]] = []
+    for item in plan:
+        if item.get("action") != "buy_now" or item.get("appreciation_play") or item.get("cpu_spread_play") or item.get("flip_play"):
+            out.append(item)
+            continue
+        pid = str(item.get("player_id") or item.get("id") or "")
+        p = p_play_by_id.get(pid)
+        if p is None or p >= threshold:
+            out.append(item)
+            continue
+        row = dict(item)
+        row["action"] = "wait"
+        row["urgency"] = "low"
+        row["low_play_gate"] = True
+        why = (row.get("why") or "").strip()
+        tip = f"solo {p * 100:.0f}% de jugar: no fichar para puntuar hasta que tenga minutos"
+        row["why"] = f"{tip}; {why}" if why else tip
+        out.append(row)
+    return out
+
+
+def duel_denial_weight(rivals: list[dict[str, Any]] | None) -> float:
+    """
+    Cuánto vale restarle puntos a un rival, en unidades de tu propia mejora.
+    Con N rivales, quitarle un jugador a uno solo te acerca a 1/N del campo:
+    en un duelo (N=1) la cláusula cuenta doble; en una liga de 10 apenas pesa.
+    """
+    if not getattr(config, "DUEL_CLAUSE_DENIAL", True):
+        return 0.0
+    n = len([r for r in (rivals or []) if isinstance(r, dict)])
+    if n <= 0:
+        return 0.0
+    return 1.0 / n
 
 
 def pick_captain(
@@ -6548,6 +6702,8 @@ def build_rival_upgrade_targets(
 
     results: list[dict[str, Any]] = []
     my_ids = {str(p.get("id")) for p in squad}
+    # Quitarle un jugador a un rival también le resta sus puntos (duelo: x2).
+    denial_w = duel_denial_weight(rivals)
 
     for c in by_id.values():
         pid = str(c.get("id"))
@@ -6584,6 +6740,9 @@ def build_rival_upgrade_targets(
         )
         if not improves:
             continue
+        own_upgrade = upgrade_score
+        if denial_w > 0:
+            upgrade_score = upgrade_score * (1.0 + denial_w)
 
         # Gate plantilla: lujo con carencia crítica otra pos → solo scout
         luxury_block = critical_elsewhere and clause_known
@@ -6629,6 +6788,12 @@ def build_rival_upgrade_targets(
         why_bits.append(f"en {c.get('owner_team') or 'rival'} (#{c.get('owner_rank') or '?'})")
         if why_extra:
             why_bits.append(", ".join(why_extra[:2]))
+        if denial_w >= 0.5:
+            why_bits.append(
+                "duelo: se lo quitas a tu único rival, vale doble"
+                if denial_w >= 1.0
+                else f"pocos rivales: restarle puntos pesa {denial_w:.0%}"
+            )
         why_bits.append(f"señal:{phase}")
 
         avg_s = _mister_avg(c)
@@ -6705,6 +6870,8 @@ def build_rival_upgrade_targets(
             "improves_owned": True,
             "compared_to": compared_to,
             "upgrade_score": round(upgrade_score, 1),
+            "own_upgrade_score": round(own_upgrade, 1),
+            "duel_denial_weight": round(denial_w, 2),
             "clause_roi": round(roi, 2) if clause_known else None,
             "clause_premium": round(prem, 3) if clause_known else None,
             "fills_need": fills,

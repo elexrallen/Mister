@@ -1554,3 +1554,69 @@ def sorteo_date_from_ts(raw: Any, fallback: date = DEFAULT_SORTEO) -> date:
         return datetime.utcfromtimestamp(ts).date()
     except (OSError, OverflowError, ValueError):
         return fallback
+
+
+def _admin_community(admin_data: Any) -> dict[str, Any]:
+    if not isinstance(admin_data, dict):
+        return {}
+    comm = admin_data.get("community")
+    return comm if isinstance(comm, dict) else admin_data
+
+
+def resolve_league_start(
+    override: dict[str, Any] | None,
+    fg_user: dict[str, Any] | None,
+    admin_data: dict[str, Any] | None,
+) -> tuple[date, float, str]:
+    """
+    Fecha del reparto inicial y saldo de salida de la liga.
+
+    Orden: override de config → `created_ts`/`uc_created` de _FG_user →
+    `community.created` del panel admin → DEFAULT_SORTEO. Una liga creada a
+    mitad de temporada (p. ej. 25-nov) no puede valorar su plantilla inicial
+    con los precios del 24-jul: el VM de entonces no es el de hoy y la caja
+    estimada se desvía decenas de millones.
+    """
+    ov = override if isinstance(override, dict) else {}
+    fg = fg_user if isinstance(fg_user, dict) else {}
+    comm = _admin_community(admin_data)
+
+    sorteo: date | None = None
+    source = "default"
+    raw = ov.get("sorteo_date")
+    if isinstance(raw, str) and raw:
+        sorteo = parse_es_date(raw)
+        if sorteo:
+            source = "override"
+    if sorteo is None:
+        ts_raw = fg.get("created_ts") or fg.get("uc_created")
+        if ts_raw:
+            from_ts = sorteo_date_from_ts(ts_raw, fallback=date.min)
+            if from_ts != date.min:
+                sorteo, source = from_ts, "fg_user"
+    if sorteo is None:
+        created = parse_es_date(comm.get("created"))
+        if created:
+            sorteo, source = created, "admin_created"
+    if sorteo is None:
+        sorteo = DEFAULT_SORTEO
+
+    budget: float | None = None
+    for raw_b in (
+        ov.get("starting_budget"),
+        comm.get("startingBalance"),
+        ((admin_data or {}).get("sport") or {}).get("parameters", {}).get("defaultBalance")
+        if isinstance(admin_data, dict) and isinstance((admin_data.get("sport") or {}), dict)
+        else None,
+    ):
+        try:
+            b = float(raw_b)
+        except (TypeError, ValueError):
+            continue
+        if b > 0:
+            budget = b
+            break
+    if budget is None:
+        budget = float(DEFAULT_STARTING_BUDGET)
+    return sorteo, budget, source
+

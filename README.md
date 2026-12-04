@@ -21,7 +21,8 @@ terceros. Las fuentes externas solo cubren lo que Mister no da.
 | 1 | **Mister** (`MISTER_TOKEN`): `ajax/sw/players`, `/feed`, `ajax/sw/gameweek`, `ajax/sw/competition`, balances y plantillas rivales | Mercado, plantilla, saldos, cláusulas, `recent_gw_points`, `price_delta_1d`, `next_opponent_team_id`, jornada y kickoffs, reglas | Autoridad |
 | 2 | **Fútbol Fantasy** | Lesionados/sancionados, producción (`ff_mister_avg`); en **LaLiga** también titularidad / previa (`gw_lineup_prob`) | Autoridad complementaria |
 | 3 | **Predicted11** | Titularidad agregada de expertos (`gw_lineup_prob`, `lineup_prob_source=predicted11`) | **Premier y Serie A** (FF suele ir fino ahí) |
-| 4 | **FotMob** | Nota, minutos, goles y xG de los últimos 5 partidos | Opcional, acotado a plantilla + mercado + top del pool (once objetivo) |
+| 4 | **FPL** (API oficial de Fantasy Premier League, `bootstrap-static`) | Baja/duda oficial (`chance_of_playing_next_round`, `news`), titularidades y minutos reales, xGI/90 | **Solo Premier**. Una baja oficial al 0% deja al jugador no disponible (salvo once confirmado de Mister); el % 25/50/75 limita p_jugar; sin previa, las titularidades reales sustituyen al 45% «sin señal» y matizan el 18% de «no sale en el once de Predicted11» |
+| — | **FotMob** | Nota, minutos, goles y xG de los últimos 5 partidos | **Apagado** (`MISTER_FOTMOB=1` lo reactiva): desde dic-2026 la ficha no trae `__NEXT_DATA__` y `api/playerData` da 404 |
 | 5 | **Jornada Perfecta** | Dudas y `gw_*` | Respaldo LaLiga/Premier si la previa FF sale `partial` o `fail` (no Serie A) |
 | 6 | `public/data/leagues/<slug>/history/YYYY-MM-DD.json` | Serie propia de precios y puntos por jornada | Derivada |
 | 7 | API-Football o `src/performance_history.json` | PPG / minutos de temporadas previas | Derivada |
@@ -53,7 +54,7 @@ Sobre esa base el pipeline calcula:
 - `gw_target_xi`: once de máximo xPts **de todo el pool** (sin filtro de dueño ni caja), cobertura dual vs tu once y contexto de cruce. Antes de armarlo se fusionan previa FF y flags de mercado del día (un listado de hoy no se pinta como rival inalcanzable). En Hoy se ve a demanda con «Comparar con el once ideal»: por defecto Hoy enseña tu once recomendado.
 - `target_board` (pestaña **Plantilla**): 15 ideal en tres modos — operable (EP/€), aspiracional (máx EP) y **cláusulas** (rivales solo si la cláusula es conocida y cabe en saldo + ventas). El modo cláusulas no mueve Hoy ni el ciclo; hasta **Actualizar** el botón no aparece.
 - `risky_slots[]` y `formation_switch`: huecos del once que un jugador con poca probabilidad de jugar convertiría en cero, y la formación alternativa que los evita.
-- `meta.model_calibration` (`src/model_calibration.py`): sesgo y error medio del xPts contra los puntos reales de las jornadas ya cerradas, desglosado por tramo de probabilidad de jugar, más los mayores aciertos y desvíos del último ciclo. El snapshot diario guarda la predicción para poder juzgarla después.
+- `meta.model_calibration` (`src/model_calibration.py`): sesgo y error medio del xPts contra los puntos reales de las jornadas ya cerradas, desglosado por tramo de probabilidad de jugar y por **fuente que fijó p_jugar** (`by_source`: Mister, Predicted11, FF, FPL…), más los mayores aciertos y desvíos del último ciclo. El snapshot diario guarda la predicción para poder juzgarla después.
 - **Auditoría de rendimiento** (`src/performance_audit.py`): Spearman/lift del ranking, once recomendado vs alineado vs naive de precio, `buy_now` vs `avoid`, y salud del pipeline. Corre en el job diario (job summary) y en el workflow `Performance audit` con umbrales. Ver [docs/performance-audit.md](docs/performance-audit.md).
 - Mercado según fase: en `confirmacion` / `visperas` / `dia_partido` el `priority_score_buy` dobla el peso del xPts y reduce a la mitad el de objetivo del board, porque a esas horas se ficha para puntuar el sábado y no para revender en tres semanas.
 - `recommendations[]` y `squad_notes[]` desde `src/daily_playbook.py`.
@@ -70,6 +71,14 @@ El JSON incluye `recommendations[]` según:
 - Carencias propias vs liquidez/gaps de rivales
 - Libres TOP con alto PPG histórico aún sin fichar
 - Chollos con track record vs “humo” de mercado
+- **Fichar para puntuar exige minutos**: un `buy_now` con menos del 40% de
+  jugar pasa a `wait` (salvo reventa o si no llegas a 11). `BUY_NOW_MIN_P_PLAY`.
+- **Capitán al valorar fichajes**: suma prioridad por los puntos de capitán que
+  añadiría sobre tu mejor capitán actual (x3 &lt;5M, x2 5–10M, x1,5 ≥10M; mitad
+  si roza los 5M). `CAPTAIN_BUY_*`.
+- **Cláusulas en duelo**: quitarle un jugador a un rival también le resta
+  puntos; la mejora de la cláusula se multiplica por 1 + 1/rivales (x2 con un
+  solo rival). `DUEL_CLAUSE_DENIAL`.
 
 ### Modo temporada
 
