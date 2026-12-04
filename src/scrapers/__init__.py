@@ -6,6 +6,8 @@ Jerarquía tras consolidar en Mister:
     En LaLiga también manda la titularidad / previa.
   - Predicted11: titularidad agregada de expertos en Premier y Serie A (FF suele
     ir fino ahí; JP no cubre Serie A).
+  - FPL (API oficial de Fantasy Premier League): disponibilidad oficial,
+    minutos y titularidades reales en Premier.
   - Jornada Perfecta: solo respaldo LaLiga/Premier si la previa de FF no sale.
 
 Comuniate y Sofascore se retiraron: lo que aportaban (nota reciente, racha de
@@ -19,6 +21,7 @@ from typing import Any
 from .futbolfantasy import fetch_futbolfantasy
 from .ff_matchday import fetch_ff_matchday
 from .jornadaperfecta import fetch_jornadaperfecta
+from .fpl import FPL_SUPPORTED, fetch_fpl
 from .predicted11 import PRED11_SUPPORTED, fetch_predicted11
 
 # Competiciones con scrapers FF cableados (JP solo LaLiga/Premier)
@@ -48,11 +51,13 @@ def fetch_all_external(
             "futbolfantasy": [],
             "jornadaperfecta": [],
             "predicted11": [],
+            "fpl": [],
             "ff_matchday": {"status": "skip", "fixtures": [], "players": []},
             "status": {
                 "futbolfantasy": "skip",
                 "jornadaperfecta": "skip",
                 "predicted11": "skip",
+                "fpl": "skip",
                 "ff_matchday": "skip",
             },
             "competition": comp,
@@ -89,10 +94,18 @@ def fetch_all_external(
         pred11 = []
         status["predicted11"] = "skip"
 
+    # FPL oficial: disponibilidad y minutos reales (solo Premier).
+    if comp in FPL_SUPPORTED:
+        fpl, status["fpl"] = fetch_fpl(competition=comp)
+    else:
+        fpl = []
+        status["fpl"] = "skip"
+
     return {
         "futbolfantasy": ff,
         "jornadaperfecta": jp,
         "predicted11": pred11,
+        "fpl": fpl,
         "ff_matchday": matchday,
         "status": status,
         "competition": comp,
@@ -104,6 +117,7 @@ __all__ = [
     "SUPPORTED_EXTERNAL",
     "JP_SUPPORTED",
     "PRED11_SUPPORTED",
+    "FPL_SUPPORTED",
     "FF_MATCHDAY_OK",
     "fetch_ff_matchday",
 ]

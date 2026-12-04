@@ -62,6 +62,40 @@ def test_failed_lookup_is_unknown() -> None:
     assert fm["minutos_ultimos_5"] is None, fm
 
 
+def test_off_by_default_makes_no_requests() -> None:
+    import os
+
+    os.environ.pop("MISTER_FOTMOB", None)
+    calls = []
+    orig = fotmob_service.get_player_fotmob_stats
+    fotmob_service.get_player_fotmob_stats = lambda *a, **k: calls.append(a) or {}
+    try:
+        out, meta = enrich_players_with_fotmob([{"id": "1", "name": "A", "team": "B"}])
+    finally:
+        fotmob_service.get_player_fotmob_stats = orig
+    assert calls == [] and meta["fotmob"] == "off", (calls, meta)
+    assert out[0]["fotmob_stats"]["minutos_ultimos_5"] is None
+
+
+def test_matched_without_ratings_is_fail() -> None:
+    import os
+
+    os.environ["MISTER_FOTMOB"] = "1"
+    orig = fotmob_service.get_player_fotmob_stats
+    fotmob_service.get_player_fotmob_stats = lambda *a, **k: {
+        **_defaults(source="fail"), "fotmob_id": 7, "match_score": 95,
+    }
+    orig_sleep = fotmob_service.time.sleep
+    fotmob_service.time.sleep = lambda *_a: None
+    try:
+        _out, meta = enrich_players_with_fotmob([{"id": "1", "name": "A", "team": "B"}])
+    finally:
+        fotmob_service.get_player_fotmob_stats = orig
+        fotmob_service.time.sleep = orig_sleep
+        os.environ.pop("MISTER_FOTMOB", None)
+    assert meta["matched"] == 1 and meta["fotmob"] == "fail", meta
+
+
 def main() -> None:
     tests = [v for k, v in globals().items() if k.startswith("test_") and callable(v)]
     for fn in tests:

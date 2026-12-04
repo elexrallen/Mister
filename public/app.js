@@ -419,8 +419,17 @@
           : lpSrc
             ? lpSrc
             : "";
-    const lineupTitle = lineupSrcLabel
-      ? ` title="${escapeHtml(lineupSrcLabel)}"`
+    const fplBits = [];
+    if (ext.fpl_chance != null && Number(ext.fpl_chance) < 100) {
+      fplBits.push(`FPL ${Number(ext.fpl_chance)}%${ext.fpl_news ? ` (${ext.fpl_news})` : ""}`);
+    }
+    if (ext.fpl_start_share != null) {
+      fplBits.push(`titular ${Math.round(Number(ext.fpl_start_share) * 100)}% de las jornadas (FPL)`);
+    }
+    if (ext.gw_prob_inferred) fplBits.push("% estimado: no sale en el once de Predicted11");
+    const lineupTitleText = [lineupSrcLabel, ...fplBits].filter(Boolean).join(" · ");
+    const lineupTitle = lineupTitleText
+      ? ` title="${escapeHtml(lineupTitleText)}"`
       : "";
     let badge = `<span class="badge badge-baja">—</span>`;
     if (avail === "injured") {

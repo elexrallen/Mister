@@ -994,6 +994,7 @@ def slim_report(report: dict[str, Any]) -> dict[str, Any]:
             "bias": cal.get("bias"),
             "mae": cal.get("mae"),
             "by_p_play": cal.get("by_p_play"),
+            "by_source": cal.get("by_source"),
             "reading": cal.get("reading"),
             "last_jornada": last.get("jornada"),
         },
@@ -1082,6 +1083,18 @@ def format_markdown(bundle: dict[str, Any]) -> str:
             lines.append("")
         if cal.get("reading"):
             lines += [f"Calibración: {cal['reading']}", ""]
+        by_src = cal.get("by_source") or {}
+        if by_src:
+            lines += [
+                "| Fuente de p_jugar | n | p_jugar media | Sesgo | MAE |",
+                "|-------------------|---|---------------|-------|-----|",
+            ]
+            for src, row in by_src.items():
+                lines.append(
+                    f"| {src} | {row.get('sample')} | {row.get('mean_p_play') if row.get('mean_p_play') is not None else '—'} "
+                    f"| {row.get('bias')} | {row.get('mae')} |"
+                )
+            lines.append("")
         last = cal.get("last_closed") or {}
         if last.get("underestimated"):
             names = ", ".join(

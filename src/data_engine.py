@@ -419,7 +419,11 @@ def _player_points_from_payload(payload: dict[str, Any]) -> tuple[dict[str, list
 
 
 def _player_xpts_from_payload(payload: dict[str, Any]) -> dict[str, list[float]]:
-    """id → `[xpts, p_play]` predichos hoy, para poder juzgarlos tras la jornada."""
+    """
+    id → `[xpts, p_play, fuente]` predichos hoy, para poder juzgarlos tras la
+    jornada. La fuente es la señal que decidió p_jugar (Mister, Predicted11,
+    FPL…): con ella la calibración mide qué fuente acierta.
+    """
     out: dict[str, list[float]] = {}
 
     def _absorb(items: Any) -> None:
@@ -439,7 +443,11 @@ def _player_xpts_from_payload(payload: dict[str, Any]) -> dict[str, list[float]]
                 p_play = round(float(p.get("xpts_p_play")), 2)
             except (TypeError, ValueError):
                 p_play = None
-            out[pid] = [xpts, p_play] if p_play is not None else [xpts]
+            if p_play is None:
+                out[pid] = [xpts]
+                continue
+            src = p.get("xpts_p_source")
+            out[pid] = [xpts, p_play, str(src)] if src else [xpts, p_play]
 
     _absorb((payload.get("me") or {}).get("squad"))
     _absorb(payload.get("market_opportunities"))
@@ -3287,6 +3295,7 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
             "futbolfantasy": "skip",
             "jornadaperfecta": "skip",
             "predicted11": "skip",
+            "fpl": "skip",
             "ff_matchday": "skip",
             "matched": 0,
             "cache_used": False,
@@ -3445,12 +3454,14 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
 
     me = {**me_raw, "squad": squad}
     log.info(
-        "External match %s/%s (FF=%s JP=%s Pred11=%s FotMob=%s filled=%s FFpts=%s tops=%s cache=%s)",
+        "External match %s/%s (FF=%s JP=%s Pred11=%s FPL=%s/%s FotMob=%s filled=%s FFpts=%s tops=%s cache=%s)",
         external_meta.get("matched"),
         len(universe),
         external_meta.get("futbolfantasy"),
         external_meta.get("jornadaperfecta"),
         external_meta.get("predicted11"),
+        external_meta.get("fpl"),
+        external_meta.get("fpl_matched"),
         external_meta.get("fotmob"),
         external_meta.get("fotmob_filled"),
         external_meta.get("ff_points"),
@@ -4389,12 +4400,17 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
 
     external_notes = [
         "Fútbol Fantasy: estado (lesión/sanción) y % de titularidad previsto; Jornada Perfecta solo si FF falla.",
-        "FotMob: rating/minutos/goles/xG de los últimos 5 partidos, acotado a plantilla y candidatos del board.",
+        (
+            "FotMob: rating/minutos/goles/xG de los últimos 5 partidos, acotado a plantilla y candidatos del board."
+            if external_meta.get("fotmob") != "off"
+            else "FotMob apagado (MISTER_FOTMOB=1 lo reactiva): su API ya no sirve fichas. Minutos y titularidades reales de Premier: FPL."
+        ),
         (
             f"External matched={external_meta.get('matched')} "
             f"FF={external_meta.get('futbolfantasy')} "
             f"JP={external_meta.get('jornadaperfecta')} "
             f"Pred11={external_meta.get('predicted11')} "
+            f"FPL={external_meta.get('fpl', 'skip')}({external_meta.get('fpl_matched', 0)}) "
             f"FotMob={external_meta.get('fotmob')} "
             f"notas={external_meta.get('fotmob_filled', 0)}"
             + (" (caché FF/JP)" if external_meta.get("cache_used") else "")
@@ -4462,6 +4478,8 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
                 "futbolfantasy": external_meta.get("futbolfantasy", "fail"),
                 "jornadaperfecta": external_meta.get("jornadaperfecta", "skip"),
                 "predicted11": external_meta.get("predicted11", "skip"),
+                "fpl": external_meta.get("fpl", "skip"),
+                "fpl_matched": external_meta.get("fpl_matched", 0),
                 "ff_matchday": external_meta.get("ff_matchday", "fail"),
                 "fotmob": external_meta.get("fotmob", "skip"),
                 "matched": external_meta.get("matched", 0),

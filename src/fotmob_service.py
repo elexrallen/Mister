@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import re
 import time
 from typing import Any
@@ -27,6 +28,17 @@ PLAYER_PAGE_URL = "https://www.fotmob.com/players/{id}"
 DEFAULT_TIMEOUT = 12
 REQUEST_GAP_S = 0.3
 MAX_LOOKUPS_DEFAULT = 40
+
+
+def fotmob_enabled() -> bool:
+    """
+    Apagado por defecto desde dic-2026: la ficha HTML ya no trae
+    `__NEXT_DATA__` y `api/playerData` responde 404 sin la firma propia de
+    FotMob. 70 búsquedas por ciclo costaban ~2-3 min y no rellenaban ninguna
+    nota. Los minutos reales de Premier los da FPL. `MISTER_FOTMOB=1` lo
+    reactiva si FotMob vuelve a servir datos.
+    """
+    return str(os.environ.get("MISTER_FOTMOB", "")).strip().lower() in ("1", "true", "on", "yes")
 
 _HEADERS = {
     "User-Agent": USER_AGENT,
@@ -534,6 +546,9 @@ def enrich_players_with_fotmob(
     }
     if not players:
         return players, meta
+    if not fotmob_enabled():
+        meta["fotmob"] = "off"
+        focus_ids = set()
 
     out: list[dict[str, Any]] = []
     lookups = 0
@@ -586,12 +601,11 @@ def enrich_players_with_fotmob(
         meta["fotmob"] = "ok"
     elif filled > 0:
         meta["fotmob"] = "partial"
-    elif matched > 0:
-        meta["fotmob"] = "partial"
     elif lookups > 0:
+        # Emparejar sin rellenar ninguna nota es un fallo, no un «partial».
         meta["fotmob"] = "fail"
     else:
-        meta["fotmob"] = "skip"
+        meta["fotmob"] = "skip" if fotmob_enabled() else "off"
 
     log.info(
         "FotMob enrich lookups=%s matched=%s filled=%s status=%s",

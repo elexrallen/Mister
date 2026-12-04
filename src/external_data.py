@@ -410,6 +410,7 @@ def _apply_predicted11_overlay(
         rec["gw_doubt"] = 40 <= pct_i < 70
         # Banquillo Pred11 ≠ descartado Mister (blank / sin partido).
         rec["gw_out"] = False
+        rec["gw_prob_inferred"] = False
         rec["lineup_prob_source"] = "predicted11"
         if pct_i >= 70:
             rec["is_recommendation"] = True
@@ -481,9 +482,58 @@ def _apply_predicted11_overlay(
             if not tkey or tkey not in covered:
                 continue
             _set_gw(rec, PRED11_BENCH_PROB, write_lineup=True)
+            # No es un % publicado: es «no aparece en el once de Pred11».
+            rec["gw_prob_inferred"] = True
             _touch(rec)
 
     return candidates
+
+
+FPL_NEWS_MAX = 90
+
+
+def _apply_fpl(
+    player: dict[str, Any],
+    ext: dict[str, Any],
+    fpl_cands: list[dict[str, Any]],
+) -> bool:
+    """
+    Cruza el jugador con la API oficial de FPL y anota disponibilidad y
+    titularidad real. Una baja oficial (lesión, sanción, fuera del club con
+    0%) marca al jugador como no disponible aunque FF/Pred11 no lo sepan; el
+    resto solo se anota y lo combina `expected_points.probability_of_playing`.
+    """
+    from scrapers.name_match import match_player
+
+    hit, score = match_player(player.get("name") or "", player.get("team"), fpl_cands)
+    if not hit:
+        return False
+    rec = hit.get("_fpl") or hit
+    news = rec.get("news")
+    ext["fpl_id"] = rec.get("fpl_id")
+    ext["fpl_match_score"] = score
+    ext["fpl_status"] = rec.get("status")
+    ext["fpl_chance"] = rec.get("chance_next")
+    ext["fpl_news"] = (str(news)[:FPL_NEWS_MAX] if news else None)
+    ext["fpl_start_share"] = rec.get("start_share")
+    ext["fpl_minutes"] = rec.get("minutes")
+    ext["fpl_xgi_per90"] = rec.get("xgi_per90")
+    fpl_avail = rec.get("availability")
+    if rec.get("chance_next") == 0 and fpl_avail in ("injured", "suspended", "unavailable"):
+        cur = str(ext.get("availability") or "unknown")
+        if cur not in ("injured", "suspended"):
+            ext["availability"] = "suspended" if fpl_avail == "suspended" else "injured"
+            ext["availability_source"] = "fpl"
+        player["injury"] = True
+    elif (
+        fpl_avail == "doubt"
+        and (rec.get("chance_next") is None or rec.get("chance_next") <= 50)
+        and str(ext.get("availability") or "unknown") in ("unknown", "available")
+    ):
+        # 75% es un golpe menor: lo recoge p_jugar, no el castigo de «duda física».
+        ext["availability"] = "doubt"
+        ext["availability_source"] = "fpl"
+    return True
 
 
 def enrich_players_with_external(
@@ -503,6 +553,8 @@ def enrich_players_with_external(
         "futbolfantasy": "fail",
         "jornadaperfecta": "skip",
         "predicted11": "skip",
+        "fpl": "skip",
+        "fpl_matched": 0,
         "ff_matchday": "fail",
         "matched": 0,
         "cache_used": False,
@@ -517,6 +569,7 @@ def enrich_players_with_external(
     )
     candidates: list[dict[str, Any]] = []
     matchday: dict[str, Any] | None = None
+    fpl_recs: list[dict[str, Any]] = []
 
     try:
         bundle = fetch_all_external(
@@ -525,6 +578,7 @@ def enrich_players_with_external(
             priority_teams=priority or None,
         )
         status = dict(bundle.get("status") or {})
+        fpl_recs = list(bundle.get("fpl") or [])
         matchday = bundle.get("ff_matchday") if isinstance(bundle.get("ff_matchday"), dict) else None
         candidates = _merge_source_records(
             bundle.get("futbolfantasy") or [],
@@ -560,6 +614,10 @@ def enrich_players_with_external(
         meta["errors"].append(str(exc))
         candidates = _load_candidates_from_cache_or_seed(meta, competition=comp)
 
+    from scrapers.fpl import match_candidates as fpl_match_candidates
+
+    fpl_cands = fpl_match_candidates(fpl_recs) if fpl_recs else []
+    fpl_matched = 0
     enriched: list[dict[str, Any]] = []
     matched = 0
     for p in players:
@@ -592,6 +650,7 @@ def enrich_players_with_external(
                 "gw_opponent": best.get("gw_opponent"),
                 "gw_fixture_id": best.get("gw_fixture_id"),
                 "lineup_prob_source": lp_src,
+                "gw_prob_inferred": bool(best.get("gw_prob_inferred")),
             }
             # Mister a veces trae escudos nuevos (Club 50…) → completar con club FF
             team_now = str(new_p.get("team") or "")
@@ -620,10 +679,13 @@ def enrich_players_with_external(
         # falta fuentes externas para derivarlas.
         ext["points_streak"] = str(new_p.get("points_trend") or "unknown")
         ext["is_chollo_ext"] = _derive_chollo(new_p)
+        if fpl_cands and _apply_fpl(new_p, ext, fpl_cands):
+            fpl_matched += 1
         new_p["external"] = ext
         enriched.append(new_p)
 
     meta["matched"] = matched
+    meta["fpl_matched"] = fpl_matched
 
     # Resumen matchday para payload (sin listas enormes de jugadores por fixture)
     if matchday and matchday.get("status") not in (None, "fail", "skip"):
