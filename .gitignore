@@ -34,3 +34,4 @@ cache/player_profiles/
 
 # Refresh config injected at deploy time
 public/refresh-config.json
+.superpowers/
