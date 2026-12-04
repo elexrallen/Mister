@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "captured_at": "2026-12-04T19:41:53.113994+00:00",
+  "captured_at": "2026-12-04T19:54:37.254430+00:00",
   "cycle_hour_utc": 19,
   "league_slug": "liga-publica-10408-4583",
   "jornada": 14,
@@ -6754,6 +6754,12 @@
         "name": "Y. Gboho"
       },
       {
+        "player_id": "65344",
+        "action": "wait",
+        "price": 6112000.0,
+        "name": "N. Okafor"
+      },
+      {
         "player_id": "59385",
         "action": "wait",
         "price": 197000.0,
@@ -6766,22 +6772,16 @@
         "name": "D. Udogie"
       },
       {
-        "player_id": "2380536",
+        "player_id": "49277",
         "action": "wait",
-        "price": 202000.0,
-        "name": "P. David"
+        "price": 17733000.0,
+        "name": "A. Isak"
       },
       {
-        "player_id": "65344",
+        "player_id": "18009",
         "action": "wait",
-        "price": 6112000.0,
-        "name": "N. Okafor"
-      },
-      {
-        "player_id": "54889",
-        "action": "wait",
-        "price": 5050000.0,
-        "name": "J. Timber"
+        "price": 12860000.0,
+        "name": "J. Justin"
       },
       {
         "player_id": "27497",
@@ -6863,6 +6863,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 200.9
+    "pipeline_seconds": 85.0
   }
 }
