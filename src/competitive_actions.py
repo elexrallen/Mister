@@ -7582,6 +7582,20 @@ def select_hedge_for(
     return max(cands, key=sort_key)
 
 
+def _sale_fundable_stretch(item: dict[str, Any], sale_cover: float) -> bool:
+    """Stretch que tapa un hueco real y que las ventas a tiempo pueden pagar."""
+    if float(sale_cover or 0) <= 0:
+        return False
+    if item.get("budget_fit") != "stretch" or item.get("solvency_blocked"):
+        return False
+    return bool(
+        item.get("fills_need")
+        or item.get("fills_structural")
+        or item.get("fills_coverage_gap")
+        or item.get("is_primary_target")
+    )
+
+
 def finalize_action_plan(
     plan: list[dict[str, Any]],
     *,
@@ -7593,9 +7607,12 @@ def finalize_action_plan(
     max_squad: int | None = None,
     bootstrap: dict[str, Any] | None = None,
     xi_gap_count: int | None = None,
+    timely_sale_coverage: float = 0.0,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """
     Cola operativa: fichar mientras quepan caja y plazas.
+    timely_sale_coverage: caja de ventas que cobran antes del pitido (ya con
+    recorte); solo financia fichajes «stretch» que cubren un hueco.
     Hedge same-day solo en subasta si el titular de esa línea está disputado.
     Devuelve (action_plan, daily_package).
     """
@@ -7778,7 +7795,7 @@ def finalize_action_plan(
             (i.get("target_tier") or target_tier_from_budget_fit(i.get("budget_fit")))
             == "realistic"
             or (
-                i.get("cpu_spread_play")
+                (i.get("cpu_spread_play") or _sale_fundable_stretch(i, timely_sale_coverage))
                 and (i.get("target_tier") or target_tier_from_budget_fit(i.get("budget_fit")))
                 == "stretch"
                 and not i.get("solvency_blocked")
@@ -7788,7 +7805,7 @@ def finalize_action_plan(
             i.get("budget_fit") in ("comfortable", "tight", "funding", None)
             or i.get("swap_funded")
             or (
-                i.get("cpu_spread_play")
+                (i.get("cpu_spread_play") or _sale_fundable_stretch(i, timely_sale_coverage))
                 and i.get("budget_fit") == "stretch"
                 and not i.get("solvency_blocked")
             )
@@ -7831,6 +7848,9 @@ def finalize_action_plan(
             if s.get("action") == "sell"
         )
     sim = bal + sell_cash
+    # Ventas que cobran antes del pitido: solo para stretch que tapan hueco
+    sale_cover_left = 0.0 if instant_cash else max(0.0, float(timely_sale_coverage or 0))
+    sale_funded_ids: set[str] = set()
     slots_left = free_slots
     funded_intent_ids: set[str] = set()
     funded_hedge_ids: set[str] = set()
@@ -7861,7 +7881,16 @@ def finalize_action_plan(
                 if cost > cap + 1:
                     continue
             elif cost > sim:
-                continue
+                if not (
+                    _sale_fundable_stretch(item, sale_cover_left)
+                    and cost <= sim + sale_cover_left
+                    and cost <= (_money(item.get("bid_cap")) or cost)
+                ):
+                    continue
+                from_sale = cost - max(0.0, sim)
+                sale_cover_left -= from_sale
+                sim = max(0.0, sim) + from_sale  # se descuenta abajo
+                sale_funded_ids.add(pid)
             funded_intent_ids.add(pid)
             intents.append(item)
             pos_full_count[pos] = n_pos + 1
@@ -8093,6 +8122,19 @@ def finalize_action_plan(
                     if fixed
                     else "2ª línea — carencia con buen trueque"
                 )
+            if pid in sale_funded_ids:
+                sellers = [
+                    str(x.get("name") or "")
+                    for x in plan
+                    if x.get("action") == "sell" and x.get("name")
+                ]
+                via = f"la venta de {', '.join(sellers[:2])}" if sellers else "tus ventas"
+                note = f"Pujar con {via}: cobras antes del pitido"
+                item["package_note"] = f"{note} · {item.get('package_note') or ''}".rstrip(" ·")
+                item["sale_funded"] = True
+                why_prev = (item.get("why") or "").strip()
+                if note not in why_prev:
+                    item["why"] = f"{note}; {why_prev}" if why_prev else note
             item["alt_for"] = None
             continue
         if pid in funded_hedge_ids:
@@ -8421,9 +8463,11 @@ def finalize_action_plan(
     max_total = sum(limits.values())
     used_ids: set[str] = set()
     sim_balance = float(balance) if balance is not None else None
+    # Caja de ventas a tiempo: solo para los stretch que el pase 1 financió con ella
+    sale_cover_cap = 0.0 if instant_cash else max(0.0, float(timely_sale_coverage or 0))
 
     def _append(item: dict[str, Any]) -> bool:
-        nonlocal sim_balance, pipeline_waits, alt_waits, oob_waits
+        nonlocal sim_balance, pipeline_waits, alt_waits, oob_waits, sale_cover_cap
         a = item.get("action") or ""
         pid = str(item.get("player_id") or "")
         role = item.get("queue_role")
@@ -8445,7 +8489,7 @@ def finalize_action_plan(
                 cap = _money(item.get("bid_cap"))
                 if cap > 0 and cost > cap + 1:
                     return False
-            elif cost > sim_balance:
+            elif cost > sim_balance + (sale_cover_cap if pid in sale_funded_ids else 0.0):
                 return False
         if a == "clause_bid" and sim_balance is not None:
             cost = _money(
@@ -8474,6 +8518,9 @@ def finalize_action_plan(
         if pid:
             used_ids.add(pid)
         if a == "buy_now" and sim_balance is not None:
+            short = _item_buy_cost(item) - sim_balance
+            if short > 0 and pid in sale_funded_ids:
+                sale_cover_cap = max(0.0, sale_cover_cap - short)
             sim_balance = max(0.0, sim_balance - _item_buy_cost(item))
         elif a == "clause_bid" and sim_balance is not None:
             sim_balance = max(

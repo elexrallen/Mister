@@ -2880,6 +2880,7 @@ def build_action_plan(
         max_squad=max_squad,
         bootstrap=bootstrap if bootstrap.get("active") else None,
         xi_gap_count=xi_gap_total,
+        timely_sale_coverage=liquidity_coverage,
     )
     action_plan, daily_package = finalized
 
