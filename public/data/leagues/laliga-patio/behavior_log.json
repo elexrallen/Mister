@@ -33004,11 +33004,50 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T08:20:14.889396+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 3,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "68640",
+          "name": "A. Freeman",
+          "amount": 7582400,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "213",
+          "name": "S. Dimitrievski",
+          "amount": 7843400,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "7893",
+          "name": "A. Sivera",
+          "amount": 7135500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 370,
+      "bids": 371,
       "won": 161,
       "lost": 31,
       "lists": 7,
@@ -33022,7 +33061,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 59
+          "count": 60
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -33039,7 +33078,7 @@
       ]
     },
     "d14": {
-      "bids": 621,
+      "bids": 623,
       "won": 303,
       "lost": 47,
       "lists": 17,
@@ -33049,7 +33088,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 109
+          "count": 108
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -33057,7 +33096,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 65
+          "count": 68
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -33070,5 +33109,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T06:20:37.577053+00:00"
+  "updated_at": "2026-12-04T08:20:14.889396+00:00"
 }
