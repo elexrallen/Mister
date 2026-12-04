@@ -134,7 +134,12 @@ from market_cycle import (
     resolve_bootstrap_xi,
     resolve_market_cycle,
 )
-from cycle_plan import attach_value_trends, build_cycle_plan, squad_value_summary
+from cycle_plan import (
+    attach_value_trends,
+    build_cycle_plan,
+    merge_action_plan_moves,
+    squad_value_summary,
+)
 import season_ledger
 from league_rules import economy_from_ledger
 from season_mode import KNOBS as SEASON_KNOBS, clause_exposure, clause_exposure_note, compute_season_mode
@@ -4298,6 +4303,15 @@ def build_payload(league_cfg: dict[str, Any] | None = None) -> dict[str, Any]:
         league_rules=league_rules if isinstance(league_rules, dict) else {},
         max_squad=config.league_max_squad(league_cfg),
         kickoff_iso=str(solvency_for_cycle.get("deadline_iso") or "") or None,
+    )
+    cycle_plan = merge_action_plan_moves(
+        cycle_plan,
+        action_plan,
+        {
+            str(r.get("id")): r
+            for r in [*(opportunities or []), *(free_agents or []), *(squad or [])]
+            if isinstance(r, dict) and r.get("id") is not None
+        },
     )
     attach_mister_assets(cycle_plan.get("moves") or [], player_index=asset_index)
     squad_vm = squad_value_summary(squad)

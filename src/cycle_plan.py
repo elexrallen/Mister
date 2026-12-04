@@ -2133,3 +2133,91 @@ def _compose_narrative(
 
     narrative = " ".join(parts)
     return headline, narrative
+
+
+_MERGE_BUY_ROLES = {"primary", "primary_target", "secondary", "hedge", "cpu_spread"}
+
+
+def _short_why(item: dict[str, Any], limit: int = 2) -> str:
+    """Nota del paquete + los primeros motivos, sin repetirla."""
+    note = str(item.get("package_note") or "").strip()
+    parts = [p.strip() for p in str(item.get("why") or "").split(";") if p.strip()]
+    parts = [p for p in parts if p != note and not note.startswith(p)]
+    cap = next((p for p in parts if p.startswith("de capitán")), None)
+    picked = parts[:limit]
+    if cap and cap not in picked:
+        picked.append(cap)
+    return " · ".join([x for x in [note, *picked] if x])
+
+
+def merge_action_plan_moves(
+    cycle_plan: dict[str, Any],
+    action_plan: list[dict[str, Any]] | None,
+    rows_by_id: dict[str, dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """
+    Lleva a la pestaña Hoy lo que la cola de acciones decide hacer hoy.
+
+    `cycle_plan` solo puja por el once ideal; con una plantilla recién
+    sorteada ese once está fuera de caja o fuera del mercado y Hoy salía
+    vacío mientras la cola sí tenía fichajes financiados y ventas.
+    """
+    if not isinstance(cycle_plan, dict):
+        return cycle_plan
+    rows_by_id = rows_by_id or {}
+    moves = list(cycle_plan.get("moves") or [])
+    have = {(m.get("kind"), str(m.get("player_id") or "")) for m in moves}
+    have_ids = {str(m.get("player_id") or "") for m in moves}
+    added: list[dict[str, Any]] = []
+    for item in action_plan or []:
+        act = item.get("action")
+        pid = str(item.get("player_id") or "")
+        if not pid or pid in have_ids:
+            continue
+        if act == "buy_now" and item.get("queue_role") in _MERGE_BUY_ROLES:
+            kind = KIND_BID
+            amount = _money(item.get("bid") or item.get("cost") or item.get("price"))
+        elif act == "clause_bid":
+            kind = KIND_CLAUSE
+            amount = _money(item.get("bid") or item.get("clause") or item.get("acquisition_cost"))
+        elif act == "sell":
+            kind = KIND_LIST
+            amount = _money(item.get("list_at") or item.get("expected_proceeds") or item.get("price"))
+        else:
+            continue
+        if (kind, pid) in have:
+            continue
+        row = {**item, **(rows_by_id.get(pid) or {}), "id": pid}
+        ref = _player_ref(
+            row,
+            kind=kind,
+            why=_short_why(item, limit=0 if kind == KIND_LIST and item.get("package_note") else 2)[:180],
+            extra={"amount": amount, "bid": amount if kind != KIND_LIST else None, "source": "action_plan"},
+        )
+        added.append(ref)
+        have_ids.add(pid)
+    if not added:
+        return cycle_plan
+    out = dict(cycle_plan)
+    out["moves"] = moves + added
+    counts = dict(out.get("counts") or {})
+    for key, kind in (("bid", KIND_BID), ("list", KIND_LIST), ("clause", KIND_CLAUSE)):
+        counts[key] = sum(1 for m in out["moves"] if m.get("kind") == kind)
+    out["counts"] = counts
+
+    def _names(kind: str) -> str:
+        return ", ".join(
+            f"{m.get('name')} ({_fmt_money(m.get('amount'))})" for m in added if m["kind"] == kind
+        )
+
+    bits = []
+    if _names(KIND_BID):
+        bits.append(f"pujar por {_names(KIND_BID)}")
+    if _names(KIND_CLAUSE):
+        bits.append(f"pagar la cláusula de {_names(KIND_CLAUSE)}")
+    if _names(KIND_LIST):
+        bits.append(f"poner en venta a {_names(KIND_LIST)}")
+    todo = "Hoy: " + " y ".join(bits) + "."
+    prev = str(out.get("narrative") or "").strip()
+    out["narrative"] = f"{todo} {prev}".strip() if prev else todo
+    return out
