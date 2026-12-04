@@ -853,9 +853,107 @@
     return map[phase] || phase || "—";
   }
 
+  const STANCE_LABEL = { proteger: "PROTEGER", consolidar: "CONSOLIDAR", remontar: "REMONTAR" };
+  const STANCE_ACTIONS_TITLE = {
+    proteger: "Movimientos para asegurar",
+    consolidar: "Movimientos de la jornada",
+    remontar: "Movimientos para acercarte",
+  };
+
+  function seasonActive(sm) {
+    return !!sm && sm.status !== "unavailable" && sm.status !== "off";
+  }
+
+  function seasonSparkline(series) {
+    const me = (series && series.me) || [];
+    const second = (series && series.second) || [];
+    const n = Math.min(me.length, second.length);
+    if (n < 2) return "";
+    const diffs = [];
+    for (let i = 0; i < n; i += 1) diffs.push(Number(me[i]) - Number(second[i]));
+    const w = 120;
+    const h = 28;
+    const lo = Math.min(0, ...diffs);
+    const hi = Math.max(0, ...diffs);
+    const span = hi - lo || 1;
+    const x = (i) => ((i / (n - 1)) * (w - 2) + 1).toFixed(1);
+    const y = (v) => (h - 1 - ((v - lo) / span) * (h - 2)).toFixed(1);
+    const pts = diffs.map((v, i) => `${x(i)},${y(v)}`).join(" ");
+    return `<svg class="season-spark" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="Ventaja sobre el 2º por jornada">
+      <line x1="0" x2="${w}" y1="${y(0)}" y2="${y(0)}" class="season-spark-zero" />
+      <polyline points="${pts}" class="season-spark-line" fill="none" />
+    </svg>`;
+  }
+
+  function renderSeason(sm, data) {
+    const el = document.getElementById("season-panel");
+    if (!el) return false;
+    if (!seasonActive(sm)) {
+      el.hidden = true;
+      el.innerHTML = "";
+      return false;
+    }
+    const esc = escapeHtml;
+    const total = sm.total_jornadas || 38;
+    const stance = STANCE_LABEL[sm.stance] || "";
+    const head = `<div class="season-head">
+        <p class="campaign-kicker">Temporada · J${esc(String(sm.jornadas_jugadas ?? "—"))} de ${esc(String(total))}</p>
+        ${stance ? `<span class="season-chip season-chip--${esc(sm.stance)}">${stance}</span>` : ""}
+      </div>`;
+    let body;
+    if (sm.status === "thin") {
+      body = `<p class="campaign-phase">Historial corto (${esc(String(sm.jornadas_jugadas ?? 0))} jornadas): enfoque neutral</p>`;
+    } else {
+      const pct = sm.p_title != null ? `${Math.round(Number(sm.p_title) * 100)}% título` : "—";
+      const lead = Number(sm.lead);
+      const second = esc(sm.second_name || "");
+      const leadTxt = Number.isFinite(lead)
+        ? lead >= 0
+          ? `+${lead} pts al 2º (${second})`
+          : `${lead} pts con el 1º (${second})`
+        : "";
+      const exposed = (sm.clause_exposure || [])
+        .slice(0, 3)
+        .map((x) => `${esc(x.name)}${x.threats && x.threats.length ? ` (${esc(x.threats.join(", "))} puede)` : ""}`)
+        .join(" · ");
+      const eco = ((data.league || {}).rules || {}).economy || {};
+      const income =
+        eco.source === "ledger_real" && eco.expected_gw_cash != null
+          ? `<p class="season-line">Ingreso real por jornada: ~${esc(formatMoney(eco.expected_gw_cash))}</p>`
+          : "";
+      body = `<p class="campaign-countdown">${esc(pct)}</p>
+        <p class="season-line">${esc(leadTxt)}</p>
+        ${sm.stance_why ? `<p class="campaign-phase">${esc(sm.stance_why)}</p>` : ""}
+        ${seasonSparkline(sm.series)}
+        ${exposed ? `<p class="season-line season-line--warn">Expuestos a cláusula: ${exposed}</p>` : ""}
+        ${income}`;
+    }
+    el.innerHTML = head + body;
+    el.hidden = false;
+    return true;
+  }
+
+  function renderActionsTitle(sm) {
+    const t = document.getElementById("actions-title");
+    if (!t) return;
+    const stance = seasonActive(sm) && sm.status === "ok" ? sm.stance : null;
+    t.textContent = STANCE_ACTIONS_TITLE[stance] || STANCE_ACTIONS_TITLE.remontar;
+  }
+
   function renderCampaign(data) {
     const banner = document.getElementById("campaign-banner");
     if (!banner) return;
+    const sm = data.season_mode;
+    renderActionsTitle(sm);
+    const seasonShown = renderSeason(sm, data);
+    banner.classList.toggle("campaign-banner--season", seasonShown);
+    banner.querySelectorAll(".campaign-main, .campaign-stats").forEach((n) => {
+      n.hidden = seasonShown;
+    });
+    if (seasonShown) {
+      banner.hidden = false;
+      return;
+    }
     const k = data.kpis || {};
     const meta = data.meta || {};
     const days = k.days_to_kickoff ?? meta.days_to_kickoff;
