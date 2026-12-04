@@ -71,6 +71,14 @@ El JSON incluye `recommendations[]` según:
 - Carencias propias vs liquidez/gaps de rivales
 - Libres TOP con alto PPG histórico aún sin fichar
 - Chollos con track record vs “humo” de mercado
+- **Fichar para puntuar exige minutos**: un `buy_now` con menos del 40% de
+  jugar pasa a `wait` (salvo reventa o si no llegas a 11). `BUY_NOW_MIN_P_PLAY`.
+- **Capitán al valorar fichajes**: suma prioridad por los puntos de capitán que
+  añadiría sobre tu mejor capitán actual (x3 &lt;5M, x2 5–10M, x1,5 ≥10M; mitad
+  si roza los 5M). `CAPTAIN_BUY_*`.
+- **Cláusulas en duelo**: quitarle un jugador a un rival también le resta
+  puntos; la mejora de la cláusula se multiplica por 1 + 1/rivales (x2 con un
+  solo rival). `DUEL_CLAUSE_DENIAL`.
 
 ### Modo temporada
 

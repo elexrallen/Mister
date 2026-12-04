@@ -66,7 +66,10 @@ from competitive_actions import (
     detect_points_phase,
     estimate_gap_funding,
     evaluate_bid_finance,
+    captain_buy_bonus,
+    current_captain_gain,
     finalize_action_plan,
+    gate_low_play_buys,
     harvest_blocks_on_critical_need,
     is_key_market_candidate,
     liquidity_balance,
@@ -1828,6 +1831,18 @@ def build_action_plan(
     except (TypeError, ValueError):
         balance_future = None
     eco = rules.get("economy") if isinstance(rules.get("economy"), dict) else {}
+    captain_rule = rules.get("captain") if isinstance(rules.get("captain"), dict) else None
+    cur_captain_gain = current_captain_gain(
+        recommended_xi, me.get("squad") if isinstance(me.get("squad"), list) else None, captain_rule
+    )
+    p_play_by_id: dict[str, float] = {}
+    for _o in opportunities or []:
+        _pp = _o.get("xpts_p_play")
+        if _o.get("id") is not None and _pp is not None:
+            try:
+                p_play_by_id[str(_o["id"])] = float(_pp)
+            except (TypeError, ValueError):
+                pass
     debt_level = me.get("max_debt_level")
     if debt_level is None:
         debt_level = eco.get("max_debt")
@@ -2468,9 +2483,19 @@ def build_action_plan(
             # Sin clave: premiar puntaje + capacidad de trueque en carencias
             if fills_gap_any and not is_key:
                 prio_i += min(25, int(trade_asset_score(o)))
+        cap_bonus, cap_extra = captain_buy_bonus(
+            o, current_gain=cur_captain_gain, captain_rule=captain_rule
+        )
+        if cap_bonus and prio_i is not None:
+            prio_i += cap_bonus
+        if cap_extra:
+            why_parts.append(
+                f"de capitán suma +{cap_extra:.1f} pts/jornada sobre tu mejor capitán"
+            )
 
         asset_score = trade_asset_score(o)
         common = {
+            "captain_gain_extra": cap_extra or None,
             "crowds_out_gaps": crowds_out,
             "leaves_gap_budget": leaves_budget,
             "residual_budget": residual if residual >= 0 else None,
@@ -2828,6 +2853,12 @@ def build_action_plan(
     )
     # Evitar contradicciones: avoid gana sobre buy/swap del mismo jugador
     plan = reconcile_avoid_conflicts(plan)
+    # Fichar para puntuar exige minutos: sin ellos es un cero comprado.
+    plan = gate_low_play_buys(
+        plan,
+        p_play_by_id,
+        xi_short=bool(bootstrap.get("active")) and int(bootstrap.get("slots_short") or 0) > 0,
+    )
 
     xi_gap_total = sum(xi_gap_slots(diagnostico_plantilla, structural_needs).values())
     if isinstance(funding, dict):
