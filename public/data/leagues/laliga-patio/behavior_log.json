@@ -33238,11 +33238,50 @@
           "why": "modo proteger: sin reventa nueva"
         }
       ]
+    },
+    {
+      "at": "2026-12-04T15:26:59.787410+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 3,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "68640",
+          "name": "A. Freeman",
+          "amount": 7582400,
+          "status": "descartada",
+          "why": "modo proteger: sin reventa nueva"
+        },
+        {
+          "kind": "bid",
+          "player_id": "213",
+          "name": "S. Dimitrievski",
+          "amount": 7843400,
+          "status": "descartada",
+          "why": "modo proteger: sin reventa nueva"
+        },
+        {
+          "kind": "bid",
+          "player_id": "7893",
+          "name": "A. Sivera",
+          "amount": 7135500,
+          "status": "descartada",
+          "why": "modo proteger: sin reventa nueva"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 376,
+      "bids": 377,
       "won": 161,
       "lost": 31,
       "lists": 7,
@@ -33256,7 +33295,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 62
+          "count": 60
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -33268,12 +33307,12 @@
         },
         {
           "why": "modo proteger: sin reventa nueva",
-          "count": 3
+          "count": 6
         }
       ]
     },
     "d14": {
-      "bids": 632,
+      "bids": 635,
       "won": 303,
       "lost": 47,
       "lists": 17,
@@ -33298,11 +33337,11 @@
           "count": 18
         },
         {
-          "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 4
+          "why": "modo proteger: sin reventa nueva",
+          "count": 6
         }
       ]
     }
   },
-  "updated_at": "2026-12-04T14:20:30.493245+00:00"
+  "updated_at": "2026-12-04T15:26:59.787410+00:00"
 }
