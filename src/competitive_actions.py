@@ -2728,7 +2728,26 @@ def priority_score_buy(item: dict[str, Any]) -> int:
     score += _xpts_bonus(item)
     # Capacidad de trueque / activo revendible
     score += int(min(20, trade_asset_score(item) / 2.5))
+    score += season_buy_adjust(item)
     return score
+
+
+def season_buy_adjust(item: dict[str, Any]) -> int:
+    """Puntos extra de compra por el enfoque de temporada (0 sin enfoque)."""
+    ctx = _SEASON_CTX
+    if not ctx:
+        return 0
+    pos = str(item.get("position") or "").upper()
+    pid = str(item.get("player_id") or item.get("id") or "")
+    bonus = 0
+    w_deny = season_weight("deny_threats")
+    if w_deny > 0 and (
+        pos in (ctx.get("threat_gap_positions") or set())
+        or (pid and pid in (ctx.get("threat_target_ids") or set()))
+    ):
+        bonus += int(round(20 * w_deny))
+        item["season_adjust"] = "deny_threats"
+    return bonus
 
 
 def _xpts_bonus(item: dict[str, Any]) -> int:

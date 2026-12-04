@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from competitive_actions import (  # noqa: E402
     build_recommended_gw_xi,
+    priority_score_buy,
     reliability_reorder,
     season_weight,
     set_season_stance,
@@ -90,6 +91,48 @@ def test_consolidate_uses_half_margin() -> None:
     finally:
         set_season_stance(None)
     assert "fwA" in _ids(out), _ids(out)
+
+
+def _buy(pos: str = "GK", pid: str = "p1") -> dict:
+    return {"player_id": pid, "position": pos, "fills_need": True, "budget_fit": "comfortable",
+            "wait_risk": "medium"}
+
+
+def test_deny_bonus_applies_to_threat_gap() -> None:
+    set_season_stance(None)
+    base = priority_score_buy(_buy())
+    set_season_stance(PROTECT)
+    item = _buy()
+    assert priority_score_buy(item) == base + 20
+    assert item["season_adjust"] == "deny_threats"
+    # Posición que ninguna amenaza busca: sin bonus
+    set_season_stance(None)
+    base_fw = priority_score_buy(_buy("FW"))
+    set_season_stance(PROTECT)
+    assert priority_score_buy(_buy("FW")) == base_fw
+
+
+def test_deny_bonus_for_threat_target_player() -> None:
+    set_season_stance(None)
+    base = priority_score_buy(_buy("FW", "oblak"))
+    set_season_stance(PROTECT, rival_upgrades=[{"player_id": "oblak", "position": "GK"}])
+    # Objetivo concreto de la amenaza aunque la posición del item no sea su hueco
+    assert priority_score_buy(_buy("FW", "oblak")) == base + 20
+
+
+def test_deny_half_in_consolidar() -> None:
+    set_season_stance(None)
+    base = priority_score_buy(_buy())
+    set_season_stance(CONSOLIDATE)
+    assert priority_score_buy(_buy()) == base + 10
+
+
+def test_deny_off_when_chasing() -> None:
+    set_season_stance(None)
+    base = priority_score_buy(_buy())
+    set_season_stance(CHASE)
+    item = _buy()
+    assert priority_score_buy(item) == base and "season_adjust" not in item
 
 
 if __name__ == "__main__":
