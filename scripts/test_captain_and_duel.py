@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import config  # noqa: E402
 from competitive_actions import (  # noqa: E402
+    available_xi_bodies,
     captain_buy_bonus,
     captain_gain,
     current_captain_gain,
@@ -86,6 +87,18 @@ def test_resale_plays_and_unknown_untouched() -> None:
 def test_no_gate_when_cannot_field_eleven() -> None:
     out = gate_low_play_buys([_buy("a")], {"a": 0.1}, xi_short=True)
     assert out[0]["action"] == "buy_now"
+
+
+def test_available_bodies_counts_fit_players_not_reliable_starters() -> None:
+    # Caso real: 15 fichas, 3 lesionados (Guessand, Yalcouyé, Smith Rowe) y
+    # varios suplentes al 18%. Hay 12 cuerpos: sí llegas a 11, el filtro aplica.
+    squad = [{"id": str(i), "injury": False} for i in range(12)]
+    squad += [{"id": "inj1", "injury": True}, {"id": "inj2", "external": {"availability": "injured"}}]
+    squad += [{"id": "sus", "external": {"availability": "suspended"}}]
+    squad += [{"id": "blank", "gw_blank": True}]
+    assert available_xi_bodies(squad) == 12
+    assert available_xi_bodies(squad[:10]) == 10
+    assert available_xi_bodies(None) == 0
 
 
 def test_duel_weight() -> None:

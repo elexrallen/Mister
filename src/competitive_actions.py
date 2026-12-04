@@ -1462,6 +1462,26 @@ def captain_buy_bonus(
     return int(round(bonus)), round(extra, 2)
 
 
+def available_xi_bodies(squad: list[dict[str, Any]] | None) -> int:
+    """
+    Jugadores que podrían saltar al campo esta jornada (sin lesión, sanción
+    ni jornada en blanco). Distinto de los «titulares fiables» del bootstrap:
+    eso mide calidad del once, esto si llegas a alinear 11.
+    """
+    n = 0
+    for p in squad or []:
+        if not isinstance(p, dict):
+            continue
+        ext = p.get("external") if isinstance(p.get("external"), dict) else {}
+        avail = str(ext.get("availability") or "").lower()
+        if p.get("injury") or avail in ("injured", "suspended", "unavailable"):
+            continue
+        if p.get("gw_blank") or ext.get("gw_blank"):
+            continue
+        n += 1
+    return n
+
+
 def gate_low_play_buys(
     plan: list[dict[str, Any]],
     p_play_by_id: dict[str, float],
