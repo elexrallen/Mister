@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:20:00.480109+00:00",
+  "generated_at": "2026-12-05T02:44:14.769021+00:00",
   "league_slug": "liga-publica-10408-4583",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1093,13 +1093,13 @@
       "name": "M. Yalcouyé",
       "position": "MF",
       "amount": 6392000.0,
-      "why": "Lista para equilibrar el 15; el siguiente ciclo aceptas y cobra."
+      "why": "Lista, pero el cobro no llega al KO: no financia este destino."
     }
   ],
   "constraints": {
     "cycles_left": 1,
     "cash_lag_hours": 8.0,
-    "settle_before_ko": true,
+    "settle_before_ko": false,
     "sale_limit": 5,
     "sale_remaining": 4,
     "max_debt": 15973320.0,
@@ -1108,7 +1108,7 @@
     "n_free": 403,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 10.16660392472222
+    "hours_to_jornada": 9.762643495833332
   },
   "finance": {
     "ok": true,
@@ -1646,7 +1646,7 @@
   },
   "daily_patches": [],
   "cash_reserved": 0.0,
-  "residual_after_reserve": 11306000.0,
+  "residual_after_reserve": 4914000.0,
   "primary_targets": [],
   "aspirational_targets": [],
   "slots": [],
