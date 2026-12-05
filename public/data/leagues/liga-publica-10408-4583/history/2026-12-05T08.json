@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "captured_at": "2026-12-05T08:21:56.887755+00:00",
+  "captured_at": "2026-12-05T08:33:22.863231+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "liga-publica-10408-4583",
   "jornada": 14,
@@ -5421,8 +5421,8 @@
       "mister_fuera"
     ],
     "22666": [
-      1.39,
-      0.69,
+      1.36,
+      0.67,
       "mister_probable"
     ],
     "71576": [
@@ -6461,8 +6461,8 @@
       "baja"
     ],
     "18447": [
-      2.38,
-      0.29,
+      2.58,
+      0.31,
       "mister_fuera"
     ],
     "59793": [
@@ -6748,6 +6748,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 217.5
+    "pipeline_seconds": 90.8
   }
 }

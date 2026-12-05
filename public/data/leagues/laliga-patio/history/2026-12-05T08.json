@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "captured_at": "2026-12-05T08:18:19.245242+00:00",
+  "captured_at": "2026-12-05T08:31:51.921582+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "laliga-patio",
   "jornada": 15,
@@ -6327,6 +6327,12 @@
         "name": "P. Milla"
       },
       {
+        "player_id": "18186",
+        "action": "sell",
+        "price": 5454000.0,
+        "name": "J. Koundé"
+      },
+      {
         "player_id": "17453",
         "action": "sell",
         "price": 6618000.0,
@@ -6337,12 +6343,6 @@
         "action": "sell",
         "price": 948000.0,
         "name": "S. Boselli 💥"
-      },
-      {
-        "player_id": "51135",
-        "action": "sell",
-        "price": 13246000.0,
-        "name": "P. Barrios 💥"
       },
       {
         "player_id": "70927",
@@ -6454,6 +6454,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 104.6
+    "pipeline_seconds": 111.7
   }
 }
