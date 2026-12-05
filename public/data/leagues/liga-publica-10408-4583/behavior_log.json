@@ -210,6 +210,32 @@
         "players": []
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-05T04:19:37.474742+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "accept_offer",
+          "player_id": "59072",
+          "name": "M. Yalcouyé",
+          "amount": 6200240.0,
+          "market_value": 6232000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta máquina 6.2M € (99.5% VM): cierra sin esperar más — el deadline de solvencia aprieta."
+        }
+      ]
     }
   ],
   "summary": {
@@ -234,5 +260,5 @@
       "top_skips": []
     }
   },
-  "updated_at": "2026-12-05T03:53:04.382929+00:00"
+  "updated_at": "2026-12-05T04:19:37.474742+00:00"
 }

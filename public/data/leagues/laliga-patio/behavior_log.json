@@ -33297,7 +33297,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33320,7 +33321,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33343,7 +33345,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33366,7 +33369,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33389,7 +33393,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33412,7 +33417,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33435,7 +33441,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33458,7 +33465,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33481,7 +33489,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33504,7 +33513,8 @@
           "name": "Pepelu",
           "amount": 8205800,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33572,7 +33582,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -33611,7 +33622,8 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -33679,7 +33691,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -33718,7 +33731,8 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -33786,7 +33800,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -33825,7 +33840,8 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -33893,7 +33909,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -33932,7 +33949,8 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -34000,7 +34018,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -34039,7 +34058,8 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -34107,7 +34127,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -34146,7 +34167,8 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -34214,7 +34236,8 @@
                 "maxDebt": 54218645
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -34253,19 +34276,109 @@
           "buy_price": 8205800,
           "threshold": 8451974,
           "status": "recomendada",
-          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "result": "ganada"
         }
       ]
+    },
+    {
+      "at": "2026-12-05T04:18:12.586921+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8238000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 8238000,
+          "market_value": 8238000.0,
+          "buy_price": 8205800,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 8.24M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "22601",
+              "action": "sale",
+              "price": 8238000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 22601,
+              "id_market": 20026154982,
+              "action": "sale",
+              "price": 8238000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T04:20:37.848776+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8238000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 363,
-      "won": 145,
+      "bids": 362,
+      "won": 168,
       "lost": 9,
-      "lists": 7,
-      "accepts": 4,
-      "profit": 1746350,
+      "lists": 8,
+      "accepts": 3,
+      "profit": 1229370,
       "short_offers": 3,
       "top_skips": [
         {
@@ -34292,9 +34405,9 @@
     },
     "d14": {
       "bids": 657,
-      "won": 302,
+      "won": 326,
       "lost": 47,
-      "lists": 17,
+      "lists": 18,
       "accepts": 12,
       "profit": 5430920,
       "short_offers": 4,
@@ -34322,5 +34435,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T03:54:01.760673+00:00"
+  "updated_at": "2026-12-05T04:20:37.848776+00:00"
 }
