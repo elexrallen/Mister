@@ -767,6 +767,32 @@
           "why": "Cláusula de Regan Slater (1.9M €): cierra un hueco del once objetivo frente a A. Bamba."
         }
       ]
+    },
+    {
+      "at": "2026-12-05T22:55:54.066511+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "clause_bid",
+          "player_id": "70671",
+          "name": "Regan Slater",
+          "amount": 1917000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Cláusula de Regan Slater (1.9M €): cierra un hueco del once objetivo frente a A. Bamba."
+        }
+      ]
     }
   ],
   "summary": {
@@ -791,5 +817,5 @@
       "top_skips": []
     }
   },
-  "updated_at": "2026-12-05T22:20:10.623541+00:00"
+  "updated_at": "2026-12-05T22:55:54.066511+00:00"
 }
