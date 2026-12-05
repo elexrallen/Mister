@@ -285,7 +285,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 13.9M € tras reservar 4.1M € para 6 hueco(s))."
+          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 13.9M € tras reservar 4.1M € para 6 hueco(s)).",
+          "result": "perdida"
         }
       ]
     },
@@ -311,7 +312,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 13.9M € tras reservar 4.1M € para 6 hueco(s))."
+          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 13.9M € tras reservar 4.1M € para 6 hueco(s)).",
+          "result": "perdida"
         }
       ]
     },
@@ -337,7 +339,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 14.3M € tras reservar 3.7M € para 5 hueco(s))."
+          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 14.3M € tras reservar 3.7M € para 5 hueco(s)).",
+          "result": "perdida"
         }
       ]
     },
@@ -363,7 +366,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 17.4M € tras reservar 558k € para 3 hueco(s))."
+          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 17.4M € tras reservar 558k € para 3 hueco(s)).",
+          "result": "perdida"
         }
       ]
     },
@@ -389,7 +393,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 15.7M € tras reservar 3M € para 5 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 15.7M € tras reservar 3M € para 5 hueco(s)).",
+          "result": "ganada"
         }
       ]
     },
@@ -415,7 +420,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 17.4M € tras reservar 1.3M € para 4 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 17.4M € tras reservar 1.3M € para 4 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -452,7 +458,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 548k € para 3 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 548k € para 3 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -489,7 +496,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 558k € para 3 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 558k € para 3 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -526,7 +534,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 558k € para 3 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 558k € para 3 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -563,7 +572,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 17.9M € tras reservar 806k € para 4 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 17.9M € tras reservar 806k € para 4 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -600,7 +610,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 17.9M € tras reservar 806k € para 4 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 17.9M € tras reservar 806k € para 4 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -637,7 +648,8 @@
           "buy_price": null,
           "threshold": null,
           "status": "recomendada",
-          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 548k € para 3 hueco(s))."
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 18.1M € tras reservar 548k € para 3 hueco(s)).",
+          "result": "ganada"
         },
         {
           "kind": "clause_bid",
@@ -651,13 +663,39 @@
           "why": "Cláusula de Yann Gboho (1.6M €): cierra un hueco del once objetivo frente a E. Mason-Clark · techo 12.3M € tras reservar 548k €."
         }
       ]
+    },
+    {
+      "at": "2026-12-05T20:21:38.329824+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "clause_bid",
+          "player_id": "70671",
+          "name": "Regan Slater",
+          "amount": 1917000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Cláusula de Regan Slater (1.9M €): cierra un hueco del once objetivo frente a A. Bamba · techo 14.3M € tras reservar 349k €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 12,
-      "won": 0,
-      "lost": 0,
+      "won": 8,
+      "lost": 4,
       "lists": 0,
       "accepts": 0,
       "profit": 0,
@@ -666,8 +704,8 @@
     },
     "d14": {
       "bids": 12,
-      "won": 0,
-      "lost": 0,
+      "won": 8,
+      "lost": 4,
       "lists": 0,
       "accepts": 0,
       "profit": 0,
@@ -675,5 +713,5 @@
       "top_skips": []
     }
   },
-  "updated_at": "2026-12-05T19:01:55.984351+00:00"
+  "updated_at": "2026-12-05T20:21:38.329824+00:00"
 }
