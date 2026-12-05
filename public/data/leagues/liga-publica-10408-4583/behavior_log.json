@@ -314,11 +314,37 @@
           "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 13.9M € tras reservar 4.1M € para 6 hueco(s))."
         }
       ]
+    },
+    {
+      "at": "2026-12-05T10:22:18.804549+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "4870",
+          "name": "H. Barnes",
+          "amount": 10574300.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 14.3M € tras reservar 3.7M € para 5 hueco(s))."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 2,
+      "bids": 3,
       "won": 0,
       "lost": 0,
       "lists": 0,
@@ -328,7 +354,7 @@
       "top_skips": []
     },
     "d14": {
-      "bids": 2,
+      "bids": 3,
       "won": 0,
       "lost": 0,
       "lists": 0,
@@ -338,5 +364,5 @@
       "top_skips": []
     }
   },
-  "updated_at": "2026-12-05T08:33:22.826563+00:00"
+  "updated_at": "2026-12-05T10:22:18.804549+00:00"
 }
