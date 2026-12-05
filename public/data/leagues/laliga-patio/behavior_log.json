@@ -33828,13 +33828,120 @@
           "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-05T01:26:44.727257+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8205800,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 8205800,
+          "market_value": 8177000.0,
+          "buy_price": 8205800,
+          "threshold": 8451974,
+          "status": "ejecutada",
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20018529702,
+              "id_player": "22601",
+              "action": "update",
+              "bid": 8205800
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 22601,
+              "id_market": 20018529702,
+              "action": "update",
+              "bid": 8205800,
+              "price": 8177000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 3411445,
+                "future": -4794355,
+                "maxDebt": 54218645
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T01:29:18.732217+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8205800,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 8205800,
+          "market_value": 8177000.0,
+          "buy_price": 8205800,
+          "threshold": 8451974,
+          "status": "recomendada",
+          "why": "Puja 8.21M € (sube 96,000 € hoy, +30% (28,800 €)). La máquina puede llegar a 8.59M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 365,
-      "won": 147,
-      "lost": 17,
+      "bids": 363,
+      "won": 145,
+      "lost": 15,
       "lists": 7,
       "accepts": 4,
       "profit": 1746350,
@@ -33863,7 +33970,7 @@
       ]
     },
     "d14": {
-      "bids": 649,
+      "bids": 651,
       "won": 302,
       "lost": 47,
       "lists": 17,
@@ -33894,5 +34001,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T00:20:18.602026+00:00"
+  "updated_at": "2026-12-05T01:29:18.732217+00:00"
 }
