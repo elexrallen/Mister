@@ -366,11 +366,37 @@
           "why": "Puja por H. Barnes (10.6M €, entra en el once objetivo de la jornada; titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +2%; sigue al alza; techo 17.4M € tras reservar 558k € para 3 hueco(s))."
         }
       ]
+    },
+    {
+      "at": "2026-12-05T12:19:37.817370+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "48686",
+          "name": "L. Martínez",
+          "amount": 5783800.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Puja por L. Martínez (5.8M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza; techo 15.7M € tras reservar 3M € para 5 hueco(s))."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 4,
+      "bids": 5,
       "won": 0,
       "lost": 0,
       "lists": 0,
@@ -380,7 +406,7 @@
       "top_skips": []
     },
     "d14": {
-      "bids": 4,
+      "bids": 5,
       "won": 0,
       "lost": 0,
       "lists": 0,
@@ -390,5 +416,5 @@
       "top_skips": []
     }
   },
-  "updated_at": "2026-12-05T11:16:57.930380+00:00"
+  "updated_at": "2026-12-05T12:19:37.817370+00:00"
 }
