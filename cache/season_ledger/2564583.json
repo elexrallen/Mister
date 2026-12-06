@@ -1,11 +1,220 @@
 {
  "version": 1,
  "community_id": "2564583",
- "updated_at": "2026-12-04T18:23:32.084868+00:00",
- "managers": {},
- "gameweeks": {},
+ "updated_at": "2026-12-06T18:54:52.768701+00:00",
+ "managers": {
+  "15740736": {
+   "name": "Emilio"
+  },
+  "15741001": {
+   "name": "เถลิงศักดิ์"
+  },
+  "15740724": {
+   "name": "Damián Guzmán"
+  },
+  "15741008": {
+   "name": "darian cruz"
+  },
+  "15740989": {
+   "name": "Firnzz FOTBOOLL"
+  },
+  "15741058": {
+   "name": "Pedro Carreira"
+  },
+  "15741075": {
+   "name": "Максим Козачук"
+  },
+  "15741089": {
+   "name": "Alvin Nyakwima"
+  },
+  "15741234": {
+   "name": "Alonso Zerpa"
+  },
+  "15741345": {
+   "name": "Jose Delgado Rodriguez"
+  },
+  "15741401": {
+   "name": "Yaisel Scull"
+  },
+  "15741595": {
+   "name": "Alejandro"
+  },
+  "15741603": {
+   "name": "Diego"
+  },
+  "15741614": {
+   "name": "Emanuel Leon"
+  },
+  "15741652": {
+   "name": "El Toffee de Cuba Everton Fc"
+  },
+  "15741692": {
+   "name": "Duangjan gjan"
+  },
+  "15741720": {
+   "name": "Manuel"
+  },
+  "15741731": {
+   "name": "Jesus Granados"
+  },
+  "15741751": {
+   "name": "sono_osde🐺"
+  },
+  "15741777": {
+   "name": "Yakniet Perez"
+  }
+ },
+ "gameweeks": {
+  "diff-14": {
+   "jornada": 14,
+   "closed_at": "2026-12-06T18:54:52",
+   "source": "standings_diff",
+   "rows": {
+    "15740736": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741001": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15740724": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741008": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15740989": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741058": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741075": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741089": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741234": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741345": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741401": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741595": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741603": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741614": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741652": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741692": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741720": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741731": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741751": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15741777": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    }
+   }
+  }
+ },
  "backfill": {
-  "oldest_jornada": null,
+  "oldest_jornada": 14,
   "complete": false
  }
 }
