@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:38:22.955293+00:00",
+  "generated_at": "2026-12-06T01:56:47.579455+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 59.74,
+      "xpts_starters": 59.38,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 59.19,
+      "xpts_starters": 58.83,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 58.16,
+      "xpts_starters": 57.8,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -97,8 +97,8 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 58.1,
-      "complete": true,
+      "xpts_starters": 58.87,
+      "complete": false,
       "flex": 0,
       "cost": 0
     },
@@ -110,8 +110,8 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 57.17,
-      "complete": true,
+      "xpts_starters": 57.94,
+      "complete": false,
       "flex": 0,
       "cost": 0
     }
@@ -1155,7 +1155,7 @@
   "watch_frees": [],
   "path": [],
   "constraints": {
-    "cycles_left": 1,
+    "cycles_left": 0,
     "cash_lag_hours": 12.0,
     "settle_before_ko": false,
     "sale_limit": 5,
@@ -1166,7 +1166,7 @@
     "n_free": 244,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 12.366031868333334
+    "hours_to_jornada": 11.058916356944444
   },
   "finance": {
     "ok": false,
@@ -1692,6 +1692,23 @@
     "buy": [],
     "sell": [
       {
+        "player_id": "431",
+        "name": "J. Cancelo",
+        "position": "DF",
+        "ep_score": 35.8,
+        "xpts": 0.07,
+        "price": 9815000.0,
+        "delta_5d": 0.0,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~9,815,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 9815000.0,
+        "expected_proceeds": 9815000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
         "player_id": "17453",
         "name": "F. De Jong 💥",
         "position": "MF",
@@ -1737,23 +1754,6 @@
         "why": "Fuera del 15 al KO · lista a ~8,238,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 8238000.0,
         "expected_proceeds": 8238000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
-        "player_id": "431",
-        "name": "J. Cancelo",
-        "position": "DF",
-        "ep_score": 42.2,
-        "xpts": 3.47,
-        "price": 9815000.0,
-        "delta_5d": 0.0,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~9,815,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 9815000.0,
-        "expected_proceeds": 9815000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
@@ -1851,7 +1851,7 @@
     "formation": "3-4-3",
     "xi_rule": "formación 3-4-3 · once por xPts · 15 al KO",
     "flex": 0,
-    "cycles_left": 1
+    "cycles_left": 0
   },
   "summary_aspirational": {
     "mode": "aspirational",

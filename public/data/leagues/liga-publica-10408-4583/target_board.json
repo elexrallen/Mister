@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:41:54.995317+00:00",
+  "generated_at": "2026-12-06T02:00:52.165275+00:00",
   "league_slug": "liga-publica-10408-4583",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -84,10 +84,10 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 34.12,
+      "xpts_starters": 28.87,
       "complete": false,
       "flex": 0,
-      "cost": 6499500.0
+      "cost": 1917000.0
     },
     {
       "formation": "5-3-2",
@@ -1200,10 +1200,10 @@
     "max_debt": 14690430.0,
     "bid_cap": 14690430.0,
     "max_squad": 25,
-    "n_free": 225,
+    "n_free": 183,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 13.307609458055556
+    "hours_to_jornada": 11.992025329166667
   },
   "finance": {
     "ok": true,
@@ -1821,7 +1821,7 @@
     "ep_sum_starters": 37.59,
     "xpts_starters": 37.59,
     "xpts_total": 41.01,
-    "xpts_ceiling": 98.56,
+    "xpts_ceiling": 101.0,
     "xpts_yours": 34.33,
     "cost_sum": 45469000.0,
     "net_buys": 11274000.0,
