@@ -38243,11 +38243,95 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T22:18:26.978480+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10014100,
+            "market_value": 10012000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png",
+            "team_logo_url": null,
+            "buy_price": 13419600,
+            "market_value": 13392000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10528000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz 💥",
+            "position": "FW",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3060.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 4859100,
+            "market_value": 4818000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8298000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 340,
+      "bids": 341,
       "won": 142,
       "lost": 9,
       "lists": 7,
@@ -38278,8 +38362,8 @@
       ]
     },
     "d14": {
-      "bids": 697,
-      "won": 368,
+      "bids": 696,
+      "won": 366,
       "lost": 46,
       "lists": 18,
       "accepts": 10,
@@ -38309,5 +38393,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T22:08:46.116630+00:00"
+  "updated_at": "2026-12-06T22:18:26.978480+00:00"
 }
