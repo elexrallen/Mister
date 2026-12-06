@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:20:32.747187+00:00",
+  "generated_at": "2026-12-06T06:21:32.747048+00:00",
   "league_slug": "liga-publica-10408-4583",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1165,7 +1165,7 @@
     }
   ],
   "constraints": {
-    "cycles_left": 1,
+    "cycles_left": 0,
     "cash_lag_hours": 8.0,
     "settle_before_ko": false,
     "sale_limit": 5,
@@ -1173,10 +1173,10 @@
     "max_debt": 14732180.0,
     "bid_cap": 14732180.0,
     "max_squad": 25,
-    "n_free": 183,
+    "n_free": 174,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 9.664129321666666
+    "hours_to_jornada": 7.646748356388889
   },
   "finance": {
     "ok": true,
@@ -1810,7 +1810,7 @@
     "formation": "5-4-1",
     "xi_rule": "formación 5-4-1 · once por xPts · 15 al KO",
     "flex": 0,
-    "cycles_left": 1
+    "cycles_left": 0
   },
   "summary_aspirational": {
     "mode": "aspirational",
