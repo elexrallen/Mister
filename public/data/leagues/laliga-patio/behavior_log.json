@@ -35191,7 +35191,8 @@
                 "maxDebt": 43281545
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35231,7 +35232,8 @@
                 "maxDebt": 32734945
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35271,7 +35273,8 @@
                 "maxDebt": 22720845
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35311,7 +35314,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -35398,7 +35402,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35414,7 +35419,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35422,7 +35428,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35430,7 +35437,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -35546,7 +35554,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35562,7 +35571,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35570,7 +35580,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35578,7 +35589,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -35665,7 +35677,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35681,7 +35694,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35689,7 +35703,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35697,7 +35712,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -35813,7 +35829,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35829,7 +35846,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35837,7 +35855,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35845,7 +35864,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -35932,7 +35952,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35948,7 +35969,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35956,7 +35978,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -35964,7 +35987,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36080,7 +36104,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36096,7 +36121,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36104,7 +36130,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36112,7 +36139,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36199,7 +36227,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36215,7 +36244,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36223,7 +36253,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36231,7 +36262,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36347,7 +36379,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36363,7 +36396,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36371,7 +36405,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36379,7 +36414,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36466,7 +36502,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36482,7 +36519,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36490,7 +36528,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36498,7 +36537,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36614,7 +36654,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36630,7 +36671,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36638,7 +36680,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36646,7 +36689,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36733,7 +36777,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36749,7 +36794,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36757,7 +36803,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36765,7 +36812,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -36881,7 +36929,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36897,7 +36946,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36905,7 +36955,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -36913,7 +36964,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -37000,7 +37052,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37016,7 +37069,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37024,7 +37078,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37032,7 +37087,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -37148,7 +37204,8 @@
                 "maxDebt": 17861745
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37164,7 +37221,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37172,7 +37230,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37180,7 +37239,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -37267,7 +37327,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37283,7 +37344,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37291,7 +37353,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37299,7 +37362,8 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         }
       ]
     },
@@ -37386,7 +37450,8 @@
           "buy_price": 13419600,
           "threshold": 13822188,
           "status": "recomendada",
-          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37402,7 +37467,8 @@
           "name": "J. Iglesias",
           "amount": 10546600,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37410,7 +37476,8 @@
           "name": "A. Tchouaméni",
           "amount": 10014100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -37418,20 +37485,355 @@
           "name": "M. Díaz",
           "amount": 4859100,
           "status": "descartada",
-          "why": "sin caja"
+          "why": "sin caja",
+          "result": "ganada"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T16:17:57.901042+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8298000,
+            "status": "listed"
+          },
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10014100,
+            "market_value": 10012000,
+            "status": "owned"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png",
+            "team_logo_url": null,
+            "buy_price": 13419600,
+            "market_value": 13392000,
+            "status": "owned"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10528000,
+            "status": "owned"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz 💥",
+            "position": "FW",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3060.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 4859100,
+            "market_value": 4818000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 8298000,
+          "market_value": 8298000,
+          "buy_price": 8205800,
+          "threshold": 8546940,
+          "status": "ejecutada",
+          "why": "Oferta 8.3M € no llega a 8.55M € (valor de mercado 8.3M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20037571941
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 22601,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796659200
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "24792",
+          "name": "J. Iglesias 💥",
+          "amount": 10528000,
+          "market_value": 10528000.0,
+          "buy_price": 10546600,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 10.53M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "24792",
+              "action": "sale",
+              "price": 10528000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 24792,
+              "id_market": 20041336516,
+              "action": "sale",
+              "price": 10528000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10012000,
+          "market_value": 10012000.0,
+          "buy_price": 10014100,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 10.01M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "40166",
+              "action": "sale",
+              "price": 10012000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "id_market": 20041336517,
+              "action": "sale",
+              "price": 10012000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "22604",
+          "name": "I. Vicente 💥",
+          "amount": 13392000,
+          "market_value": 13392000.0,
+          "buy_price": 13419600,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 13.39M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "22604",
+              "action": "sale",
+              "price": 13392000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 22604,
+              "id_market": 20041336519,
+              "action": "sale",
+              "price": 13392000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "3060",
+          "name": "M. Díaz 💥",
+          "amount": 4818000,
+          "market_value": 4818000.0,
+          "buy_price": 4859100,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 4.82M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "3060",
+              "action": "sale",
+              "price": 4818000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 3060,
+              "id_market": 20041336521,
+              "action": "sale",
+              "price": 4818000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T16:20:52.734245+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10014100,
+            "market_value": 10012000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png",
+            "team_logo_url": null,
+            "buy_price": 13419600,
+            "market_value": 13392000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10528000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz 💥",
+            "position": "FW",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3060.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 4859100,
+            "market_value": 4818000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8298000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 334,
-      "won": 74,
+      "bids": 335,
+      "won": 142,
       "lost": 9,
-      "lists": 5,
+      "lists": 7,
       "accepts": 3,
       "profit": 1229370,
-      "short_offers": 3,
+      "short_offers": 2,
       "top_skips": [
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -37457,11 +37859,11 @@
     },
     "d14": {
       "bids": 706,
-      "won": 316,
+      "won": 382,
       "lost": 46,
-      "lists": 16,
-      "accepts": 11,
-      "profit": 4821270,
+      "lists": 18,
+      "accepts": 10,
+      "profit": 4404070,
       "short_offers": 4,
       "top_skips": [
         {
@@ -37487,5 +37889,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T16:00:09.621049+00:00"
+  "updated_at": "2026-12-06T16:20:52.734245+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:02:03.166873+00:00",
+  "generated_at": "2026-12-06T16:19:41.128399+00:00",
   "league_slug": "liga-publica-10408-4583",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -543,7 +543,7 @@
       "team": "Tottenham",
       "team_id": "67",
       "ep_score": 5.4,
-      "xpts": 1.03,
+      "xpts": 1.01,
       "price": 160000.0,
       "status": "keep",
       "delta_5d": 0.0,
@@ -1057,7 +1057,7 @@
       "team": "Tottenham",
       "team_id": "67",
       "ep_score": 5.4,
-      "xpts": 1.03,
+      "xpts": 1.01,
       "price": 160000.0,
       "status": "keep",
       "delta_5d": 0.0,
@@ -1166,7 +1166,7 @@
     "n_free": 181,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 0.4721719241666667
+    "hours_to_jornada": 0.17787240527777776
   },
   "finance": {
     "ok": true,
@@ -1595,7 +1595,7 @@
         "team": "Tottenham",
         "team_id": "67",
         "ep_score": 5.4,
-        "xpts": 1.03,
+        "xpts": 1.01,
         "price": 160000.0,
         "status": "keep",
         "delta_5d": 0.0,
@@ -1745,11 +1745,11 @@
     ]
   },
   "totals": {
-    "ep_sum": 30.39,
+    "ep_sum": 30.37,
     "ep_sum_starters": 26.99,
     "xpts_starters": 26.99,
-    "xpts_total": 30.39,
-    "xpts_ceiling": 104.64,
+    "xpts_total": 30.37,
+    "xpts_ceiling": 105.05,
     "xpts_yours": 34.76,
     "cost_sum": 46672000.0,
     "net_buys": 0.0,
@@ -1794,7 +1794,7 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 30.39,
+    "ep_sum": 30.37,
     "ep_sum_starters": 26.99,
     "mode": "ko",
     "formation": "5-4-1",
