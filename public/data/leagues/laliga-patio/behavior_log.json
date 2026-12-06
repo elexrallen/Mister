@@ -37035,12 +37035,279 @@
           "why": "sin caja"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T14:18:35.865283+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8298000,
+            "status": "listed"
+          },
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10014100,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 13419600,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10546600,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 4859100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22604",
+          "name": "I. Vicente",
+          "amount": 13419600,
+          "market_value": 13392000.0,
+          "buy_price": 13419600,
+          "threshold": 13822188,
+          "status": "ejecutada",
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20037112055,
+              "id_player": "22604",
+              "action": "update",
+              "bid": 13419600
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 22604,
+              "id_market": 20037112055,
+              "action": "update",
+              "bid": 13419600,
+              "price": 13392000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -4794355,
+                "future": -43633755,
+                "maxDebt": 17861745
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        },
+        {
+          "kind": "bid",
+          "player_id": "24792",
+          "name": "J. Iglesias",
+          "amount": 10546600,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10014100,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "3060",
+          "name": "M. Díaz",
+          "amount": 4859100,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T14:21:55.818343+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8298000,
+            "status": "listed"
+          },
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10014100,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 13419600,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10546600,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 4859100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22604",
+          "name": "I. Vicente",
+          "amount": 13419600,
+          "market_value": 13392000.0,
+          "buy_price": 13419600,
+          "threshold": 13822188,
+          "status": "recomendada",
+          "why": "Puja 13.42M € (sube 92,000 € hoy, +30% (27,600 €)). La máquina puede llegar a 14.06M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        },
+        {
+          "kind": "bid",
+          "player_id": "24792",
+          "name": "J. Iglesias",
+          "amount": 10546600,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10014100,
+          "status": "descartada",
+          "why": "sin caja"
+        },
+        {
+          "kind": "bid",
+          "player_id": "3060",
+          "name": "M. Díaz",
+          "amount": 4859100,
+          "status": "descartada",
+          "why": "sin caja"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 328,
-      "won": 80,
+      "bids": 335,
+      "won": 78,
       "lost": 9,
       "lists": 5,
       "accepts": 3,
@@ -37057,11 +37324,11 @@
         },
         {
           "why": "sin caja",
-          "count": 39
+          "count": 45
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 34
+          "count": 35
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -37070,8 +37337,8 @@
       ]
     },
     "d14": {
-      "bids": 699,
-      "won": 324,
+      "bids": 707,
+      "won": 322,
       "lost": 46,
       "lists": 16,
       "accepts": 11,
@@ -37084,7 +37351,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 89
+          "count": 91
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -37092,7 +37359,7 @@
         },
         {
           "why": "sin caja",
-          "count": 39
+          "count": 45
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -37101,5 +37368,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T14:05:10.465540+00:00"
+  "updated_at": "2026-12-06T14:21:55.818343+00:00"
 }
