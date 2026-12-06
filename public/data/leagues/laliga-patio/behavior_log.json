@@ -34994,6 +34994,33 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-06T02:18:15.612179+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8238000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -35060,5 +35087,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T01:56:47.660399+00:00"
+  "updated_at": "2026-12-06T02:18:15.612179+00:00"
 }

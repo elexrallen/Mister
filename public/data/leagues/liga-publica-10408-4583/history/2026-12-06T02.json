@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "captured_at": "2026-12-06T02:00:52.267125+00:00",
+  "captured_at": "2026-12-06T02:20:12.963514+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "liga-publica-10408-4583",
   "jornada": 14,
@@ -5754,6 +5754,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 244.2
+    "pipeline_seconds": 116.8
   }
 }

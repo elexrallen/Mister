@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:00:52.165275+00:00",
+  "generated_at": "2026-12-06T02:20:12.817530+00:00",
   "league_slug": "liga-publica-10408-4583",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1203,7 +1203,7 @@
     "n_free": 183,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 11.992025329166667
+    "hours_to_jornada": 11.669465265277777
   },
   "finance": {
     "ok": true,
