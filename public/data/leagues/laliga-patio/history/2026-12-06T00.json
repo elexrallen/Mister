@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "captured_at": "2026-12-06T00:18:04.412142+00:00",
+  "captured_at": "2026-12-06T00:38:23.589635+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 15,
@@ -6427,10 +6427,10 @@
         "name": "J. Cancelo"
       },
       {
-        "player_id": "68497",
+        "player_id": "70255",
         "action": "sell",
-        "price": 948000.0,
-        "name": "S. Boselli 💥"
+        "price": 1387000.0,
+        "name": "I. Luque 💥"
       },
       {
         "player_id": "58992",
@@ -6524,6 +6524,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 101.4
+    "pipeline_seconds": 115.6
   }
 }
