@@ -39160,7 +39160,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -39276,7 +39277,8 @@
                 "maxDebt": 27318825
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -39371,7 +39373,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -39495,7 +39498,8 @@
                 "maxDebt": 27318825
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -39590,7 +39594,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -39714,7 +39719,8 @@
                 "maxDebt": 27318825
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -39809,7 +39815,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -39933,7 +39940,8 @@
                 "maxDebt": 27318825
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40028,7 +40036,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40152,7 +40161,8 @@
                 "maxDebt": 27318825
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40247,7 +40257,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40371,7 +40382,8 @@
                 "maxDebt": 27318825
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40466,7 +40478,8 @@
           "buy_price": 11078100,
           "threshold": 11410443,
           "status": "recomendada",
-          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40477,16 +40490,351 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T16:18:24.195070+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10014100,
+            "market_value": 9979000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10577000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz 💥",
+            "position": "FW",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3060.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 4859100,
+            "market_value": 4967000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8428000,
+            "status": "listed"
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11070000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "accept_offer",
+          "player_id": "3060",
+          "name": "M. Díaz 💥",
+          "amount": 5215350,
+          "market_value": 4967000,
+          "buy_price": 4859100,
+          "threshold": 5116010,
+          "status": "ejecutada",
+          "why": "Oferta 5.22M € llega al +3% del valor de mercado (4.97M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853022619",
+              "type": "accept",
+              "amount": 5215350
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20048966021,
+              "id_player": 3060,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -35568825,
+                "future": -35568825,
+                "maxDebt": 34059925
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 356250
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10477950,
+          "market_value": 9979000,
+          "buy_price": 10014100,
+          "threshold": 10278370,
+          "status": "ejecutada",
+          "why": "Oferta 10.48M € llega al +3% del valor de mercado (9.98M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853022620",
+              "type": "accept",
+              "amount": 10477950
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20048966022,
+              "id_player": 40166,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -25090875,
+                "future": -25090875,
+                "maxDebt": 42043125
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 463850
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "22601",
+          "name": "Pepelu 💥",
+          "amount": 8006600,
+          "market_value": 8428000,
+          "buy_price": 8205800,
+          "threshold": 8680840,
+          "status": "ejecutada",
+          "why": "Oferta 8.01M € no llega a 8.68M € (valor de mercado 8.43M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20048966024
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 22601,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796745600
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "24792",
+          "name": "J. Iglesias 💥",
+          "amount": 10682770,
+          "market_value": 10577000,
+          "buy_price": 10546600,
+          "threshold": 10894310,
+          "status": "ejecutada",
+          "why": "Oferta 10.68M € no llega a 10.89M € (valor de mercado 10.58M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20048966025
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 24792,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796745600
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "15107",
+          "name": "M. Cucurella 💥",
+          "amount": 11070000,
+          "market_value": 11070000.0,
+          "buy_price": 11078100,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 11.07M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "15107",
+              "action": "sale",
+              "price": 11070000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 15107,
+              "id_market": 20052987658,
+              "action": "sale",
+              "price": 11070000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T16:19:29.883555+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10577000,
+            "status": "listed"
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11070000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8428000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 6514700,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6514700,
+          "market_value": 6497000.0,
+          "buy_price": 6514700,
+          "threshold": 6710141,
+          "status": "recomendada",
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 359,
-      "won": 128,
+      "won": 139,
       "lost": 9,
-      "lists": 7,
-      "accepts": 3,
-      "profit": 1213600,
+      "lists": 8,
+      "accepts": 5,
+      "profit": 2033700,
       "short_offers": 2,
       "top_skips": [
         {
@@ -40512,12 +40860,12 @@
       ]
     },
     "d14": {
-      "bids": 672,
-      "won": 327,
+      "bids": 665,
+      "won": 336,
       "lost": 45,
       "lists": 16,
       "accepts": 11,
-      "profit": 4912150,
+      "profit": 4905850,
       "short_offers": 4,
       "top_skips": [
         {
@@ -40526,7 +40874,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 87
+          "count": 83
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -40543,5 +40891,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T14:19:31.912510+00:00"
+  "updated_at": "2026-12-07T16:19:29.883555+00:00"
 }

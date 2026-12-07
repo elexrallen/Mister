@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:19:31.803872+00:00",
+  "generated_at": "2026-12-07T16:19:29.727810+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 55.24,
+      "xpts_starters": 56.27,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 58.18,
+      "xpts_starters": 59.21,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 57.06,
+      "xpts_starters": 58.09,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 53.21,
+      "xpts_starters": 52.49,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,8 +97,8 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 57.28,
-      "complete": false,
+      "xpts_starters": 56.97,
+      "complete": true,
       "flex": 0,
       "cost": 0
     },
@@ -110,20 +110,20 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 57.1,
-      "complete": false,
+      "xpts_starters": 56.79,
+      "complete": true,
       "flex": 0,
       "cost": 0
     }
   ],
   "balance": 0.0,
-  "squad_value": 272412000.0,
+  "squad_value": 268536000.0,
   "wealth": {
     "balance": 0.0,
-    "squad_value": 272412000.0,
-    "total": 272412000.0,
+    "squad_value": 268536000.0,
+    "total": 268536000.0,
     "liquidity_floor": 0.0,
-    "budget_cap": 272412000.0
+    "budget_cap": 268536000.0
   },
   "perfect_squad": [
     {
@@ -1159,19 +1159,19 @@
     "cash_lag_hours": 12.0,
     "settle_before_ko": false,
     "sale_limit": 5,
-    "sale_remaining": 1,
-    "max_debt": 27318825.0,
-    "bid_cap": 27318825.0,
+    "sale_remaining": 2,
+    "max_debt": 42043125.0,
+    "bid_cap": 42043125.0,
     "max_squad": 25,
-    "n_free": 196,
+    "n_free": 205,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 5.6753042180555555
+    "hours_to_jornada": 3.676004040833333
   },
   "finance": {
     "ok": false,
     "cost": 0,
-    "proceeds": 81032000.0,
+    "proceeds": 77156000.0,
     "peak": 0.0,
     "covers_with_sales": false,
     "reason": "sale_limit"
@@ -1692,23 +1692,6 @@
     "buy": [],
     "sell": [
       {
-        "player_id": "40166",
-        "name": "A. Tchouaméni",
-        "position": "MF",
-        "ep_score": 5.0,
-        "xpts": 0.05,
-        "price": 9979000.0,
-        "delta_5d": -0.0033,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~9,979,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 9979000.0,
-        "expected_proceeds": 9979000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "68497",
         "name": "S. Boselli 💥",
         "position": "DF",
@@ -1760,23 +1743,6 @@
         "cash_lag_hours": 24.0
       },
       {
-        "player_id": "3060",
-        "name": "M. Díaz 💥",
-        "position": "FW",
-        "ep_score": 30.1,
-        "xpts": 0.83,
-        "price": 4967000.0,
-        "delta_5d": 0.0309,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~4,967,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 4967000.0,
-        "expected_proceeds": 4967000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "59476",
         "name": "J. Álvarez",
         "position": "FW",
@@ -1805,6 +1771,23 @@
         "why": "Fuera del 15 al KO · lista a ~15,709,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 15709000.0,
         "expected_proceeds": 15709000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
+        "player_id": "15107",
+        "name": "M. Cucurella 💥",
+        "position": "DF",
+        "ep_score": 43.0,
+        "xpts": 3.89,
+        "price": 11070000.0,
+        "delta_5d": 0.0024,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~11,070,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 11070000.0,
+        "expected_proceeds": 11070000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
@@ -1858,7 +1841,7 @@
     "slots_filled": 15,
     "slots_target": 15,
     "flex": 0,
-    "sell_to_fund": 81032000.0,
+    "sell_to_fund": 77156000.0,
     "funded": false,
     "formation": "3-5-2",
     "ideal_buy_cost": 0.0,
@@ -1892,7 +1875,7 @@
     "incomplete": false,
     "keep": 15,
     "buy": 0,
-    "sell": 9,
+    "sell": 8,
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
