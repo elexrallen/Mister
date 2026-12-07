@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:18:23.400042+00:00",
+  "generated_at": "2026-12-07T03:51:09.631665+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1166,7 +1166,7 @@
     "n_free": 195,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 17.699120132500003
+    "hours_to_jornada": 16.15281672888889
   },
   "finance": {
     "ok": false,
@@ -1812,7 +1812,7 @@
       },
       {
         "player_id": "22601",
-        "name": "Pepelu",
+        "name": "Pepelu 💥",
         "position": "MF",
         "ep_score": 43.0,
         "xpts": 3.9,
