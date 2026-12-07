@@ -1211,6 +1211,20 @@
         "players": []
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-07T00:45:14.023645+00:00",
+      "league": "liga-publica-10408-4583",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -1235,5 +1249,5 @@
       "top_skips": []
     }
   },
-  "updated_at": "2026-12-07T00:19:46.410597+00:00"
+  "updated_at": "2026-12-07T00:45:14.023645+00:00"
 }
