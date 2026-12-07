@@ -38831,16 +38831,348 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T04:18:29.476873+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10014100,
+            "market_value": 9979000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png",
+            "team_logo_url": null,
+            "buy_price": 13419600,
+            "market_value": 13480000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10577000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz 💥",
+            "position": "FW",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3060.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 4859100,
+            "market_value": 4967000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8428000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "3060",
+          "name": "M. Díaz 💥",
+          "amount": 5058900,
+          "market_value": 4967000,
+          "buy_price": 4859100,
+          "threshold": 5116010,
+          "status": "ejecutada",
+          "why": "Oferta 5.06M € no llega a 5.12M € (valor de mercado 4.97M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20041336521
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 3060,
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796702400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10212240,
+          "market_value": 9979000,
+          "buy_price": 10014100,
+          "threshold": 10278370,
+          "status": "ejecutada",
+          "why": "Oferta 10.21M € no llega a 10.28M € (valor de mercado 9.98M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20041336517
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796702400
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "22604",
+          "name": "I. Vicente 💥",
+          "amount": 13927680,
+          "market_value": 13480000,
+          "buy_price": 13419600,
+          "threshold": 13884400,
+          "status": "ejecutada",
+          "why": "Oferta 13.93M € llega al +3% del valor de mercado (13.48M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "852895899",
+              "type": "accept",
+              "amount": 13927680
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20041336519,
+              "id_player": 22604,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 4,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -29706075,
+                "future": -29706075,
+                "maxDebt": 38396925
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 508080
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "22601",
+          "name": "Pepelu 💥",
+          "amount": 8380980,
+          "market_value": 8428000,
+          "buy_price": 8205800,
+          "threshold": 8680840,
+          "status": "ejecutada",
+          "why": "Oferta 8.38M € no llega a 8.68M € (valor de mercado 8.43M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20041336515
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 22601,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796702400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "24792",
+          "name": "J. Iglesias 💥",
+          "amount": 10422720,
+          "market_value": 10577000,
+          "buy_price": 10546600,
+          "threshold": 10894310,
+          "status": "ejecutada",
+          "why": "Oferta 10.42M € no llega a 10.89M € (valor de mercado 10.58M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20041336516
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 24792,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796702400
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T04:19:44.414080+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10014100,
+            "market_value": 9979000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24792",
+            "name": "J. Iglesias 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24792.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10546600,
+            "market_value": 10577000,
+            "status": "listed"
+          },
+          {
+            "player_id": "3060",
+            "name": "M. Díaz 💥",
+            "position": "FW",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3060.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 4859100,
+            "market_value": 4967000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8428000,
+            "status": "listed"
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 11078100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15107",
+          "name": "M. Cucurella",
+          "amount": 11078100,
+          "market_value": 11070000.0,
+          "buy_price": 11078100,
+          "threshold": 11410443,
+          "status": "recomendada",
+          "why": "Puja 11.08M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 11.62M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 347,
-      "won": 142,
+      "bids": 348,
+      "won": 141,
       "lost": 9,
       "lists": 7,
       "accepts": 3,
-      "profit": 1229370,
+      "profit": 1213600,
       "short_offers": 2,
       "top_skips": [
         {
@@ -38867,11 +39199,11 @@
     },
     "d14": {
       "bids": 680,
-      "won": 344,
-      "lost": 46,
-      "lists": 18,
-      "accepts": 10,
-      "profit": 4404070,
+      "won": 343,
+      "lost": 45,
+      "lists": 16,
+      "accepts": 11,
+      "profit": 4912150,
       "short_offers": 4,
       "top_skips": [
         {
@@ -38880,7 +39212,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 92
+          "count": 91
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -38891,11 +39223,11 @@
           "count": 48
         },
         {
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
-          "count": 18
+          "why": "sale_limit agotado: no se abren pujas nuevas",
+          "count": 19
         }
       ]
     }
   },
-  "updated_at": "2026-12-07T03:51:09.726000+00:00"
+  "updated_at": "2026-12-07T04:19:44.414080+00:00"
 }
