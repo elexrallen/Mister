@@ -42591,16 +42591,55 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-08T05:29:54.291622+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11102000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 319,
+      "bids": 318,
       "won": 150,
       "lost": 9,
-      "lists": 8,
-      "accepts": 6,
-      "profit": 2677300,
+      "lists": 7,
+      "accepts": 5,
+      "profit": 2272540,
       "short_offers": 2,
       "top_skips": [
         {
@@ -42630,8 +42669,8 @@
       "won": 367,
       "lost": 45,
       "lists": 17,
-      "accepts": 12,
-      "profit": 5549450,
+      "accepts": 11,
+      "profit": 5208500,
       "short_offers": 4,
       "top_skips": [
         {
@@ -42657,5 +42696,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T04:19:35.767004+00:00"
+  "updated_at": "2026-12-08T05:29:54.291622+00:00"
 }
