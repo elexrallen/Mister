@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:41:33.107264+00:00",
+  "generated_at": "2026-12-08T03:51:25.687761+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1795,7 +1795,7 @@
       },
       {
         "player_id": "70255",
-        "name": "I. Luque 💥",
+        "name": "I. Luque",
         "position": "MF",
         "ep_score": 35.9,
         "xpts": 0.1,
