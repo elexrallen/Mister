@@ -32447,7 +32447,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32486,7 +32487,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32525,7 +32527,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32564,7 +32567,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32603,7 +32607,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32642,7 +32647,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32681,7 +32687,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32720,7 +32727,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32759,7 +32767,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32798,7 +32807,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32837,7 +32847,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -32876,7 +32887,8 @@
           "name": "O. Sancet",
           "amount": 6258900,
           "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -40822,7 +40834,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -40926,7 +40939,8 @@
                 "maxDebt": 35528425
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -41001,7 +41015,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -41105,7 +41120,8 @@
                 "maxDebt": 35528425
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -41180,7 +41196,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -41284,7 +41301,8 @@
                 "maxDebt": 35528425
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -41359,7 +41377,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -41463,7 +41482,8 @@
                 "maxDebt": 35528425
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -41538,7 +41558,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -41642,7 +41663,8 @@
                 "maxDebt": 35528425
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -41717,7 +41739,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -41821,7 +41844,8 @@
                 "maxDebt": 35528425
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -41896,7 +41920,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -41988,7 +42013,8 @@
                 "maxDebt": 44019435
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -42051,7 +42077,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -42143,7 +42170,8 @@
                 "maxDebt": 44019435
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -42206,7 +42234,8 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -42298,7 +42327,8 @@
                 "maxDebt": 44019435
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -42361,19 +42391,216 @@
           "buy_price": 6514700,
           "threshold": 6710141,
           "status": "recomendada",
-          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "result": "ganada"
         }
       ]
+    },
+    {
+      "at": "2026-12-08T04:18:25.167947+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11102000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8564000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "accept_offer",
+          "player_id": "22601",
+          "name": "Pepelu 💥",
+          "amount": 8849400,
+          "market_value": 8564000,
+          "buy_price": 8205800,
+          "threshold": 8820920,
+          "status": "ejecutada",
+          "why": "Oferta 8.85M € llega al +3% del valor de mercado (8.56M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853152053",
+              "type": "accept",
+              "amount": 8849400
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20052987650,
+              "id_player": 22601,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -11620915,
+                "future": -11620915,
+                "maxDebt": 52594085
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 643600
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "15107",
+          "name": "M. Cucurella 💥",
+          "amount": 11070000,
+          "market_value": 11102000,
+          "buy_price": 11078100,
+          "threshold": 11435060,
+          "status": "ejecutada",
+          "why": "Oferta 11.07M € no llega a 11.44M € (valor de mercado 11.1M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20052987658
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 15107,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796788800
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6552000,
+          "market_value": 6552000.0,
+          "buy_price": 6514700,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 6.55M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "14789",
+              "action": "sale",
+              "price": 6552000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 14789,
+              "id_market": 20060563944,
+              "action": "sale",
+              "price": 6552000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T04:19:35.767004+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11102000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
       "bids": 319,
-      "won": 119,
+      "won": 150,
       "lost": 9,
-      "lists": 7,
-      "accepts": 5,
-      "profit": 2033700,
+      "lists": 8,
+      "accepts": 6,
+      "profit": 2677300,
       "short_offers": 2,
       "top_skips": [
         {
@@ -42400,11 +42627,11 @@
     },
     "d14": {
       "bids": 683,
-      "won": 336,
+      "won": 367,
       "lost": 45,
-      "lists": 16,
-      "accepts": 11,
-      "profit": 4905850,
+      "lists": 17,
+      "accepts": 12,
+      "profit": 5549450,
       "short_offers": 4,
       "top_skips": [
         {
@@ -42430,5 +42657,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T03:51:26.675724+00:00"
+  "updated_at": "2026-12-08T04:19:35.767004+00:00"
 }
