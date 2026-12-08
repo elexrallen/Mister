@@ -42786,6 +42786,45 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-08T10:18:19.482597+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11102000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -42852,5 +42891,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T08:18:41.187119+00:00"
+  "updated_at": "2026-12-08T10:18:19.482597+00:00"
 }
