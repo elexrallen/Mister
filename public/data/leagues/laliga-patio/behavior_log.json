@@ -44599,6 +44599,287 @@
           "why": "Puja 5.29M € (sube 79,000 € hoy, +30% (23,700 €)). La máquina puede llegar a 5.53M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-08T23:50:42.878404+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9971300,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "55743",
+            "name": "C. Romero",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5291700,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5240300,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25621",
+          "name": "A. Rațiu",
+          "amount": 9971300,
+          "market_value": 9923000.0,
+          "buy_price": 9971300,
+          "threshold": 10270439,
+          "status": "ejecutada",
+          "why": "Puja 9.97M € (sube 161,000 € hoy, +30% (48,300 €)). La máquina puede llegar a 10.42M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20064255211,
+              "id_player": "25621",
+              "action": "update",
+              "bid": 9971300
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 25621,
+              "id_market": 20064255211,
+              "action": "update",
+              "bid": 9971300,
+              "price": 9923000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 3159045,
+                "future": -17344255,
+                "maxDebt": 44095245
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5240300,
+          "market_value": 5231000.0,
+          "buy_price": 5240300,
+          "threshold": 5397509,
+          "status": "ejecutada",
+          "why": "Puja 5.24M € (sube 31,000 € hoy, +30% (9,300 €)). La máquina puede llegar a 5.49M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20064255214,
+              "id_player": "69889",
+              "action": "update",
+              "bid": 5240300
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 69889,
+              "id_market": 20064255214,
+              "action": "update",
+              "bid": 5240300,
+              "price": 5231000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 3159045,
+                "future": -17344255,
+                "maxDebt": 44095245
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "55743",
+          "name": "C. Romero",
+          "amount": 5291700,
+          "market_value": 5268000.0,
+          "buy_price": 5291700,
+          "threshold": 5450451,
+          "status": "ejecutada",
+          "why": "Puja 5.29M € (sube 79,000 € hoy, +30% (23,700 €)). La máquina puede llegar a 5.53M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20064255213,
+              "id_player": "55743",
+              "action": "update",
+              "bid": 5291700
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 55743,
+              "id_market": 20064255213,
+              "action": "update",
+              "bid": 5291700,
+              "price": 5268000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 3159045,
+                "future": -17344255,
+                "maxDebt": 44095245
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T23:51:40.325273+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9971300,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "55743",
+            "name": "C. Romero",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5291700,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5240300,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25621",
+          "name": "A. Rațiu",
+          "amount": 9971300,
+          "market_value": 9923000.0,
+          "buy_price": 9971300,
+          "threshold": 10270439,
+          "status": "recomendada",
+          "why": "Puja 9.97M € (sube 161,000 € hoy, +30% (48,300 €)). La máquina puede llegar a 10.42M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5240300,
+          "market_value": 5231000.0,
+          "buy_price": 5240300,
+          "threshold": 5397509,
+          "status": "recomendada",
+          "why": "Puja 5.24M € (sube 31,000 € hoy, +30% (9,300 €)). La máquina puede llegar a 5.49M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "55743",
+          "name": "C. Romero",
+          "amount": 5291700,
+          "market_value": 5268000.0,
+          "buy_price": 5291700,
+          "threshold": 5450451,
+          "status": "recomendada",
+          "why": "Puja 5.29M € (sube 79,000 € hoy, +30% (23,700 €)). La máquina puede llegar a 5.53M €."
+        }
+      ]
     }
   ],
   "summary": {
@@ -44616,12 +44897,12 @@
           "count": 54
         },
         {
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 51
-        },
-        {
           "why": "sin caja",
           "count": 48
+        },
+        {
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "count": 45
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -44634,8 +44915,8 @@
       ]
     },
     "d14": {
-      "bids": 709,
-      "won": 357,
+      "bids": 711,
+      "won": 353,
       "lost": 45,
       "lists": 17,
       "accepts": 11,
@@ -44665,5 +44946,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T22:19:35.553656+00:00"
+  "updated_at": "2026-12-08T23:51:40.325273+00:00"
 }
