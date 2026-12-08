@@ -1,7 +1,7 @@
 {
  "version": 1,
  "community_id": "2500716",
- "updated_at": "2026-12-08T10:16:43.099901+00:00",
+ "updated_at": "2026-12-08T11:19:42.955093+00:00",
  "managers": {
   "15399113": {
    "name": "Francisco"
@@ -389,10 +389,87 @@
      "pool_amount": 0
     }
    }
+  },
+  "diff-8": {
+   "jornada": 8,
+   "closed_at": "2026-12-08T11:19:42",
+   "source": "standings_diff",
+   "rows": {
+    "15399168": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399113": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15402265": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399697": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399131": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399848": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399759": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399715": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15399149": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    },
+    "15556877": {
+     "points": null,
+     "rank": null,
+     "team_value": null,
+     "payment": 0,
+     "pool_amount": 0
+    }
+   }
   }
  },
  "backfill": {
-  "oldest_jornada": 12,
+  "oldest_jornada": 8,
   "complete": false
  }
 }
