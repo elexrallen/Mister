@@ -238,8 +238,9 @@
       "name": "M. Cucurella 💥",
       "buy_price": 11078100,
       "opened_at": "2026-12-07T16:18:24.195070+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-08T16:03:36.392248+00:00"
     },
     "14789": {
       "player_id": "14789",

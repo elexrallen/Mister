@@ -42981,17 +42981,178 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-08T16:02:28.193703+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11102000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6224400,
+          "market_value": 6552000,
+          "buy_price": 6514700,
+          "threshold": 6617520,
+          "status": "ejecutada",
+          "why": "Oferta 6.22M € no llega a 6.62M € (valor de mercado 6.55M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20060563944
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 14789,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796832000
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "15107",
+          "name": "M. Cucurella 💥",
+          "amount": 10879960,
+          "market_value": 11102000,
+          "buy_price": 11078100,
+          "threshold": 11213020,
+          "status": "ejecutada",
+          "why": "Oferta 10.88M € se acepta para no llegar en negativo al pitido.",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853273399",
+              "type": "accept",
+              "amount": 10879960
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20060563942,
+              "id_player": 15107,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": 3159045,
+                "future": 3159045,
+                "maxDebt": 64598545
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T16:03:36.392248+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6552000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25621",
+          "name": "A. Rațiu",
+          "amount": 9971300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5240300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "55743",
+          "name": "C. Romero",
+          "amount": 5291700,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 318,
+      "bids": 321,
       "won": 150,
       "lost": 9,
       "lists": 7,
       "accepts": 5,
       "profit": 2272540,
-      "short_offers": 2,
+      "short_offers": 3,
       "top_skips": [
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -42999,7 +43160,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 48
+          "count": 51
         },
         {
           "why": "sin caja",
@@ -43016,13 +43177,13 @@
       ]
     },
     "d14": {
-      "bids": 683,
+      "bids": 686,
       "won": 367,
       "lost": 45,
       "lists": 17,
       "accepts": 11,
       "profit": 5208500,
-      "short_offers": 4,
+      "short_offers": 5,
       "top_skips": [
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -43034,7 +43195,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 80
+          "count": 83
         },
         {
           "why": "sin caja",
@@ -43047,5 +43208,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T15:14:14.546061+00:00"
+  "updated_at": "2026-12-08T16:03:36.392248+00:00"
 }

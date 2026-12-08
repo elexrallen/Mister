@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:14:14.998790+00:00",
+  "generated_at": "2026-12-08T16:03:36.832798+00:00",
   "default_slug": "laliga-patio",
   "leagues": [
     {
@@ -10,9 +10,9 @@
       "id_competition": 1,
       "season_start": "2026-08-15",
       "default": true,
-      "generated_at": "2026-12-08T15:14:14.787951+00:00",
+      "generated_at": "2026-12-08T16:03:36.617092+00:00",
       "path": "leagues/laliga-patio/latest_data.json",
-      "balance": -7720915,
+      "balance": 3159045,
       "rank": 1,
       "market_mode": "auction",
       "max_squad": 25,
