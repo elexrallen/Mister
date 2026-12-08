@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "captured_at": "2026-12-08T00:05:39.336688+00:00",
+  "captured_at": "2026-12-08T00:19:20.307611+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 15,
@@ -6534,16 +6534,16 @@
         "name": "P. Durán"
       },
       {
+        "player_id": "68497",
+        "action": "sell",
+        "price": 1029000.0,
+        "name": "S. Boselli 💥"
+      },
+      {
         "player_id": "431",
         "action": "sell",
         "price": 9852000.0,
         "name": "J. Cancelo"
-      },
-      {
-        "player_id": "70255",
-        "action": "sell",
-        "price": 1436000.0,
-        "name": "I. Luque 💥"
       },
       {
         "player_id": "27865",
@@ -6655,6 +6655,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 61.8
+    "pipeline_seconds": 60.5
   }
 }
