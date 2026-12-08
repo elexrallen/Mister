@@ -41899,12 +41899,167 @@
           "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-08T02:18:24.719932+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11070000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8428000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 6514700,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6514700,
+          "market_value": 6497000.0,
+          "buy_price": 6514700,
+          "threshold": 6710141,
+          "status": "ejecutada",
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20052957587,
+              "id_player": "14789",
+              "action": "update",
+              "bid": 6514700
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 14789,
+              "id_market": 20052957587,
+              "action": "update",
+              "bid": 6514700,
+              "price": 6497000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -13955615,
+                "future": -20470315,
+                "maxDebt": 44019435
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T02:19:28.461734+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11078100,
+            "market_value": 11070000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22601",
+            "name": "Pepelu 💥",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22601.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8205800,
+            "market_value": 8428000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 6514700,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6514700,
+          "market_value": 6497000.0,
+          "buy_price": 6514700,
+          "threshold": 6710141,
+          "status": "recomendada",
+          "why": "Puja 6.51M € (sube 59,000 € hoy, +30% (17,700 €)). La máquina puede llegar a 6.82M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 331,
-      "won": 125,
+      "bids": 327,
+      "won": 123,
       "lost": 9,
       "lists": 7,
       "accepts": 5,
@@ -41925,7 +42080,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 34
+          "count": 32
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -41934,7 +42089,7 @@
       ]
     },
     "d14": {
-      "bids": 677,
+      "bids": 679,
       "won": 336,
       "lost": 45,
       "lists": 16,
@@ -41965,5 +42120,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T00:19:19.938563+00:00"
+  "updated_at": "2026-12-08T02:19:28.461734+00:00"
 }
