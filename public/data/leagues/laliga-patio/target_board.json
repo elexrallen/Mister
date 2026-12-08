@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:21:20.382605+00:00",
+  "generated_at": "2026-12-08T13:43:42.992730+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1163,10 +1163,10 @@
     "max_debt": 56494085.0,
     "bid_cap": 56494085.0,
     "max_squad": 25,
-    "n_free": 200,
+    "n_free": 201,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 31.65004611638889
+    "hours_to_jornada": 29.276860723333336
   },
   "finance": {
     "ok": false,
@@ -1709,23 +1709,6 @@
         "cash_lag_hours": 24.0
       },
       {
-        "player_id": "431",
-        "name": "J. Cancelo",
-        "position": "DF",
-        "ep_score": 24.7,
-        "xpts": 0.07,
-        "price": 9876000.0,
-        "delta_5d": 0.0024,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~9,876,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 9876000.0,
-        "expected_proceeds": 9876000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "17453",
         "name": "F. De Jong",
         "position": "MF",
@@ -1754,6 +1737,23 @@
         "why": "Fuera del 15 al KO · lista a ~16,991,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 16991000.0,
         "expected_proceeds": 16991000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
+        "player_id": "431",
+        "name": "J. Cancelo",
+        "position": "DF",
+        "ep_score": 26.7,
+        "xpts": 1.09,
+        "price": 9876000.0,
+        "delta_5d": 0.0024,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~9,876,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 9876000.0,
+        "expected_proceeds": 9876000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
