@@ -287,21 +287,36 @@ def resolve_solvency_deadline(
             cur_j_i = int(cur_j) if cur_j is not None else None
         except (TypeError, ValueError):
             cur_j_i = None
+        # La siguiente jornada es la que arranca antes de las que aún no han
+        # empezado (primer partido en el futuro), no la de número siguiente.
+        # Un aplazado deja a Mister apuntando a una jornada vieja (J8 con el
+        # Rayo-Athletic el 9-dic): J9 ya pasó y su pitido negativo forzaba
+        # ventas «para no llegar en negativo». Un adelantado (J23 el 2-dic)
+        # tampoco cuenta: esa jornada ya ha empezado.
         next_first: str | None = None
+        next_h: float | None = None
         if isinstance(sched, list):
             for g in sched:
                 if not isinstance(g, dict):
                     continue
                 st = str(g.get("status") or "").strip().lower()
+                if st in ("finished", "ongoing", "live", "started"):
+                    continue
                 try:
                     gj = int(g.get("jornada")) if g.get("jornada") is not None else None
                 except (TypeError, ValueError):
                     gj = None
-                if st == "unstarted" or (cur_j_i is not None and gj is not None and gj > cur_j_i):
-                    next_first = str(g.get("first_match") or "") or None
-                    if next_first:
-                        break
-        hours = _hours_to_iso(next_first) if next_first else None
+                if st != "unstarted" and not (
+                    cur_j_i is not None and gj is not None and gj > cur_j_i
+                ):
+                    continue
+                raw_first = str(g.get("first_match") or "") or None
+                g_h = _hours_to_iso(raw_first) if raw_first else None
+                if g_h is None or g_h <= 0:
+                    continue
+                if next_h is None or g_h < next_h:
+                    next_first, next_h = raw_first, g_h
+        hours = next_h
         deadline_iso = next_first
         if hours is None and hours_to_jornada is not None:
             # Fallback: al menos el próximo partido no es el deadline de scoring

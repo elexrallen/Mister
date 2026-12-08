@@ -124,6 +124,32 @@ def test_solvency_deadline_next_gw_when_ongoing():
     assert d["hours_to_solvency_deadline"] > 48
 
 
+def test_solvency_deadline_skips_postponed_match_of_finished_gw():
+    """8-dic: el feed de Mister apunta a J8 (acabada) por el Rayo-Athletic
+    aplazado. El pitido de solvencia es el inicio de J16, no el de J9 (pasado)
+    ni el aplazado ni el partido adelantado de J23."""
+    now = datetime(2026, 12, 8, 16, 2, tzinfo=timezone.utc)
+    md = {
+        "gameweek_status": "finished",
+        "jornada": 8,
+        "seconds_to_start": -5174223,
+        "first_match": "2026-10-09T21:00:00",
+        "season_schedule": [
+            {"jornada": 8, "status": "finished", "first_match": "2026-10-09T21:00:00"},
+            {"jornada": 9, "status": "finished", "first_match": "2026-10-16T21:00:00"},
+            {"jornada": 15, "status": "finished", "first_match": "2026-12-04T21:00:00"},
+            {"jornada": 16, "status": "unstarted", "first_match": "2026-12-11T21:00:00"},
+            {"jornada": 17, "status": "unstarted", "first_match": "2026-12-19T14:00:00"},
+            {"jornada": 23, "status": "ongoing", "first_match": "2026-12-02T19:00:00"},
+        ],
+    }
+    d = resolve_solvency_deadline(hours_to_jornada=None, matchday=md, now=now)
+    assert d["solvency_target"] == "siguiente"
+    assert d["deadline_iso"] == "2026-12-11T21:00:00", d
+    hours = d["hours_to_solvency_deadline"]
+    assert hours is not None and 70 < hours < 80, d
+
+
 def test_debt_allowed_with_coverage_in_strict_window():
     # Sin venta a tiempo: cabe en maxDebt pero deja negativo al pitido → bloqueo.
     fin_block = evaluate_bid_finance(
@@ -638,6 +664,7 @@ def main():
         test_tag_own_listings,
         test_sales_state_merges_offers_as_listed,
         test_solvency_deadline_next_gw_when_ongoing,
+        test_solvency_deadline_skips_postponed_match_of_finished_gw,
         test_debt_allowed_with_coverage_in_strict_window,
         test_cost_over_max_debt_is_blocked,
         test_settle_before_deadline,

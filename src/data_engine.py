@@ -4846,8 +4846,12 @@ def _apply_flip_mode(
             return None
 
     kickoff_hours = hours_to_spain_kickoff(kickoff_iso, now) if kickoff_iso else None
-    if kickoff_hours is None:
+    if kickoff_hours is None or kickoff_hours <= 0:
         kickoff_hours = _hours(cons.get("hours_to_solvency_deadline"))
+    # Un pitido ya pasado no es un plazo: sin reloj, la reventa no fuerza
+    # ventas por debajo del +3% ni baja el suelo al +1%.
+    if kickoff_hours is not None and kickoff_hours <= 0:
+        kickoff_hours = None
 
     flip_plan, book = build_flip_cycle(
         book=book,
