@@ -1293,7 +1293,8 @@ def parse_standings(html: str, my_uc: str | None = None) -> tuple[list[dict[str,
         pos_m = re.search(r'class="position">\s*(\d+)', body)
         name_m = re.search(r'class="name\s*">\s*([^<]+)', body)
         played_m = re.search(r'class="played">([\s\S]*?)</div>', body)
-        pts_m = re.search(r'class="points">\s*([0-9]+)', body)
+        # Puntos con separador de miles ("1.023 pts"): no cortar en el punto.
+        pts_m = re.search(r'class="points[^"]*">\s*([0-9][0-9.,\s]*)', body)
         href_m = re.search(r'href=["\'](users/\d+/[^"\']+)["\']', body)
         if not uc_m or not pos_m:
             continue
@@ -1310,7 +1311,7 @@ def parse_standings(html: str, my_uc: str | None = None) -> tuple[list[dict[str,
             "manager": name,
             "team_name": name,
             "rank": int(pos_m.group(1)),
-            "points": int(pts_m.group(1)) if pts_m else 0,
+            "points": int(re.sub(r"[^0-9]", "", pts_m.group(1)) or 0) if pts_m else 0,
             "squad_size": int(sq_m.group(1)) if sq_m else 0,
             "squad_value": value,
             "liquidity_estimated": None,
