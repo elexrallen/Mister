@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "captured_at": "2026-12-09T02:13:27.746159+00:00",
+  "captured_at": "2026-12-09T02:19:23.775617+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "laliga-patio",
   "jornada": 8,
@@ -6540,10 +6540,10 @@
         "name": "S. Boselli 💥"
       },
       {
-        "player_id": "12900",
+        "player_id": "17453",
         "action": "sell",
-        "price": 16991000.0,
-        "name": "V. Júnior 💥"
+        "price": 6298000.0,
+        "name": "F. De Jong"
       },
       {
         "player_id": "56926",
@@ -6667,6 +6667,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 54.6
+    "pipeline_seconds": 60.2
   }
 }
