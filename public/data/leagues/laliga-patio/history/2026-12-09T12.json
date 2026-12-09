@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "captured_at": "2026-12-09T12:05:10.641055+00:00",
+  "captured_at": "2026-12-09T12:18:53.581837+00:00",
   "cycle_hour_utc": 12,
   "league_slug": "laliga-patio",
   "jornada": 8,
@@ -6525,10 +6525,10 @@
         "name": "J. David"
       },
       {
-        "player_id": "616",
+        "player_id": "68497",
         "action": "sell",
-        "price": 17029000.0,
-        "name": "R. Hernández 💥"
+        "price": 977000.0,
+        "name": "S. Boselli"
       },
       {
         "player_id": "40089",
@@ -6658,6 +6658,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 58.7
+    "pipeline_seconds": 49.5
   }
 }
