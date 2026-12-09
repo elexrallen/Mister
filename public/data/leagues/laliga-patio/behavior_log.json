@@ -32935,7 +32935,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -32974,7 +32975,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33013,7 +33015,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33052,7 +33055,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33091,7 +33095,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33130,7 +33135,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33169,7 +33175,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33208,7 +33215,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -33247,7 +33255,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -33286,7 +33295,8 @@
           "name": "A. Sivera",
           "amount": 7135500,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         }
       ]
     },
@@ -46602,7 +46612,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -46610,7 +46621,8 @@
           "name": "J. David",
           "amount": 7388800,
           "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -46618,7 +46630,8 @@
           "name": "E. Camavinga",
           "amount": 5554300,
           "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
+          "result": "perdida"
         }
       ]
     },
@@ -46705,7 +46718,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -46829,7 +46843,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -46924,7 +46939,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47048,7 +47064,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47143,7 +47160,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47267,7 +47285,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47362,7 +47381,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47486,7 +47506,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47581,7 +47602,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47705,7 +47727,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47800,7 +47823,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -47924,7 +47948,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48019,7 +48044,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48143,7 +48169,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48238,7 +48265,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48362,7 +48390,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48457,7 +48486,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48581,7 +48611,8 @@
                 "maxDebt": 42016395
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48676,7 +48707,8 @@
           "buy_price": 7495100,
           "threshold": 7719953,
           "status": "recomendada",
-          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €."
+          "why": "Puja 7.5M € (sube 97,000 € hoy, +30% (29,100 €)). La máquina puede llegar a 7.84M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -48687,21 +48719,387 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-09T16:18:28.995097+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9971300,
+            "market_value": 10100000,
+            "status": "listed"
+          },
+          {
+            "player_id": "55743",
+            "name": "C. Romero 💥",
+            "position": "DF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55743.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5291700,
+            "market_value": 5356000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14789",
+            "name": "O. Sancet",
+            "position": "MF",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14789.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 6514700,
+            "market_value": 6612000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5240300,
+            "market_value": 5273000,
+            "status": "listed"
+          },
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7466000,
+            "status": "owned"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "accept_offer",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 6876480,
+          "market_value": 6612000,
+          "buy_price": 6514700,
+          "threshold": 6678120,
+          "status": "ejecutada",
+          "why": "Oferta 6.88M € llega al +1% del valor de mercado (6.61M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853525274",
+              "type": "accept",
+              "amount": 6876480
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20071911182,
+              "id_player": 14789,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -17962875,
+                "future": -17962875,
+                "maxDebt": 49106375
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 361780
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "25621",
+          "name": "A. Rațiu 💥",
+          "amount": 10504000,
+          "market_value": 10100000,
+          "buy_price": 9971300,
+          "threshold": 10201000,
+          "status": "ejecutada",
+          "why": "Oferta 10.5M € llega al +1% del valor de mercado (10.1M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853525276",
+              "type": "accept",
+              "amount": 10504000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20071911184,
+              "id_player": 25621,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -7458875,
+                "future": -7458875,
+                "maxDebt": 57085375
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 532700
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "55743",
+          "name": "C. Romero 💥",
+          "amount": 5195320,
+          "market_value": 5356000,
+          "buy_price": 5291700,
+          "threshold": 5409560,
+          "status": "ejecutada",
+          "why": "Oferta 5.2M € no llega a 5.41M € (valor de mercado 5.36M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20071911188
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 55743,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796918400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5220270,
+          "market_value": 5273000,
+          "buy_price": 5240300,
+          "threshold": 5325730,
+          "status": "ejecutada",
+          "why": "Oferta 5.22M € no llega a 5.33M € (valor de mercado 5.27M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20071911185
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 69889,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1796918400
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "7893",
+          "name": "A. Sivera",
+          "amount": 7466000,
+          "market_value": 7466000.0,
+          "buy_price": 7495100,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 7.47M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "7893",
+              "action": "sale",
+              "price": 7466000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 7893,
+              "id_market": 20075838581,
+              "action": "sale",
+              "price": 7466000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T16:19:43.202856+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7466000,
+            "status": "listed"
+          },
+          {
+            "player_id": "55743",
+            "name": "C. Romero 💥",
+            "position": "DF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55743.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5291700,
+            "market_value": 5356000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5240300,
+            "market_value": 5273000,
+            "status": "listed"
+          },
+          {
+            "player_id": "64382",
+            "name": "G. Suazo",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10487200,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 13727100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22604",
+          "name": "I. Vicente",
+          "amount": 13727100,
+          "market_value": 13692000.0,
+          "buy_price": 13727100,
+          "threshold": 14138913,
+          "status": "recomendada",
+          "why": "Puja 13.73M € (sube 117,000 € hoy, +30% (35,100 €)). La máquina puede llegar a 14.38M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "64382",
+          "name": "G. Suazo",
+          "amount": 10487200,
+          "market_value": 10459000.0,
+          "buy_price": 10487200,
+          "threshold": 10801816,
+          "status": "recomendada",
+          "why": "Puja 10.49M € (sube 94,000 € hoy, +30% (28,200 €)). La máquina puede llegar a 10.98M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "12915",
+          "name": "C. Hernández",
+          "amount": 7680800,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 379,
-      "won": 222,
-      "lost": 9,
-      "lists": 10,
-      "accepts": 4,
-      "profit": 1971780,
+      "bids": 383,
+      "won": 252,
+      "lost": 11,
+      "lists": 11,
+      "accepts": 6,
+      "profit": 2866260,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 49
+          "count": 50
         },
         {
           "why": "sin caja",
@@ -48722,17 +49120,17 @@
       ]
     },
     "d14": {
-      "bids": 766,
-      "won": 409,
-      "lost": 45,
-      "lists": 20,
-      "accepts": 11,
-      "profit": 5208500,
+      "bids": 770,
+      "won": 439,
+      "lost": 47,
+      "lists": 21,
+      "accepts": 13,
+      "profit": 6102980,
       "short_offers": 5,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 104
+          "count": 105
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -48748,10 +49146,10 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 19
+          "count": 20
         }
       ]
     }
   },
-  "updated_at": "2026-12-09T15:34:11.808865+00:00"
+  "updated_at": "2026-12-09T16:19:43.202856+00:00"
 }
