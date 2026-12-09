@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:19:23.203175+00:00",
+  "generated_at": "2026-12-09T03:59:46.223620+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -403,7 +403,7 @@
       "position": "MF",
       "role": "starter",
       "player_id": "70255",
-      "name": "I. Luque 💥",
+      "name": "I. Luque",
       "team": "Racing",
       "team_id": "1490",
       "ep_score": 40.0,
@@ -917,7 +917,7 @@
       "position": "MF",
       "role": "starter",
       "player_id": "70255",
-      "name": "I. Luque 💥",
+      "name": "I. Luque",
       "team": "Racing",
       "team_id": "1490",
       "ep_score": 40.0,
@@ -1166,7 +1166,7 @@
     "n_free": 193,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 16.67796105027778
+    "hours_to_jornada": 15.004899991944443
   },
   "finance": {
     "ok": false,
@@ -1455,7 +1455,7 @@
         "position": "MF",
         "role": "starter",
         "player_id": "70255",
-        "name": "I. Luque 💥",
+        "name": "I. Luque",
         "team": "Racing",
         "team_id": "1490",
         "ep_score": 40.0,
@@ -1693,7 +1693,7 @@
     "sell": [
       {
         "player_id": "68497",
-        "name": "S. Boselli 💥",
+        "name": "S. Boselli",
         "position": "DF",
         "ep_score": 4.3,
         "xpts": 0.05,
