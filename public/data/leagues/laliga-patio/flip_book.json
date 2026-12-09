@@ -109,12 +109,11 @@
     },
     "25621": {
       "player_id": "25621",
-      "name": "A. Rațiu",
-      "buy_price": 8425800,
-      "opened_at": "2026-11-22T16:20:35.671458+00:00",
-      "status": "sold",
-      "listed": true,
-      "sold_at": "2026-11-25T16:30:12.524591+00:00"
+      "name": "A. Rațiu 💥",
+      "buy_price": 9971300,
+      "opened_at": "2026-12-09T04:18:23.135783+00:00",
+      "status": "listed",
+      "listed": true
     },
     "24": {
       "player_id": "24",
@@ -249,26 +248,30 @@
       "opened_at": "2026-12-08T04:18:25.167947+00:00",
       "status": "listed",
       "listed": true
-    }
-  },
-  "watches": {
-    "25621": {
-      "player_id": "25621",
-      "name": "A. Rațiu",
-      "buy_price": 9971300,
-      "bid_at": "2026-12-09T03:59:46.352905+00:00"
     },
     "69889": {
       "player_id": "69889",
       "name": "X. Espart",
       "buy_price": 5240300,
-      "bid_at": "2026-12-09T03:59:46.352905+00:00"
+      "opened_at": "2026-12-09T04:18:23.135783+00:00",
+      "status": "listed",
+      "listed": true
     },
     "55743": {
       "player_id": "55743",
-      "name": "C. Romero",
+      "name": "C. Romero 💥",
       "buy_price": 5291700,
-      "bid_at": "2026-12-09T03:59:46.352905+00:00"
+      "opened_at": "2026-12-09T04:18:23.135783+00:00",
+      "status": "listed",
+      "listed": true
+    }
+  },
+  "watches": {
+    "7893": {
+      "player_id": "7893",
+      "name": "A. Sivera",
+      "buy_price": 7495100,
+      "bid_at": "2026-12-09T04:19:23.602970+00:00"
     }
   },
   "activated_at": "2026-11-16T14:02:54.506417+00:00",
