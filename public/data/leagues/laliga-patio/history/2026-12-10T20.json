@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "captured_at": "2026-12-10T20:18:27.636023+00:00",
+  "captured_at": "2026-12-10T20:21:45.813188+00:00",
   "cycle_hour_utc": 20,
   "league_slug": "laliga-patio",
   "jornada": 16,
@@ -6321,10 +6321,16 @@
         "name": "P. Milla"
       },
       {
-        "player_id": "17453",
+        "player_id": "22604",
         "action": "sell",
-        "price": 6077000.0,
-        "name": "F. De Jong"
+        "price": 13790000.0,
+        "name": "I. Vicente 💥"
+      },
+      {
+        "player_id": "59476",
+        "action": "sell",
+        "price": 15095000.0,
+        "name": "J. Álvarez"
       },
       {
         "player_id": "4947931",
@@ -6379,12 +6385,6 @@
         "action": "avoid",
         "price": null,
         "name": "Rodrygo"
-      },
-      {
-        "player_id": "22604",
-        "action": "sell",
-        "price": 13790000.0,
-        "name": "I. Vicente 💥"
       },
       {
         "player_id": "69889",
@@ -6454,6 +6454,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 119.6
+    "pipeline_seconds": 108.7
   }
 }
