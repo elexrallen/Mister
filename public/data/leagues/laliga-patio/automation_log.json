@@ -2,252 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-08T04:18:26.958222+00:00",
-      "dry_run": false,
-      "enabled": true,
-      "reason": null,
-      "budget": {
-        "balance": -20470315.0,
-        "usable": 6033085.0,
-        "cash_in": 8849400.0,
-        "spent": 0.0,
-        "projected_cash": -11620915.0,
-        "cycle_cap": 3619851.0,
-        "single_cap": 2413234.0,
-        "clause_cap": 1809926.0,
-        "min_cash_floor": 0.0,
-        "free_slots_left": 4
-      },
-      "context": {
-        "transfer_wait_hours": 0.0,
-        "transfer_locked": [],
-        "stale_offers": [],
-        "sale_remaining_after": 2,
-        "hours_to_jornada": null,
-        "pending_offers": 0,
-        "gameweek_live": false,
-        "league_rules": {
-          "provider": "mix",
-          "provider_label": "Mixto",
-          "max_squad": 25,
-          "market_mode": "auction",
-          "clauses": true,
-          "clause_rules": {
-            "enabled": true,
-            "block": false,
-            "signs": 1,
-            "gameweek": 1,
-            "daily_limit": 1,
-            "max_inbound": 2,
-            "shields": true
-          },
-          "clauses_block": false,
-          "clauses_signs": 1,
-          "clauses_gameweek": 1,
-          "clauses_daily": 1,
-          "max_inbound_clauses": 2,
-          "loans": true,
-          "loans_floor": 10,
-          "market_speed": 2,
-          "market_stay": 1,
-          "transfer_wait": 0,
-          "salaries": false,
-          "live_changes": true,
-          "show_balances": false,
-          "rewards": true,
-          "sale_limit": 5,
-          "prizes": {
-            "points": 0,
-            "goals": 200000,
-            "best_xi": 250000,
-            "positions": {
-              "1": 1200000,
-              "2": 1400000,
-              "3": 1600000,
-              "4": 1800000,
-              "9": 3000000,
-              "8": 2800000,
-              "7": 2600000,
-              "6": 2300000,
-              "5": 2000000,
-              "10": 3200000
-            }
-          },
-          "custom_rules": null,
-          "type": "comunio",
-          "mode": "private",
-          "external": "laliga",
-          "source": "fg_user+admin",
-          "is_admin": false,
-          "captain": {
-            "enabled": false,
-            "known": true,
-            "mode": "off",
-            "multiplier": 1.0,
-            "source": "admin",
-            "multiplier_source": "off"
-          },
-          "economy": {
-            "gw_cash_bonus": true,
-            "no_gw_cash_bonus": false,
-            "credit_prizes": false,
-            "expected_gw_cash": 2712500,
-            "source": "ledger_real",
-            "confidence": "high",
-            "when": "after_gameweek",
-            "prizes": {
-              "goals": 200000.0,
-              "positions_avg": 2190000.0
-            },
-            "prize_cash_total": 2390000.0,
-            "salaries": false,
-            "sale_limit": 5,
-            "max_debt": 4.0,
-            "usable_for_bids_today": false,
-            "ledger_sample": 4,
-            "expected_gw_cash_by_uc": {
-              "15402265": 2125000,
-              "15399848": 1987500,
-              "15399113": 2712500,
-              "15399168": 2712500,
-              "15399131": 3187500,
-              "15399697": 1862500,
-              "15399759": 2012500,
-              "15399715": 2212500,
-              "15556877": 700000
-            }
-          },
-          "factors": [
-            "scoring_mixto",
-            "auction_urgency",
-            "clause_bids",
-            "loans_liquidity",
-            "max_squad_25",
-            "fast_market",
-            "gw_cash_bonus",
-            "sale_limit_5",
-            "transfer_wait_off"
-          ],
-          "market_urgency": 1.4
-        }
-      },
-      "operations": [
-        {
-          "kind": "accept_offer",
-          "player_id": "22601",
-          "name": "Pepelu 💥",
-          "position": "MF",
-          "amount": 8849400.0,
-          "status": "ok",
-          "error": null,
-          "unverified": true,
-          "why": "Oferta 8.85M € llega al +3% del valor de mercado (8.56M €).",
-          "request": {
-            "path": "/ajax/offer",
-            "data": {
-              "id_bid": "853152053",
-              "type": "accept",
-              "amount": 8849400
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_market": 20052987650,
-              "id_player": 22601,
-              "type": "accept",
-              "status": "accept",
-              "offers": {
-                "pending": 1,
-                "accept": 0,
-                "decline": 0
-              },
-              "balance": {
-                "current": -11620915,
-                "future": -11620915,
-                "maxDebt": 52594085
-              }
-            }
-          },
-          "http_status": null
-        },
-        {
-          "kind": "renew_offer",
-          "player_id": "15107",
-          "name": "M. Cucurella 💥",
-          "position": "DF",
-          "amount": 11070000.0,
-          "status": "ok",
-          "error": null,
-          "unverified": true,
-          "why": "Oferta 11.07M € no llega a 11.44M € (valor de mercado 11.1M € +3%). Se renueva el listado.",
-          "request": {
-            "path": "/ajax/resale",
-            "data": {
-              "id_market": 20052987658
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 15107,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              },
-              "ends": 1796788800
-            }
-          },
-          "http_status": null
-        },
-        {
-          "kind": "list_for_sale",
-          "player_id": "14789",
-          "name": "O. Sancet",
-          "position": "MF",
-          "amount": 6552000.0,
-          "status": "ok",
-          "error": null,
-          "unverified": null,
-          "why": "Listar a 6.55M € para que la máquina oferte en el siguiente ciclo.",
-          "request": {
-            "path": "/ajax/sale",
-            "data": {
-              "id_player": "14789",
-              "action": "sale",
-              "price": 6552000
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 14789,
-              "id_market": 20060563944,
-              "action": "sale",
-              "price": 6552000,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              }
-            }
-          },
-          "http_status": null
-        }
-      ],
-      "skipped": [],
-      "counts": {
-        "planned": 3,
-        "executed": 3,
-        "failed": 0,
-        "skipped": 0
-      }
-    },
-    {
       "at": "2026-12-08T05:29:55.750488+00:00",
       "dry_run": false,
       "enabled": true,
@@ -9443,11 +9197,150 @@
         "failed": 0,
         "skipped": 0
       }
+    },
+    {
+      "at": "2026-12-10T05:17:24.405460+00:00",
+      "dry_run": false,
+      "enabled": true,
+      "reason": null,
+      "budget": {
+        "balance": -31673175.0,
+        "usable": 10953825.0,
+        "cash_in": 0.0,
+        "spent": 0.0,
+        "projected_cash": -31673175.0,
+        "cycle_cap": 6572295.0,
+        "single_cap": 4381530.0,
+        "clause_cap": 3286148.0,
+        "min_cash_floor": 0.0,
+        "free_slots_left": 0
+      },
+      "context": {
+        "transfer_wait_hours": 0.0,
+        "transfer_locked": [],
+        "stale_offers": [],
+        "sale_remaining_after": 0,
+        "hours_to_jornada": null,
+        "pending_offers": 0,
+        "gameweek_live": false,
+        "league_rules": {
+          "provider": "mix",
+          "provider_label": "Mixto",
+          "max_squad": 25,
+          "market_mode": "auction",
+          "clauses": true,
+          "clause_rules": {
+            "enabled": true,
+            "block": false,
+            "signs": 1,
+            "gameweek": 1,
+            "daily_limit": 1,
+            "max_inbound": 2,
+            "shields": true
+          },
+          "clauses_block": false,
+          "clauses_signs": 1,
+          "clauses_gameweek": 1,
+          "clauses_daily": 1,
+          "max_inbound_clauses": 2,
+          "loans": true,
+          "loans_floor": 10,
+          "market_speed": 2,
+          "market_stay": 1,
+          "transfer_wait": 0,
+          "salaries": false,
+          "live_changes": true,
+          "show_balances": false,
+          "rewards": true,
+          "sale_limit": 5,
+          "prizes": {
+            "points": 0,
+            "goals": 200000,
+            "best_xi": 250000,
+            "positions": {
+              "1": 1200000,
+              "2": 1400000,
+              "3": 1600000,
+              "4": 1800000,
+              "9": 3000000,
+              "8": 2800000,
+              "7": 2600000,
+              "6": 2300000,
+              "5": 2000000,
+              "10": 3200000
+            }
+          },
+          "custom_rules": null,
+          "type": "comunio",
+          "mode": "private",
+          "external": "laliga",
+          "source": "fg_user+admin",
+          "is_admin": false,
+          "captain": {
+            "enabled": false,
+            "known": true,
+            "mode": "off",
+            "multiplier": 1.0,
+            "source": "admin",
+            "multiplier_source": "off"
+          },
+          "economy": {
+            "gw_cash_bonus": true,
+            "no_gw_cash_bonus": false,
+            "credit_prizes": false,
+            "expected_gw_cash": 2950000,
+            "source": "ledger_real",
+            "confidence": "high",
+            "when": "after_gameweek",
+            "prizes": {
+              "goals": 200000.0,
+              "positions_avg": 2190000.0
+            },
+            "prize_cash_total": 2390000.0,
+            "salaries": false,
+            "sale_limit": 5,
+            "max_debt": 4.0,
+            "usable_for_bids_today": false,
+            "ledger_sample": 5,
+            "expected_gw_cash_by_uc": {
+              "15402265": 2600000,
+              "15399848": 2090000,
+              "15399113": 2900000,
+              "15399168": 2950000,
+              "15399131": 3390000,
+              "15399697": 2090000,
+              "15399759": 2190000,
+              "15399715": 2370000,
+              "15556877": 1160000
+            }
+          },
+          "factors": [
+            "scoring_mixto",
+            "auction_urgency",
+            "clause_bids",
+            "loans_liquidity",
+            "max_squad_25",
+            "fast_market",
+            "gw_cash_bonus",
+            "sale_limit_5",
+            "transfer_wait_off"
+          ],
+          "market_urgency": 1.4
+        }
+      },
+      "operations": [],
+      "skipped": [],
+      "counts": {
+        "planned": 0,
+        "executed": 0,
+        "failed": 0,
+        "skipped": 0
+      }
     }
   ],
-  "updated_at": "2026-12-10T04:18:26.627295+00:00",
+  "updated_at": "2026-12-10T05:17:24.405460+00:00",
   "last_cycle": {
-    "at": "2026-12-10T04:18:26.627295+00:00",
+    "at": "2026-12-10T05:17:24.405460+00:00",
     "dry_run": false,
     "enabled": true,
     "reason": null,
@@ -9576,175 +9469,11 @@
         "market_urgency": 1.4
       }
     },
-    "operations": [
-      {
-        "kind": "renew_offer",
-        "player_id": "55743",
-        "name": "C. Romero 💥",
-        "position": "DF",
-        "amount": 5463120.0,
-        "status": "ok",
-        "error": null,
-        "unverified": true,
-        "why": "Oferta 5.46M € no llega a 5.49M € (valor de mercado 5.43M € +1%). Se renueva el listado.",
-        "request": {
-          "path": "/ajax/resale",
-          "data": {
-            "id_market": 20075838579
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 55743,
-            "offers": {
-              "pending": 2,
-              "accept": 0,
-              "decline": 0
-            },
-            "ends": 1796961600
-          }
-        },
-        "http_status": null
-      },
-      {
-        "kind": "renew_offer",
-        "player_id": "69889",
-        "name": "X. Espart",
-        "position": "DF",
-        "amount": 5325730.0,
-        "status": "ok",
-        "error": null,
-        "unverified": true,
-        "why": "Oferta 5.33M € no llega a 5.37M € (valor de mercado 5.31M € +1%). Se renueva el listado.",
-        "request": {
-          "path": "/ajax/resale",
-          "data": {
-            "id_market": 20075838580
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 69889,
-            "offers": {
-              "pending": 1,
-              "accept": 0,
-              "decline": 0
-            },
-            "ends": 1796961600
-          }
-        },
-        "http_status": null
-      },
-      {
-        "kind": "renew_offer",
-        "player_id": "7893",
-        "name": "A. Sivera",
-        "position": "GK",
-        "amount": 7316680.0,
-        "status": "ok",
-        "error": null,
-        "unverified": true,
-        "why": "Oferta 7.32M € no llega a 7.62M € (valor de mercado 7.54M € +1%). Se renueva el listado.",
-        "request": {
-          "path": "/ajax/resale",
-          "data": {
-            "id_market": 20075838581
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 7893,
-            "offers": {
-              "pending": 0,
-              "accept": 0,
-              "decline": 0
-            },
-            "ends": 1796961600
-          }
-        },
-        "http_status": null
-      },
-      {
-        "kind": "list_for_sale",
-        "player_id": "22604",
-        "name": "I. Vicente 💥",
-        "position": "MF",
-        "amount": 13790000.0,
-        "status": "ok",
-        "error": null,
-        "unverified": null,
-        "why": "Listar a 13.79M € para que la máquina oferte en el siguiente ciclo.",
-        "request": {
-          "path": "/ajax/sale",
-          "data": {
-            "id_player": "22604",
-            "action": "sale",
-            "price": 13790000
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 22604,
-            "id_market": 20083420249,
-            "action": "sale",
-            "price": 13790000,
-            "offers": {
-              "pending": 0,
-              "accept": 0,
-              "decline": 0
-            }
-          }
-        },
-        "http_status": null
-      },
-      {
-        "kind": "list_for_sale",
-        "player_id": "64382",
-        "name": "G. Suazo 💥",
-        "position": "DF",
-        "amount": 10546000.0,
-        "status": "ok",
-        "error": null,
-        "unverified": null,
-        "why": "Listar a 10.55M € para que la máquina oferte en el siguiente ciclo.",
-        "request": {
-          "path": "/ajax/sale",
-          "data": {
-            "id_player": "64382",
-            "action": "sale",
-            "price": 10546000
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 64382,
-            "id_market": 20083420250,
-            "action": "sale",
-            "price": 10546000,
-            "offers": {
-              "pending": 0,
-              "accept": 0,
-              "decline": 0
-            }
-          }
-        },
-        "http_status": null
-      }
-    ],
+    "operations": [],
     "skipped": [],
     "counts": {
-      "planned": 5,
-      "executed": 5,
+      "planned": 0,
+      "executed": 0,
       "failed": 0,
       "skipped": 0
     }
