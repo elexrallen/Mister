@@ -32919,7 +32919,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32959,7 +32960,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -32999,7 +33001,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33039,7 +33042,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33079,7 +33083,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33119,7 +33124,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33159,7 +33165,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33199,7 +33206,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33239,7 +33247,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -33279,7 +33288,8 @@
           "name": "A. Freeman",
           "amount": 7582400,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "perdida"
         },
         {
           "kind": "bid",
@@ -52803,17 +52813,323 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-10T16:18:22.053470+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7542000,
+            "status": "listed"
+          },
+          {
+            "player_id": "55743",
+            "name": "C. Romero 💥",
+            "position": "DF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55743.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5291700,
+            "market_value": 5435000,
+            "status": "listed"
+          },
+          {
+            "player_id": "64382",
+            "name": "G. Suazo 💥",
+            "position": "DF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/64382.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 10487200,
+            "market_value": 10546000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png",
+            "team_logo_url": null,
+            "buy_price": 13727100,
+            "market_value": 13790000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5240300,
+            "market_value": 5314000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "22604",
+          "name": "I. Vicente 💥",
+          "amount": 13376300,
+          "market_value": 13790000,
+          "buy_price": 13727100,
+          "threshold": 13927900,
+          "status": "ejecutada",
+          "why": "Oferta 13.38M € no llega a 13.93M € (valor de mercado 13.79M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20083420249
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 22604,
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797004800
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "55743",
+          "name": "C. Romero 💥",
+          "amount": 5380650,
+          "market_value": 5435000,
+          "buy_price": 5291700,
+          "threshold": 5489350,
+          "status": "ejecutada",
+          "why": "Oferta 5.38M € no llega a 5.49M € (valor de mercado 5.43M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20083420245
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 55743,
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797004800
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "64382",
+          "name": "G. Suazo 💥",
+          "amount": 10756920,
+          "market_value": 10546000,
+          "buy_price": 10487200,
+          "threshold": 10651460,
+          "status": "ejecutada",
+          "why": "Oferta 10.76M € llega al +1% del valor de mercado (10.55M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "853773567",
+              "type": "accept",
+              "amount": 10756920
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20083420250,
+              "id_player": 64382,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 4,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -17416255,
+                "future": -17416255,
+                "maxDebt": 50795245
+              }
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5154580,
+          "market_value": 5314000,
+          "buy_price": 5240300,
+          "threshold": 5367140,
+          "status": "ejecutada",
+          "why": "Oferta 5.15M € no llega a 5.37M € (valor de mercado 5.31M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20083420247
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 69889,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797004800
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "7893",
+          "name": "A. Sivera",
+          "amount": 7542000,
+          "market_value": 7542000,
+          "buy_price": 7495100,
+          "threshold": 7617420,
+          "status": "ejecutada",
+          "why": "Oferta 7.54M € no llega a 7.62M € (valor de mercado 7.54M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20083420248
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 7893,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797004800
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T16:19:32.037995+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7542000,
+            "status": "listed"
+          },
+          {
+            "player_id": "55743",
+            "name": "C. Romero 💥",
+            "position": "DF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/55743.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 5291700,
+            "market_value": 5435000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22604.png",
+            "team_logo_url": null,
+            "buy_price": 13727100,
+            "market_value": 13790000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5240300,
+            "market_value": 5314000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 420,
+      "bids": 419,
       "won": 276,
-      "lost": 3,
+      "lost": 12,
       "lists": 13,
       "accepts": 6,
       "profit": 2866260,
-      "short_offers": 1,
+      "short_offers": 2,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -52828,23 +53144,23 @@
           "count": 36
         },
         {
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 30
+          "why": "sale_limit agotado: no se abren pujas nuevas",
+          "count": 31
         },
         {
-          "why": "sale_limit agotado: no se abren pujas nuevas",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
           "count": 30
         }
       ]
     },
     "d14": {
-      "bids": 777,
+      "bids": 778,
       "won": 437,
-      "lost": 47,
+      "lost": 57,
       "lists": 20,
       "accepts": 10,
       "profit": 4612610,
-      "short_offers": 5,
+      "short_offers": 6,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -52864,10 +53180,10 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 32
+          "count": 33
         }
       ]
     }
   },
-  "updated_at": "2026-12-10T14:55:22.984774+00:00"
+  "updated_at": "2026-12-10T16:19:32.037995+00:00"
 }
