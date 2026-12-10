@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:30:05.919217+00:00",
+  "generated_at": "2026-12-10T07:58:18.621362+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 51.61,
+      "xpts_starters": 51.65,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 53.49,
+      "xpts_starters": 53.53,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 52.54,
+      "xpts_starters": 52.58,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 53.49,
+      "xpts_starters": 53.52,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 53.55,
+      "xpts_starters": 53.58,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 50.55,
+      "xpts_starters": 50.58,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 50.99,
+      "xpts_starters": 51.03,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 51.98,
+      "xpts_starters": 52.02,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -237,7 +237,7 @@
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 70.1,
-      "xpts": 4.98,
+      "xpts": 4.97,
       "price": 10546000.0,
       "status": "keep",
       "delta_5d": 0.0083,
@@ -271,7 +271,7 @@
       "team": "Real Madrid",
       "team_id": "15",
       "ep_score": 85.4,
-      "xpts": 6.78,
+      "xpts": 6.81,
       "price": 21340000.0,
       "status": "keep",
       "delta_5d": 0.0008,
@@ -339,7 +339,7 @@
       "team": "Racing",
       "team_id": "1490",
       "ep_score": 69.2,
-      "xpts": 4.91,
+      "xpts": 4.92,
       "price": 13790000.0,
       "status": "keep",
       "delta_5d": 0.0072,
@@ -751,7 +751,7 @@
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 70.1,
-      "xpts": 4.98,
+      "xpts": 4.97,
       "price": 10546000.0,
       "status": "keep",
       "delta_5d": 0.0083,
@@ -785,7 +785,7 @@
       "team": "Real Madrid",
       "team_id": "15",
       "ep_score": 85.4,
-      "xpts": 6.78,
+      "xpts": 6.81,
       "price": 21340000.0,
       "status": "keep",
       "delta_5d": 0.0008,
@@ -853,7 +853,7 @@
       "team": "Racing",
       "team_id": "1490",
       "ep_score": 69.2,
-      "xpts": 4.91,
+      "xpts": 4.92,
       "price": 13790000.0,
       "status": "keep",
       "delta_5d": 0.0072,
@@ -1289,7 +1289,7 @@
         "team": "Sevilla",
         "team_id": "17",
         "ep_score": 70.1,
-        "xpts": 4.98,
+        "xpts": 4.97,
         "price": 10546000.0,
         "status": "keep",
         "delta_5d": 0.0083,
@@ -1323,7 +1323,7 @@
         "team": "Real Madrid",
         "team_id": "15",
         "ep_score": 85.4,
-        "xpts": 6.78,
+        "xpts": 6.81,
         "price": 21340000.0,
         "status": "keep",
         "delta_5d": 0.0008,
@@ -1391,7 +1391,7 @@
         "team": "Racing",
         "team_id": "1490",
         "ep_score": 69.2,
-        "xpts": 4.91,
+        "xpts": 4.92,
         "price": 13790000.0,
         "status": "keep",
         "delta_5d": 0.0072,
@@ -1811,23 +1811,6 @@
         "cash_lag_hours": 24.0
       },
       {
-        "player_id": "55743",
-        "name": "C. Romero 💥",
-        "position": "DF",
-        "ep_score": 39.8,
-        "xpts": 2.19,
-        "price": 5435000.0,
-        "delta_5d": 0.0147,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~5,435,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 5435000.0,
-        "expected_proceeds": 5435000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "70255",
         "name": "I. Luque",
         "position": "MF",
@@ -1839,6 +1822,23 @@
         "why": "Fuera del 15 al KO · lista a ~1,527,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 1527000.0,
         "expected_proceeds": 1527000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
+        "player_id": "55743",
+        "name": "C. Romero 💥",
+        "position": "DF",
+        "ep_score": 39.8,
+        "xpts": 2.2,
+        "price": 5435000.0,
+        "delta_5d": 0.0147,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~5,435,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 5435000.0,
+        "expected_proceeds": 5435000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
@@ -1864,12 +1864,12 @@
     ]
   },
   "totals": {
-    "ep_sum": 61.61,
-    "ep_sum_starters": 53.55,
-    "xpts_starters": 53.55,
-    "xpts_total": 61.61,
-    "xpts_ceiling": 75.07,
-    "xpts_yours": 53.55,
+    "ep_sum": 61.64,
+    "ep_sum_starters": 53.58,
+    "xpts_starters": 53.58,
+    "xpts_total": 61.64,
+    "xpts_ceiling": 75.1,
+    "xpts_yours": 53.58,
     "cost_sum": 210999000.0,
     "net_buys": 0.0,
     "slots_filled": 15,
@@ -1913,8 +1913,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 61.61,
-    "ep_sum_starters": 53.55,
+    "ep_sum": 61.64,
+    "ep_sum_starters": 53.58,
     "mode": "ko",
     "formation": "3-4-3",
     "xi_rule": "formación 3-4-3 · once por xPts · 15 al KO",
