@@ -220,8 +220,9 @@
       "name": "I. Vicente 💥",
       "buy_price": 13727100,
       "opened_at": "2026-12-10T04:18:24.939308+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-11T16:20:30.155294+00:00"
     },
     "3060": {
       "player_id": "3060",
@@ -264,8 +265,9 @@
       "name": "C. Romero 💥",
       "buy_price": 5291700,
       "opened_at": "2026-12-09T04:18:23.135783+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-11T16:20:30.155294+00:00"
     },
     "7893": {
       "player_id": "7893",
