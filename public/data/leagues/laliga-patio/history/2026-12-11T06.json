@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "captured_at": "2026-12-11T06:15:17.656472+00:00",
+  "captured_at": "2026-12-11T06:18:15.410456+00:00",
   "cycle_hour_utc": 6,
   "league_slug": "laliga-patio",
   "jornada": 16,
@@ -6305,10 +6305,10 @@
         "name": "J. Álvarez"
       },
       {
-        "player_id": "70255",
+        "player_id": "17453",
         "action": "sell",
-        "price": 1572000.0,
-        "name": "I. Luque"
+        "price": 5977000.0,
+        "name": "F. De Jong"
       },
       {
         "player_id": "55966",
@@ -6438,6 +6438,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 125.1
+    "pipeline_seconds": 112.5
   }
 }
