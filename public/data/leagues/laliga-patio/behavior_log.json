@@ -55888,12 +55888,384 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-11T22:18:20.896989+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7630000,
+            "status": "listed"
+          },
+          {
+            "player_id": "20346",
+            "name": "G. Rodríguez",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8340700,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "36048",
+            "name": "N. Tenaglia",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7892300,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22956",
+            "name": "S. Gómez",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 4666900,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5332200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20346",
+          "name": "G. Rodríguez",
+          "amount": 8340700,
+          "market_value": 8338000.0,
+          "buy_price": 8340700,
+          "threshold": 8590921,
+          "status": "ejecutada",
+          "why": "Puja 8.34M € (sube 9,000 € hoy, +30% (2,700 €)). La máquina puede llegar a 8.75M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20098657299,
+              "id_player": "20346",
+              "action": "update",
+              "bid": 8340700
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 20346,
+              "id_market": 20098657299,
+              "action": "update",
+              "bid": 8340700,
+              "price": 8338000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8377925,
+                "future": -17854175,
+                "maxDebt": 44461075
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 7892300,
+          "market_value": 7859000.0,
+          "buy_price": 7892300,
+          "threshold": 8129069,
+          "status": "ejecutada",
+          "why": "Puja 7.89M € (sube 111,000 € hoy, +30% (33,300 €)). La máquina puede llegar a 8.25M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20098657297,
+              "id_player": "36048",
+              "action": "update",
+              "bid": 7892300
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 36048,
+              "id_market": 20098657297,
+              "action": "update",
+              "bid": 7892300,
+              "price": 7859000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8377925,
+                "future": -17854175,
+                "maxDebt": 44461075
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5332200,
+          "market_value": 5328000.0,
+          "buy_price": 5332200,
+          "threshold": 5492166,
+          "status": "ejecutada",
+          "why": "Puja 5.33M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 5.59M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20098657307,
+              "id_player": "69889",
+              "action": "update",
+              "bid": 5332200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 69889,
+              "id_market": 20098657307,
+              "action": "update",
+              "bid": 5332200,
+              "price": 5328000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8377925,
+                "future": -17854175,
+                "maxDebt": 44461075
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "22956",
+          "name": "S. Gómez",
+          "amount": 4666900,
+          "market_value": 4660000.0,
+          "buy_price": 4666900,
+          "threshold": 4806907,
+          "status": "ejecutada",
+          "why": "Puja 4.67M € (sube 23,000 € hoy, +30% (6,900 €)). La máquina puede llegar a 4.89M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20098657313,
+              "id_player": "22956",
+              "action": "update",
+              "bid": 4666900
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 22956,
+              "id_market": 20098657313,
+              "action": "update",
+              "bid": 4666900,
+              "price": 4660000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8377925,
+                "future": -17854175,
+                "maxDebt": 44461075
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T22:19:32.762590+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7630000,
+            "status": "listed"
+          },
+          {
+            "player_id": "20346",
+            "name": "G. Rodríguez",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8340700,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "36048",
+            "name": "N. Tenaglia",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7892300,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22956",
+            "name": "S. Gómez",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 4666900,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5332200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20346",
+          "name": "G. Rodríguez",
+          "amount": 8340700,
+          "market_value": 8338000.0,
+          "buy_price": 8340700,
+          "threshold": 8590921,
+          "status": "recomendada",
+          "why": "Puja 8.34M € (sube 9,000 € hoy, +30% (2,700 €)). La máquina puede llegar a 8.75M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 7892300,
+          "market_value": 7859000.0,
+          "buy_price": 7892300,
+          "threshold": 8129069,
+          "status": "recomendada",
+          "why": "Puja 7.89M € (sube 111,000 € hoy, +30% (33,300 €)). La máquina puede llegar a 8.25M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5332200,
+          "market_value": 5328000.0,
+          "buy_price": 5332200,
+          "threshold": 5492166,
+          "status": "recomendada",
+          "why": "Puja 5.33M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 5.59M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "22956",
+          "name": "S. Gómez",
+          "amount": 4666900,
+          "market_value": 4660000.0,
+          "buy_price": 4666900,
+          "threshold": 4806907,
+          "status": "recomendada",
+          "why": "Puja 4.67M € (sube 23,000 € hoy, +30% (6,900 €)). La máquina puede llegar a 4.89M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 404,
-      "won": 244,
+      "bids": 413,
+      "won": 243,
       "lost": 2,
       "lists": 13,
       "accepts": 9,
@@ -55902,7 +56274,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 71
+          "count": 73
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -55919,9 +56291,9 @@
       ]
     },
     "d14": {
-      "bids": 775,
-      "won": 429,
-      "lost": 35,
+      "bids": 781,
+      "won": 427,
+      "lost": 33,
       "lists": 20,
       "accepts": 13,
       "profit": 6147690,
@@ -55929,7 +56301,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 107
+          "count": 109
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -55950,5 +56322,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T21:34:01.508075+00:00"
+  "updated_at": "2026-12-11T22:19:32.762590+00:00"
 }
