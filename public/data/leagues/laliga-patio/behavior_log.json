@@ -55032,12 +55032,72 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-11T18:18:17.141225+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 4,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7630000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "20346",
+          "name": "G. Rodríguez",
+          "amount": 8340700,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 7892300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "69889",
+          "name": "X. Espart",
+          "amount": 5332200,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "22956",
+          "name": "S. Gómez",
+          "amount": 4666900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 387,
-      "won": 254,
+      "bids": 390,
+      "won": 253,
       "lost": 2,
       "lists": 13,
       "accepts": 9,
@@ -55054,7 +55114,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 40
+          "count": 44
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -55062,14 +55122,14 @@
         },
         {
           "why": "modo proteger: sin reventa nueva",
-          "count": 10
+          "count": 9
         }
       ]
     },
     "d14": {
-      "bids": 764,
-      "won": 437,
-      "lost": 43,
+      "bids": 762,
+      "won": 434,
+      "lost": 40,
       "lists": 20,
       "accepts": 13,
       "profit": 6147690,
@@ -55081,7 +55141,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 100
+          "count": 98
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -55098,5 +55158,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T16:20:30.155294+00:00"
+  "updated_at": "2026-12-11T18:18:17.141225+00:00"
 }
