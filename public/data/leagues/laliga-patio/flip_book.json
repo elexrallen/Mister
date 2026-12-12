@@ -298,8 +298,9 @@
       "name": "S. Gómez",
       "buy_price": 4666900,
       "opened_at": "2026-12-12T04:18:03.757512+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-12T16:19:46.255435+00:00"
     },
     "20346": {
       "player_id": "20346",
@@ -310,7 +311,14 @@
       "listed": true
     }
   },
-  "watches": {},
+  "watches": {
+    "364": {
+      "player_id": "364",
+      "name": "S. Canales",
+      "buy_price": 10575900,
+      "bid_at": "2026-12-12T16:19:46.255435+00:00"
+    }
+  },
   "activated_at": "2026-11-16T14:02:54.506417+00:00",
   "manual_ids": [
     "12900",
