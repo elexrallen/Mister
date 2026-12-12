@@ -60780,11 +60780,230 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-12T22:47:06.972997+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7679000,
+            "status": "listed"
+          },
+          {
+            "player_id": "20346",
+            "name": "G. Rodríguez",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/20346.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8340700,
+            "market_value": 8372000,
+            "status": "listed"
+          },
+          {
+            "player_id": "36048",
+            "name": "N. Tenaglia",
+            "position": "DF",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/36048.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7892300,
+            "market_value": 7936000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5332200,
+            "market_value": 5359000,
+            "status": "listed"
+          },
+          {
+            "player_id": "364",
+            "name": "S. Canales",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "364",
+          "name": "S. Canales",
+          "amount": 10575900,
+          "market_value": 10566000.0,
+          "buy_price": 10575900,
+          "threshold": 10893177,
+          "status": "ejecutada",
+          "why": "Puja 10.58M € (sube 33,000 € hoy, +30% (9,900 €)). La máquina puede llegar a 11.09M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20109905964,
+              "id_player": "364",
+              "action": "update",
+              "bid": 10575900
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 364,
+              "id_market": 20109905964,
+              "action": "update",
+              "bid": 10575900,
+              "price": 10566000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -12989055,
+                "future": -23564955,
+                "maxDebt": 44224295
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T22:48:30.821318+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7679000,
+            "status": "listed"
+          },
+          {
+            "player_id": "20346",
+            "name": "G. Rodríguez",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/20346.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8340700,
+            "market_value": 8372000,
+            "status": "listed"
+          },
+          {
+            "player_id": "36048",
+            "name": "N. Tenaglia",
+            "position": "DF",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/36048.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7892300,
+            "market_value": 7936000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5332200,
+            "market_value": 5359000,
+            "status": "listed"
+          },
+          {
+            "player_id": "364",
+            "name": "S. Canales",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "364",
+          "name": "S. Canales",
+          "amount": 10575900,
+          "market_value": 10566000.0,
+          "buy_price": 10575900,
+          "threshold": 10893177,
+          "status": "recomendada",
+          "why": "Puja 10.58M € (sube 33,000 € hoy, +30% (9,900 €)). La máquina puede llegar a 11.09M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 483,
+      "bids": 487,
       "won": 323,
       "lost": 2,
       "lists": 16,
@@ -60794,7 +61013,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 92
+          "count": 94
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -60811,8 +61030,8 @@
       ]
     },
     "d14": {
-      "bids": 805,
-      "won": 482,
+      "bids": 803,
+      "won": 476,
       "lost": 21,
       "lists": 23,
       "accepts": 13,
@@ -60821,7 +61040,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 128
+          "count": 130
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -60842,5 +61061,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T22:19:24.588851+00:00"
+  "updated_at": "2026-12-12T22:48:30.821318+00:00"
 }
