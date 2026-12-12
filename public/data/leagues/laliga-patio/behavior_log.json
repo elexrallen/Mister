@@ -59228,11 +59228,95 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-12T12:01:48.177334+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "7893",
+            "name": "A. Sivera",
+            "position": "GK",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/7893.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7495100,
+            "market_value": 7679000,
+            "status": "listed"
+          },
+          {
+            "player_id": "20346",
+            "name": "G. Rodríguez",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/20346.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 8340700,
+            "market_value": 8372000,
+            "status": "listed"
+          },
+          {
+            "player_id": "36048",
+            "name": "N. Tenaglia",
+            "position": "DF",
+            "team": "Alavés",
+            "team_id": "48",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/36048.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/48.png",
+            "buy_price": 7892300,
+            "market_value": 7936000,
+            "status": "listed"
+          },
+          {
+            "player_id": "22956",
+            "name": "S. Gómez",
+            "position": "DF",
+            "team": "Real Sociedad",
+            "team_id": "16",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/22956.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/16.png",
+            "buy_price": 4666900,
+            "market_value": 4678000,
+            "status": "listed"
+          },
+          {
+            "player_id": "69889",
+            "name": "X. Espart",
+            "position": "DF",
+            "team": "Barcelona",
+            "team_id": "3",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/69889.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/3.png",
+            "buy_price": 5332200,
+            "market_value": 5359000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 460,
+      "bids": 461,
       "won": 323,
       "lost": 2,
       "lists": 16,
@@ -59254,13 +59338,13 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 41
+          "count": 42
         }
       ]
     },
     "d14": {
-      "bids": 815,
-      "won": 515,
+      "bids": 814,
+      "won": 513,
       "lost": 21,
       "lists": 24,
       "accepts": 12,
@@ -59285,10 +59369,10 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 43
+          "count": 44
         }
       ]
     }
   },
-  "updated_at": "2026-12-12T10:47:35.346604+00:00"
+  "updated_at": "2026-12-12T12:01:48.177334+00:00"
 }
