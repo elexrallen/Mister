@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:58:31.368075+00:00",
+  "generated_at": "2026-12-13T05:46:05.018011+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 55.35,
+      "xpts_starters": 55.33,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 59.97,
+      "xpts_starters": 59.95,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 60.51,
+      "xpts_starters": 60.5,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 61.49,
+      "xpts_starters": 61.47,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 57.15,
+      "xpts_starters": 57.13,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 51.58,
+      "xpts_starters": 51.56,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 58.87,
+      "xpts_starters": 58.85,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 59.69,
+      "xpts_starters": 59.68,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -441,7 +441,7 @@
       "team": "Deportivo",
       "team_id": "6",
       "ep_score": 67.9,
-      "xpts": 6.25,
+      "xpts": 6.24,
       "price": 12999000.0,
       "status": "keep",
       "delta_5d": 0.0102,
@@ -475,7 +475,7 @@
       "team": "Real Madrid",
       "team_id": "15",
       "ep_score": 12.9,
-      "xpts": 4.84,
+      "xpts": 4.83,
       "price": 17034000.0,
       "status": "keep",
       "delta_5d": -0.0007,
@@ -955,7 +955,7 @@
       "team": "Deportivo",
       "team_id": "6",
       "ep_score": 67.9,
-      "xpts": 6.25,
+      "xpts": 6.24,
       "price": 12999000.0,
       "status": "keep",
       "delta_5d": 0.0102,
@@ -989,7 +989,7 @@
       "team": "Real Madrid",
       "team_id": "15",
       "ep_score": 12.9,
-      "xpts": 4.84,
+      "xpts": 4.83,
       "price": 17034000.0,
       "status": "keep",
       "delta_5d": -0.0007,
@@ -1166,7 +1166,7 @@
     "n_free": 254,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 8.03022177
+    "hours_to_jornada": 7.237545779722223
   },
   "finance": {
     "ok": false,
@@ -1493,7 +1493,7 @@
         "team": "Deportivo",
         "team_id": "6",
         "ep_score": 67.9,
-        "xpts": 6.25,
+        "xpts": 6.24,
         "price": 12999000.0,
         "status": "keep",
         "delta_5d": 0.0102,
@@ -1527,7 +1527,7 @@
         "team": "Real Madrid",
         "team_id": "15",
         "ep_score": 12.9,
-        "xpts": 4.84,
+        "xpts": 4.83,
         "price": 17034000.0,
         "status": "keep",
         "delta_5d": -0.0007,
@@ -1864,12 +1864,12 @@
     ]
   },
   "totals": {
-    "ep_sum": 67.97,
-    "ep_sum_starters": 61.49,
-    "xpts_starters": 61.49,
-    "xpts_total": 67.97,
-    "xpts_ceiling": 77.96,
-    "xpts_yours": 61.49,
+    "ep_sum": 67.95,
+    "ep_sum_starters": 61.47,
+    "xpts_starters": 61.47,
+    "xpts_total": 67.95,
+    "xpts_ceiling": 78.14,
+    "xpts_yours": 61.47,
     "cost_sum": 197472000.0,
     "net_buys": 0.0,
     "slots_filled": 15,
@@ -1913,8 +1913,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 67.97,
-    "ep_sum_starters": 61.49,
+    "ep_sum": 67.95,
+    "ep_sum_starters": 61.47,
     "mode": "ko",
     "formation": "3-5-2",
     "xi_rule": "formación 3-5-2 · once por xPts · 15 al KO",
