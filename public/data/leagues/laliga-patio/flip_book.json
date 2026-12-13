@@ -309,16 +309,17 @@
       "opened_at": "2026-12-12T04:18:03.757512+00:00",
       "status": "listed",
       "listed": true
-    }
-  },
-  "watches": {
+    },
     "364": {
       "player_id": "364",
-      "name": "S. Canales",
+      "name": "S. Canales 💥",
       "buy_price": 10575900,
-      "bid_at": "2026-12-13T02:23:29.270749+00:00"
+      "opened_at": "2026-12-13T04:18:12.855452+00:00",
+      "status": "listed",
+      "listed": true
     }
   },
+  "watches": {},
   "activated_at": "2026-11-16T14:02:54.506417+00:00",
   "manual_ids": [
     "12900",
