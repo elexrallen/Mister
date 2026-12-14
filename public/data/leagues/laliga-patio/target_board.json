@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:59:33.300013+00:00",
+  "generated_at": "2026-12-14T16:20:10.439861+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -117,13 +117,13 @@
     }
   ],
   "balance": 0.0,
-  "squad_value": 282782000.0,
+  "squad_value": 277344000.0,
   "wealth": {
     "balance": 0.0,
-    "squad_value": 282782000.0,
-    "total": 282782000.0,
+    "squad_value": 277344000.0,
+    "total": 277344000.0,
     "liquidity_floor": 0.0,
-    "budget_cap": 282782000.0
+    "budget_cap": 277344000.0
   },
   "perfect_squad": [
     {
@@ -1159,19 +1159,19 @@
     "cash_lag_hours": 12.0,
     "settle_before_ko": false,
     "sale_limit": 5,
-    "sale_remaining": 0,
-    "max_debt": 47130545.0,
-    "bid_cap": 47130545.0,
+    "sale_remaining": 1,
+    "max_debt": 51480945.0,
+    "bid_cap": 51480945.0,
     "max_squad": 25,
-    "n_free": 201,
+    "n_free": 202,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 5.012926018611111
+    "hours_to_jornada": 3.6645200216666667
   },
   "finance": {
     "ok": false,
     "cost": 0,
-    "proceeds": 69460000.0,
+    "proceeds": 64022000.0,
     "peak": 0.0,
     "covers_with_sales": false,
     "reason": "sale_limit"
@@ -1743,23 +1743,6 @@
         "cash_lag_hours": 24.0
       },
       {
-        "player_id": "69889",
-        "name": "X. Espart",
-        "position": "DF",
-        "ep_score": 15.3,
-        "xpts": 0.13,
-        "price": 5438000.0,
-        "delta_5d": 0.0067,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~5,438,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 5438000.0,
-        "expected_proceeds": 5438000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "431",
         "name": "J. Cancelo",
         "position": "DF",
@@ -1875,7 +1858,7 @@
     "slots_filled": 15,
     "slots_target": 15,
     "flex": 0,
-    "sell_to_fund": 69460000.0,
+    "sell_to_fund": 64022000.0,
     "funded": false,
     "formation": "3-4-3",
     "ideal_buy_cost": 0.0,
@@ -1909,7 +1892,7 @@
     "incomplete": false,
     "keep": 15,
     "buy": 0,
-    "sell": 10,
+    "sell": 9,
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
