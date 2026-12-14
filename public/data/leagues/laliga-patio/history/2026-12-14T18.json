@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "captured_at": "2026-12-14T18:03:39.325652+00:00",
+  "captured_at": "2026-12-14T18:20:06.789766+00:00",
   "cycle_hour_utc": 18,
   "league_slug": "laliga-patio",
   "jornada": 16,
@@ -6519,10 +6519,10 @@
         "name": "J. Salinas"
       },
       {
-        "player_id": "59476",
+        "player_id": "18186",
         "action": "sell",
-        "price": 15070000.0,
-        "name": "J. Álvarez"
+        "price": 6236000.0,
+        "name": "J. Koundé 💥"
       },
       {
         "player_id": "29402",
@@ -6658,6 +6658,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 78.9
+    "pipeline_seconds": 79.9
   }
 }
