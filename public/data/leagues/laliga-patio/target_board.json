@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:18:23.142197+00:00",
+  "generated_at": "2026-12-15T10:18:19.570491+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -116,14 +116,14 @@
       "cost": 0
     }
   ],
-  "balance": 0.0,
+  "balance": 1812345.0,
   "squad_value": 263646000.0,
   "wealth": {
-    "balance": 0.0,
+    "balance": 1812345.0,
     "squad_value": 263646000.0,
-    "total": 263646000.0,
+    "total": 265458345.0,
     "liquidity_floor": 0.0,
-    "budget_cap": 263646000.0
+    "budget_cap": 265458345.0
   },
   "perfect_squad": [
     {
@@ -1160,8 +1160,8 @@
     "settle_before_ko": false,
     "sale_limit": 5,
     "sale_remaining": 3,
-    "max_debt": 63323845.0,
-    "bid_cap": 63323845.0,
+    "max_debt": 67723845.0,
+    "bid_cap": 67723845.0,
     "max_squad": 25,
     "n_free": 188,
     "s_on_board": 0,
@@ -1172,7 +1172,7 @@
     "ok": false,
     "cost": 0,
     "proceeds": 51939000.0,
-    "peak": 0.0,
+    "peak": -1812345.0,
     "covers_with_sales": false,
     "reason": "sale_limit"
   },
@@ -1840,7 +1840,7 @@
   },
   "daily_patches": [],
   "cash_reserved": 0.0,
-  "residual_after_reserve": 0.0,
+  "residual_after_reserve": 1812345.0,
   "primary_targets": [],
   "aspirational_targets": [],
   "slots": [],
