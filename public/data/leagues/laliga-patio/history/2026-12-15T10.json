@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "captured_at": "2026-12-15T10:18:20.204414+00:00",
+  "captured_at": "2026-12-15T10:23:22.187585+00:00",
   "cycle_hour_utc": 10,
   "league_slug": "laliga-patio",
   "jornada": 16,
@@ -6558,16 +6558,16 @@
         "name": "P. Ratkov"
       },
       {
-        "player_id": "17453",
+        "player_id": "59476",
         "action": "sell",
-        "price": 5658000.0,
-        "name": "F. De Jong"
+        "price": 15016000.0,
+        "name": "J. Álvarez"
       },
       {
-        "player_id": "68497",
+        "player_id": "51135",
         "action": "sell",
-        "price": 629000.0,
-        "name": "S. Boselli"
+        "price": 13493000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "12915",
@@ -6691,6 +6691,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 116.0
+    "pipeline_seconds": 122.8
   }
 }
