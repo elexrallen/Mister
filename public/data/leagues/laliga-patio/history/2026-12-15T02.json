@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "captured_at": "2026-12-15T02:20:22.180886+00:00",
+  "captured_at": "2026-12-15T02:47:16.569936+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "laliga-patio",
   "jornada": 16,
@@ -6543,10 +6543,10 @@
         "name": "J. Salinas"
       },
       {
-        "player_id": "59476",
+        "player_id": "17453",
         "action": "sell",
-        "price": 15070000.0,
-        "name": "J. Álvarez"
+        "price": 5738000.0,
+        "name": "F. De Jong"
       },
       {
         "player_id": "29402",
@@ -6682,6 +6682,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 88.2
+    "pipeline_seconds": 56.1
   }
 }
