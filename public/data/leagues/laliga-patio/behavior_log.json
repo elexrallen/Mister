@@ -67513,6 +67513,45 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-15T05:43:59.790524+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "364",
+            "name": "S. Canales 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/364.png",
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": 10660000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9960100,
+            "market_value": 9976000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -67540,12 +67579,12 @@
       ]
     },
     "d14": {
-      "bids": 745,
+      "bids": 744,
       "won": 426,
       "lost": 33,
-      "lists": 20,
-      "accepts": 16,
-      "profit": 7182180,
+      "lists": 19,
+      "accepts": 15,
+      "profit": 6777420,
       "short_offers": 4,
       "top_skips": [
         {
@@ -67558,7 +67597,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 84
+          "count": 83
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -67571,5 +67610,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T04:19:47.111838+00:00"
+  "updated_at": "2026-12-15T05:43:59.790524+00:00"
 }
