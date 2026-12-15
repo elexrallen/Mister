@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "captured_at": "2026-12-15T22:13:51.948267+00:00",
+  "captured_at": "2026-12-15T22:19:38.609532+00:00",
   "cycle_hour_utc": 22,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6342,16 +6342,16 @@
         "name": "Á. Recio"
       },
       {
-        "player_id": "59476",
-        "action": "sell",
-        "price": 15016000.0,
-        "name": "J. Álvarez"
-      },
-      {
         "player_id": "18186",
         "action": "sell",
         "price": 6355000.0,
         "name": "J. Koundé 💥"
+      },
+      {
+        "player_id": "70255",
+        "action": "sell",
+        "price": 1752000.0,
+        "name": "I. Luque 💥"
       },
       {
         "player_id": "70935",
@@ -6475,6 +6475,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 61.4
+    "pipeline_seconds": 67.5
   }
 }
