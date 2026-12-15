@@ -67552,6 +67552,45 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-15T06:18:25.909881+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "364",
+            "name": "S. Canales 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/364.png",
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": 10660000,
+            "status": "listed"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9960100,
+            "market_value": 9976000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -67610,5 +67649,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T05:43:59.790524+00:00"
+  "updated_at": "2026-12-15T06:18:25.909881+00:00"
 }
