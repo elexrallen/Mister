@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "captured_at": "2026-12-16T02:19:34.299436+00:00",
+  "captured_at": "2026-12-16T02:42:52.256764+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6342,16 +6342,16 @@
         "name": "Á. Recio"
       },
       {
-        "player_id": "17453",
-        "action": "sell",
-        "price": 5658000.0,
-        "name": "F. De Jong"
-      },
-      {
         "player_id": "59476",
         "action": "sell",
         "price": 15016000.0,
         "name": "J. Álvarez"
+      },
+      {
+        "player_id": "51135",
+        "action": "sell",
+        "price": 13493000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "70935",
@@ -6475,6 +6475,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 65.1
+    "pipeline_seconds": 61.3
   }
 }
