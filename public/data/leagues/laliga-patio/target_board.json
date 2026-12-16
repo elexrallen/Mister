@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:42:51.727595+00:00",
+  "generated_at": "2026-12-16T04:00:38.286181+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -403,7 +403,7 @@
       "position": "MF",
       "role": "starter",
       "player_id": "4836173",
-      "name": "F. Correia 💥",
+      "name": "F. Correia",
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 45.7,
@@ -917,7 +917,7 @@
       "position": "MF",
       "role": "starter",
       "player_id": "4836173",
-      "name": "F. Correia 💥",
+      "name": "F. Correia",
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 45.7,
@@ -1166,7 +1166,7 @@
     "n_free": 190,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 82.28636362027778
+    "hours_to_jornada": 80.99024315972223
   },
   "finance": {
     "ok": false,
@@ -1455,7 +1455,7 @@
         "position": "MF",
         "role": "starter",
         "player_id": "4836173",
-        "name": "F. Correia 💥",
+        "name": "F. Correia",
         "team": "Sevilla",
         "team_id": "17",
         "ep_score": 45.7,
