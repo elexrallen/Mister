@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:43:19.371036+00:00",
+  "generated_at": "2026-12-16T16:19:32.763787+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -117,13 +117,13 @@
     }
   ],
   "balance": 0.0,
-  "squad_value": 279316000.0,
+  "squad_value": 288304000.0,
   "wealth": {
     "balance": 0.0,
-    "squad_value": 279316000.0,
-    "total": 279316000.0,
+    "squad_value": 288304000.0,
+    "total": 288304000.0,
     "liquidity_floor": 0.0,
-    "budget_cap": 279316000.0
+    "budget_cap": 288304000.0
   },
   "perfect_squad": [
     {
@@ -1159,19 +1159,19 @@
     "cash_lag_hours": 12.0,
     "settle_before_ko": true,
     "sale_limit": 5,
-    "sale_remaining": 1,
-    "max_debt": 48455245.0,
-    "bid_cap": 48455245.0,
+    "sale_remaining": 0,
+    "max_debt": 50702245.0,
+    "bid_cap": 50702245.0,
     "max_squad": 25,
-    "n_free": 193,
+    "n_free": 186,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 69.27850577972222
+    "hours_to_jornada": 68.67502778416667
   },
   "finance": {
     "ok": false,
     "cost": 0,
-    "proceeds": 76018000.0,
+    "proceeds": 85006000.0,
     "peak": 0.0,
     "covers_with_sales": false,
     "reason": "sale_limit"
@@ -1710,7 +1710,7 @@
       },
       {
         "player_id": "14911",
-        "name": "Á. García",
+        "name": "Á. García 💥",
         "position": "MF",
         "ep_score": 55.2,
         "xpts": 0.13,
@@ -1760,6 +1760,23 @@
         "cash_lag_hours": 24.0
       },
       {
+        "player_id": "40166",
+        "name": "A. Tchouaméni",
+        "position": "MF",
+        "ep_score": 39.6,
+        "xpts": 2.07,
+        "price": 8988000.0,
+        "delta_5d": 0.0036,
+        "value_note": "stable",
+        "why": "Fuera del 15 al KO · lista a ~8,988,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
+        "list_at": 8988000.0,
+        "expected_proceeds": 8988000.0,
+        "buyer_channel": "system",
+        "settlement": "market_cycle",
+        "cycle_hours": 24.0,
+        "cash_lag_hours": 24.0
+      },
+      {
         "player_id": "51135",
         "name": "P. Barrios",
         "position": "MF",
@@ -1778,7 +1795,7 @@
       },
       {
         "player_id": "66706",
-        "name": "J. Hernandez",
+        "name": "J. Hernandez 💥",
         "position": "MF",
         "ep_score": 57.7,
         "xpts": 3.75,
@@ -1858,7 +1875,7 @@
     "slots_filled": 15,
     "slots_target": 15,
     "flex": 0,
-    "sell_to_fund": 76018000.0,
+    "sell_to_fund": 85006000.0,
     "funded": false,
     "formation": "3-4-3",
     "ideal_buy_cost": 0.0,
@@ -1874,7 +1891,7 @@
   },
   "daily_patches": [],
   "cash_reserved": 0.0,
-  "residual_after_reserve": 76018000.0,
+  "residual_after_reserve": 85006000.0,
   "primary_targets": [],
   "aspirational_targets": [],
   "slots": [],
@@ -1892,7 +1909,7 @@
     "incomplete": false,
     "keep": 15,
     "buy": 0,
-    "sell": 9,
+    "sell": 10,
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
