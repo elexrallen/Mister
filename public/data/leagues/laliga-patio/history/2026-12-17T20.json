@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "captured_at": "2026-12-17T20:18:19.701065+00:00",
+  "captured_at": "2026-12-17T20:51:50.180513+00:00",
   "cycle_hour_utc": 20,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6183,28 +6183,28 @@
         "name": "S. Boselli"
       },
       {
-        "player_id": "59382",
-        "action": "buy_now",
-        "price": 8197000.0,
-        "name": "N. Pépé"
-      },
-      {
         "player_id": "59476",
         "action": "sell",
         "price": 14933000.0,
         "name": "J. Álvarez"
       },
       {
+        "player_id": "59382",
+        "action": "buy_now",
+        "price": 8197000.0,
+        "name": "N. Pépé"
+      },
+      {
+        "player_id": "17453",
+        "action": "sell",
+        "price": 5537000.0,
+        "name": "F. De Jong"
+      },
+      {
         "player_id": "40089",
         "action": "buy_now",
         "price": 1371000.0,
         "name": "U. Sadiq"
-      },
-      {
-        "player_id": "431",
-        "action": "sell",
-        "price": 9720000.0,
-        "name": "J. Cancelo"
       },
       {
         "player_id": "68259",
@@ -6328,6 +6328,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 109.8
+    "pipeline_seconds": 105.9
   }
 }
