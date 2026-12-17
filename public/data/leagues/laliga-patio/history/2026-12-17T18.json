@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "captured_at": "2026-12-17T18:07:44.312254+00:00",
+  "captured_at": "2026-12-17T18:18:44.051465+00:00",
   "cycle_hour_utc": 18,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -424,6 +424,7 @@
     "4947927": 10833000.0,
     "65704": 11743000.0,
     "17290": 13685000.0,
+    "71616": 15912000.0,
     "62904": 19647000.0,
     "25867": 5979000.0,
     "52375": 24998000.0,
@@ -6200,10 +6201,10 @@
         "name": "U. Sadiq"
       },
       {
-        "player_id": "17453",
+        "player_id": "70255",
         "action": "sell",
-        "price": 5537000.0,
-        "name": "F. De Jong"
+        "price": 1886000.0,
+        "name": "I. Luque 💥"
       },
       {
         "player_id": "68259",
@@ -6230,16 +6231,16 @@
         "name": "Raphinha"
       },
       {
-        "player_id": "52375",
-        "action": "scout",
-        "price": 24998000.0,
-        "name": "L. Yamal"
-      },
-      {
         "player_id": "55009",
         "action": "scout",
         "price": 20417000.0,
         "name": "Fermín López"
+      },
+      {
+        "player_id": "1385821",
+        "action": "scout",
+        "price": 12378000.0,
+        "name": "Cristian Romero"
       },
       {
         "player_id": "70940",
@@ -6327,6 +6328,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 142.6
+    "pipeline_seconds": 124.5
   }
 }
