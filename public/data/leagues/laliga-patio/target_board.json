@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:33:47.092184+00:00",
+  "generated_at": "2026-12-17T23:56:45.379069+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1163,10 +1163,10 @@
     "max_debt": 65241615.0,
     "bid_cap": 65241615.0,
     "max_squad": 25,
-    "n_free": 190,
+    "n_free": 189,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 38.44275719
+    "hours_to_jornada": 37.05959025083334
   },
   "finance": {
     "ok": false,
@@ -1746,8 +1746,8 @@
         "player_id": "40166",
         "name": "A. Tchouaméni",
         "position": "MF",
-        "ep_score": 39.6,
-        "xpts": 2.07,
+        "ep_score": 32.6,
+        "xpts": 1.94,
         "price": 9077000.0,
         "delta_5d": 0.0099,
         "value_note": "stable",
