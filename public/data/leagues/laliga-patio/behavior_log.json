@@ -75832,11 +75832,95 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-17T08:18:10.130409+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9077000,
+            "status": "listed"
+          },
+          {
+            "player_id": "65704",
+            "name": "G. Mikautadze 💥",
+            "position": "FW",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65704.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 11599500,
+            "market_value": 11743000,
+            "status": "listed"
+          },
+          {
+            "player_id": "66706",
+            "name": "J. Hernandez 💥",
+            "position": "MF",
+            "team": "Espanyol",
+            "team_id": "8",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/66706.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png",
+            "buy_price": 6093200,
+            "market_value": 6263000,
+            "status": "listed"
+          },
+          {
+            "player_id": "364",
+            "name": "S. Canales 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/364.png",
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": 10749000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García 💥",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 6970600,
+            "market_value": 7173000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 405,
+      "bids": 404,
       "won": 227,
       "lost": 3,
       "lists": 10,
@@ -75850,7 +75934,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 82
+          "count": 81
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -75859,7 +75943,7 @@
       ]
     },
     "d14": {
-      "bids": 829,
+      "bids": 830,
       "won": 510,
       "lost": 35,
       "lists": 23,
@@ -75873,7 +75957,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 104
+          "count": 105
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -75890,5 +75974,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-17T06:42:55.022741+00:00"
+  "updated_at": "2026-12-17T08:18:10.130409+00:00"
 }
