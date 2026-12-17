@@ -2,121 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-17T03:05:35.208268+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 3,
-        "eligible": 3
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "25621",
-          "name": "A. Rațiu",
-          "amount": 7811200,
-          "market_value": 7774000.0,
-          "buy_price": 7811200,
-          "threshold": 8045536,
-          "status": "ejecutada",
-          "why": "Puja 7.81M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.16M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19813377720,
-              "id_player": "25621",
-              "action": "update",
-              "bid": 7811200
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 25621,
-              "id_market": 19813377720,
-              "action": "update",
-              "bid": 7811200,
-              "price": 7774000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -25304926,
-                "future": -33116126,
-                "maxDebt": 26424624
-              }
-            }
-          },
-          "result": "perdida"
-        },
-        {
-          "kind": "bid",
-          "player_id": "22601",
-          "name": "Pepelu",
-          "amount": 6978600,
-          "status": "descartada",
-          "why": "sin plaza",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "48203",
-          "name": "R. Terrats",
-          "amount": 5741400,
-          "status": "descartada",
-          "why": "sin plaza",
-          "result": "perdida"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-17T03:15:49.405636+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 3,
-        "eligible": 3
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "25621",
-          "name": "A. Rațiu",
-          "amount": 7811200,
-          "market_value": 7774000.0,
-          "buy_price": 7811200,
-          "threshold": 8045536,
-          "status": "recomendada",
-          "why": "Puja 7.81M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.16M €.",
-          "result": "perdida"
-        },
-        {
-          "kind": "bid",
-          "player_id": "22601",
-          "name": "Pepelu",
-          "amount": 6978600,
-          "status": "descartada",
-          "why": "sin plaza",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "48203",
-          "name": "R. Terrats",
-          "amount": 5741400,
-          "status": "descartada",
-          "why": "sin plaza",
-          "result": "perdida"
-        }
-      ]
-    },
-    {
       "at": "2026-11-17T08:30:19.103904+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -75461,25 +75346,343 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-17T04:18:09.465616+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9077000,
+            "status": "listed"
+          },
+          {
+            "player_id": "65704",
+            "name": "G. Mikautadze 💥",
+            "position": "FW",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65704.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 11599500,
+            "market_value": 11743000,
+            "status": "listed"
+          },
+          {
+            "player_id": "66706",
+            "name": "J. Hernandez 💥",
+            "position": "MF",
+            "team": "Espanyol",
+            "team_id": "8",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/66706.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png",
+            "buy_price": 6093200,
+            "market_value": 6263000,
+            "status": "listed"
+          },
+          {
+            "player_id": "364",
+            "name": "S. Canales 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/364.png",
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": 10749000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García 💥",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 6970600,
+            "market_value": 7173000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "65704",
+          "name": "G. Mikautadze 💥",
+          "amount": 11202240,
+          "market_value": 11743000,
+          "buy_price": 11599500,
+          "threshold": 11860430,
+          "status": "ejecutada",
+          "why": "Oferta 11.2M € no llega a 11.86M € (valor de mercado 11.74M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20155686364
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 65704,
+              "offers": {
+                "pending": 4,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797566400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "14911",
+          "name": "Á. García 💥",
+          "amount": 6916840,
+          "market_value": 7173000,
+          "buy_price": 6970600,
+          "threshold": 7244730,
+          "status": "ejecutada",
+          "why": "Oferta 6.92M € no llega a 7.24M € (valor de mercado 7.17M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20155686365
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 14911,
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797566400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 8538600,
+          "market_value": 9077000,
+          "buy_price": 8997600,
+          "threshold": 9167770,
+          "status": "ejecutada",
+          "why": "Oferta 8.54M € no llega a 9.17M € (valor de mercado 9.08M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20155686371
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797566400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "66706",
+          "name": "J. Hernandez 💥",
+          "amount": 5918400,
+          "market_value": 6263000,
+          "buy_price": 6093200,
+          "threshold": 6325630,
+          "status": "ejecutada",
+          "why": "Oferta 5.92M € no llega a 6.33M € (valor de mercado 6.26M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20155686367
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 66706,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797566400
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "364",
+          "name": "S. Canales 💥",
+          "amount": 10172600,
+          "market_value": 10749000,
+          "buy_price": 10575900,
+          "threshold": 10856490,
+          "status": "ejecutada",
+          "why": "Oferta 10.17M € no llega a 10.86M € (valor de mercado 10.75M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20155686368
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 364,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797566400
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T04:19:16.544069+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9077000,
+            "status": "listed"
+          },
+          {
+            "player_id": "65704",
+            "name": "G. Mikautadze 💥",
+            "position": "FW",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/65704.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 11599500,
+            "market_value": 11743000,
+            "status": "listed"
+          },
+          {
+            "player_id": "66706",
+            "name": "J. Hernandez 💥",
+            "position": "MF",
+            "team": "Espanyol",
+            "team_id": "8",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/66706.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png",
+            "buy_price": 6093200,
+            "market_value": 6263000,
+            "status": "listed"
+          },
+          {
+            "player_id": "364",
+            "name": "S. Canales 💥",
+            "position": "MF",
+            "team": "Racing",
+            "team_id": "1490",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/364.png",
+            "team_logo_url": null,
+            "buy_price": 10575900,
+            "market_value": 10749000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García 💥",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 6970600,
+            "market_value": 7173000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 412,
-      "won": 231,
+      "bids": 407,
+      "won": 227,
       "lost": 3,
-      "lists": 12,
+      "lists": 10,
       "accepts": 9,
       "profit": 4125100,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 98
+          "count": 96
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 83
+          "count": 84
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -75488,7 +75691,7 @@
       ]
     },
     "d14": {
-      "bids": 829,
+      "bids": 831,
       "won": 512,
       "lost": 37,
       "lists": 23,
@@ -75502,7 +75705,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 100
+          "count": 102
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -75519,5 +75722,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-17T02:52:31.823202+00:00"
+  "updated_at": "2026-12-17T04:19:16.544069+00:00"
 }
