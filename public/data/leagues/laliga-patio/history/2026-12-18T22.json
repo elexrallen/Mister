@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "captured_at": "2026-12-18T22:18:10.288126+00:00",
+  "captured_at": "2026-12-18T22:30:03.970804+00:00",
   "cycle_hour_utc": 22,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6183,10 +6183,10 @@
         "name": "Á. Recio"
       },
       {
-        "player_id": "59476",
+        "player_id": "431",
         "action": "sell",
-        "price": 14901000.0,
-        "name": "J. Álvarez"
+        "price": 9699000.0,
+        "name": "J. Cancelo"
       },
       {
         "player_id": "68497",
@@ -6316,6 +6316,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 104.6
+    "pipeline_seconds": 118.4
   }
 }
