@@ -76522,12 +76522,68 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T10:52:40.659196+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9172000,
+            "status": "listed"
+          },
+          {
+            "player_id": "66706",
+            "name": "J. Hernandez 💥",
+            "position": "MF",
+            "team": "Espanyol",
+            "team_id": "8",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/66706.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png",
+            "buy_price": 6093200,
+            "market_value": 6362000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "364",
+          "name": "S. Canales",
+          "amount": 10838700,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 9643600,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 417,
-      "won": 213,
+      "bids": 415,
+      "won": 209,
       "lost": 3,
       "lists": 10,
       "accepts": 11,
@@ -76544,11 +76600,11 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 28
+          "count": 24
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 14
+          "count": 16
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -76557,9 +76613,9 @@
       ]
     },
     "d14": {
-      "bids": 802,
-      "won": 487,
-      "lost": 12,
+      "bids": 798,
+      "won": 485,
+      "lost": 10,
       "lists": 23,
       "accepts": 18,
       "profit": 8921880,
@@ -76575,18 +76631,18 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 60
+          "count": 54
         },
         {
           "why": "sin caja",
           "count": 48
         },
         {
-          "why": "modo proteger: sin reventa nueva",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
           "count": 16
         }
       ]
     }
   },
-  "updated_at": "2026-12-18T10:18:09.309301+00:00"
+  "updated_at": "2026-12-18T10:52:40.659196+00:00"
 }
