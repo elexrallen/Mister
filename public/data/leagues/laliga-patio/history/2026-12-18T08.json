@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "captured_at": "2026-12-18T08:18:03.240102+00:00",
+  "captured_at": "2026-12-18T08:50:42.484607+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6187,16 +6187,16 @@
         "name": "S. Cardona"
       },
       {
-        "player_id": "18186",
+        "player_id": "431",
         "action": "sell",
-        "price": 6742000.0,
-        "name": "J. Koundé 💥"
+        "price": 9699000.0,
+        "name": "J. Cancelo"
       },
       {
-        "player_id": "51135",
+        "player_id": "59476",
         "action": "sell",
-        "price": 13418000.0,
-        "name": "P. Barrios"
+        "price": 14901000.0,
+        "name": "J. Álvarez"
       },
       {
         "player_id": "8953",
@@ -6314,6 +6314,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 100.4
+    "pipeline_seconds": 105.8
   }
 }

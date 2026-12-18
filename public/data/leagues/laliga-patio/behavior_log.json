@@ -2,206 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-18T08:22:30.467843+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "renew_offer",
-          "player_id": "3728",
-          "name": "M. Roca",
-          "amount": 8212400,
-          "market_value": 8445000.0,
-          "buy_price": 8407000,
-          "threshold": 8659210,
-          "status": "ejecutada",
-          "why": "Oferta 8.21M € no supera 8.66M € (compra 8.41M € + 3%). Se renueva el listado.",
-          "request": {
-            "path": "/ajax/resale",
-            "data": {
-              "id_market": 19828377730
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 3728,
-              "offers": {
-                "pending": 2,
-                "accept": 0,
-                "decline": 0
-              },
-              "ends": 1795060800
-            }
-          }
-        },
-        {
-          "kind": "renew_offer",
-          "player_id": "1713",
-          "name": "F. Lejeune",
-          "amount": 5725440,
-          "market_value": 6024000.0,
-          "buy_price": 5983800,
-          "threshold": 6163314,
-          "status": "ejecutada",
-          "why": "Oferta 5.73M € no supera 6.16M € (compra 5.98M € + 3%). Se renueva el listado.",
-          "request": {
-            "path": "/ajax/resale",
-            "data": {
-              "id_market": 19828377729
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 1713,
-              "offers": {
-                "pending": 1,
-                "accept": 0,
-                "decline": 0
-              },
-              "ends": 1795060800
-            }
-          }
-        },
-        {
-          "kind": "renew_offer",
-          "player_id": "65347",
-          "name": "R. Veiga",
-          "amount": 9871000,
-          "market_value": 9829000.0,
-          "buy_price": 9937200,
-          "threshold": 10235316,
-          "status": "ejecutada",
-          "why": "Oferta 9.87M € no supera 10.24M € (compra 9.94M € + 3%). Se renueva el listado.",
-          "request": {
-            "path": "/ajax/resale",
-            "data": {
-              "id_market": 19828377728
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 65347,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              },
-              "ends": 1795060800
-            }
-          }
-        },
-        {
-          "kind": "list_for_sale",
-          "player_id": "25867",
-          "name": "A. Blanco",
-          "amount": 5131000,
-          "market_value": 5131000.0,
-          "buy_price": 5035600,
-          "threshold": null,
-          "status": "ejecutada",
-          "why": "Listar a 5.13M € para que la máquina oferte en el siguiente ciclo.",
-          "request": {
-            "path": "/ajax/sale",
-            "data": {
-              "id_player": "25867",
-              "action": "sale",
-              "price": 5131000
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 25867,
-              "id_market": 19832530044,
-              "action": "sale",
-              "price": 5131000,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              }
-            }
-          }
-        },
-        {
-          "kind": "list_for_sale",
-          "player_id": "29223",
-          "name": "M. Soriano 💥",
-          "amount": 11627000,
-          "market_value": 11627000.0,
-          "buy_price": 11578200,
-          "threshold": null,
-          "status": "ejecutada",
-          "why": "Listar a 11.63M € para que la máquina oferte en el siguiente ciclo.",
-          "request": {
-            "path": "/ajax/sale",
-            "data": {
-              "id_player": "29223",
-              "action": "sale",
-              "price": 11627000
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 29223,
-              "id_market": 19832530048,
-              "action": "sale",
-              "price": 11627000,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              }
-            }
-          }
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "sale_limit agotado: no se abren pujas nuevas"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-18T08:32:00.049648+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "sale_limit agotado: no se abren pujas nuevas"
-        }
-      ]
-    },
-    {
       "at": "2026-11-18T15:44:53.749763+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -76610,12 +76410,68 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T08:50:42.091580+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9172000,
+            "status": "listed"
+          },
+          {
+            "player_id": "66706",
+            "name": "J. Hernandez 💥",
+            "position": "MF",
+            "team": "Espanyol",
+            "team_id": "8",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/66706.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png",
+            "buy_price": 6093200,
+            "market_value": 6362000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "364",
+          "name": "S. Canales",
+          "amount": 10838700,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "22601",
+          "name": "Pepelu",
+          "amount": 9643600,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 417,
-      "won": 217,
+      "won": 215,
       "lost": 3,
       "lists": 10,
       "accepts": 11,
@@ -76632,7 +76488,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 32
+          "count": 30
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -76640,14 +76496,14 @@
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 10
+          "count": 12
         }
       ]
     },
     "d14": {
-      "bids": 801,
-      "won": 488,
-      "lost": 13,
+      "bids": 800,
+      "won": 487,
+      "lost": 12,
       "lists": 23,
       "accepts": 18,
       "profit": 8921880,
@@ -76663,7 +76519,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 63
+          "count": 60
         },
         {
           "why": "sin caja",
@@ -76676,5 +76532,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T08:18:02.841020+00:00"
+  "updated_at": "2026-12-18T08:50:42.091580+00:00"
 }
