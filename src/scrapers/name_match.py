@@ -18,14 +18,22 @@ def strip_accents(text: str) -> str:
     return "".join(c for c in nk if not unicodedata.combining(c))
 
 
-def normalize_name(name: str) -> str:
+_NAME_NOISE = {"jr", "junior", "sr", "ii", "iii"}
+
+
+def normalize_name(name: str, *, keep_suffix: bool = False) -> str:
     n = strip_accents(name or "").lower().strip()
     n = n.replace(".", " ")
     n = re.sub(r"[^a-z0-9\s\-']", " ", n)
     n = re.sub(r"\s+", " ", n).strip()
-    # Quitar tokens ruidosos
-    noise = {"jr", "junior", "sr", "ii", "iii"}
-    parts = [p for p in n.split() if p not in noise]
+    raw_parts = ["junior" if p == "jr" else p for p in n.split()]
+    if keep_suffix:
+        return " ".join(raw_parts)
+    # Quitar tokens ruidosos… salvo que solo quede una inicial: Mister
+    # escribe «V. Júnior» y sin el sufijo no hay con qué cruzar.
+    parts = [p for p in raw_parts if p not in _NAME_NOISE]
+    if not parts or (len(parts) == 1 and len(parts[0]) == 1):
+        return " ".join(raw_parts)
     return " ".join(parts)
 
 
@@ -163,8 +171,12 @@ def match_player(
         has_prob = int(cand.get("lineup_prob") is not None)
         return (len(c_parts), has_ff, has_prob)
 
+    # «v junior»: el sufijo es el apellido de Mister; comparar con el del
+    # candidato sin quitárselo («vinicius junior»).
+    keep_suffix = bool(t_surname in _NAME_NOISE)
+
     for cand in candidates:
-        cname = normalize_name(str(cand.get("name") or ""))
+        cname = normalize_name(str(cand.get("name") or ""), keep_suffix=keep_suffix)
         if not cname:
             continue
         c_initial, c_surname, c_parts = _split_initial_surname(cname)
