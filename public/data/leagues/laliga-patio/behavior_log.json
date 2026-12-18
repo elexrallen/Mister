@@ -2,28 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-18T15:44:53.749763+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 5,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "sale_limit agotado: no se abren pujas nuevas"
-        }
-      ]
-    },
-    {
       "at": "2026-11-18T17:07:24.345309+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -76746,16 +76724,203 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T16:18:27.392895+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9172000,
+            "status": "listed"
+          },
+          {
+            "player_id": "66706",
+            "name": "J. Hernandez 💥",
+            "position": "MF",
+            "team": "Espanyol",
+            "team_id": "8",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/66706.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/8.png",
+            "buy_price": 6093200,
+            "market_value": 6362000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 8713400,
+          "market_value": 9172000,
+          "buy_price": 8997600,
+          "threshold": 9447160,
+          "status": "ejecutada",
+          "why": "Oferta 8.71M € no llega a 9.45M € (valor de mercado 9.17M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20172521472
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797696000
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "66706",
+          "name": "J. Hernandez 💥",
+          "amount": 6680100,
+          "market_value": 6362000,
+          "buy_price": 6093200,
+          "threshold": 6552860,
+          "status": "ejecutada",
+          "why": "Oferta 6.68M € llega al +3% del valor de mercado (6.36M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "855654811",
+              "type": "accept",
+              "amount": 6680100
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20172521473,
+              "id_player": 66706,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": 16382865,
+                "future": 16382865,
+                "maxDebt": 79967115
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 586900
+        },
+        {
+          "kind": "bid",
+          "player_id": "15107",
+          "name": "M. Cucurella",
+          "amount": 11434500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "28779",
+          "name": "I. Romero",
+          "amount": 10151800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 8302600,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-18T16:19:38.249515+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9172000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15107",
+          "name": "M. Cucurella",
+          "amount": 11434500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "28779",
+          "name": "I. Romero",
+          "amount": 10151800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 8302600,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 415,
-      "won": 203,
+      "won": 197,
       "lost": 3,
       "lists": 10,
-      "accepts": 11,
-      "profit": 5716220,
+      "accepts": 10,
+      "profit": 5107440,
       "short_offers": 0,
       "top_skips": [
         {
@@ -76781,12 +76946,12 @@
       ]
     },
     "d14": {
-      "bids": 795,
-      "won": 482,
-      "lost": 7,
+      "bids": 798,
+      "won": 481,
+      "lost": 6,
       "lists": 23,
-      "accepts": 18,
-      "profit": 8921880,
+      "accepts": 19,
+      "profit": 9508780,
       "short_offers": 2,
       "top_skips": [
         {
@@ -76799,7 +76964,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 48
+          "count": 54
         },
         {
           "why": "sin caja",
@@ -76812,5 +76977,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T15:24:06.251181+00:00"
+  "updated_at": "2026-12-18T16:19:38.249515+00:00"
 }

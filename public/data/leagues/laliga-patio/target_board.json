@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:24:06.177114+00:00",
+  "generated_at": "2026-12-18T16:19:38.208087+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -116,14 +116,14 @@
       "cost": 0
     }
   ],
-  "balance": 9702765.0,
-  "squad_value": 260699000.0,
+  "balance": 16382865.0,
+  "squad_value": 254337000.0,
   "wealth": {
-    "balance": 9702765.0,
-    "squad_value": 260699000.0,
-    "total": 270401765.0,
+    "balance": 16382865.0,
+    "squad_value": 254337000.0,
+    "total": 270719865.0,
     "liquidity_floor": 0.0,
-    "budget_cap": 270401765.0
+    "budget_cap": 270719865.0
   },
   "perfect_squad": [
     {
@@ -1159,20 +1159,20 @@
     "cash_lag_hours": 12.0,
     "settle_before_ko": true,
     "sale_limit": 5,
-    "sale_remaining": 3,
-    "max_debt": 74877515.0,
-    "bid_cap": 74877515.0,
+    "sale_remaining": 4,
+    "max_debt": 79967115.0,
+    "bid_cap": 79967115.0,
     "max_squad": 25,
     "n_free": 198,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 21.60392435
+    "hours_to_jornada": 20.6732318975
   },
   "finance": {
     "ok": false,
     "cost": 0,
-    "proceeds": 59613000.0,
-    "peak": -9702765.0,
+    "proceeds": 53251000.0,
+    "peak": -16382865.0,
     "covers_with_sales": false,
     "reason": "sale_limit"
   },
@@ -1792,23 +1792,6 @@
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
         "cash_lag_hours": 24.0
-      },
-      {
-        "player_id": "66706",
-        "name": "J. Hernandez 💥",
-        "position": "MF",
-        "ep_score": 57.2,
-        "xpts": 3.48,
-        "price": 6362000.0,
-        "delta_5d": 0.0158,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~6,362,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 6362000.0,
-        "expected_proceeds": 6362000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
       }
     ]
   },
@@ -1824,7 +1807,7 @@
     "slots_filled": 15,
     "slots_target": 15,
     "flex": 0,
-    "sell_to_fund": 59613000.0,
+    "sell_to_fund": 53251000.0,
     "funded": false,
     "formation": "3-5-2",
     "ideal_buy_cost": 0.0,
@@ -1840,7 +1823,7 @@
   },
   "daily_patches": [],
   "cash_reserved": 0.0,
-  "residual_after_reserve": 69315765.0,
+  "residual_after_reserve": 69633865.0,
   "primary_targets": [],
   "aspirational_targets": [],
   "slots": [],
@@ -1858,7 +1841,7 @@
     "incomplete": false,
     "keep": 15,
     "buy": 0,
-    "sell": 7,
+    "sell": 6,
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
