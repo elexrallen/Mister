@@ -880,7 +880,8 @@ LALIGA_TEAMS: dict[str, str] = {
     "1": "Athletic",
     "2": "Atlético",
     "3": "Barcelona",
-    "5": "Betis",
+    "4": "Betis",
+    "5": "Celta",
     "6": "Deportivo",
     "7": "Alavés",
     "8": "Espanyol",
@@ -1102,7 +1103,8 @@ def parse_market_players(html: str) -> list[dict[str, Any]]:
             "mister_avg": scoring.get("mister_avg"),
             "recent_gw_points": scoring.get("recent_gw_points"),
             "points_trend": scoring.get("points_trend") or "unknown",
-            "injury": False,
+            "injury": mister_status_from_html(head) in ("injured", "suspended"),
+            "mister_status": mister_status_from_html(head),
             "in_lineup": None,
             "trend": trend,
             "price_delta_5d": None,
@@ -1190,7 +1192,9 @@ def parse_team_players(html: str) -> list[dict[str, Any]]:
             "mister_avg": mister_avg,
             "recent_gw_points": gw,
             "points_trend": points_trend_from_gw(gw),
-            "injury": "injured" in body.lower() or "lesionado" in body.lower(),
+            "injury": mister_status_from_html(body) in ("injured", "suspended")
+            or "lesionado" in body.lower(),
+            "mister_status": mister_status_from_html(body),
             "in_lineup": True,
             "from_lineup_only": True,
             "trend": None,
@@ -1257,7 +1261,9 @@ def parse_team_players(html: str) -> list[dict[str, Any]]:
             "mister_avg": scoring.get("mister_avg"),
             "recent_gw_points": scoring.get("recent_gw_points"),
             "points_trend": scoring.get("points_trend") or "unknown",
-            "injury": bool(re.search(r"st-injured|#injured|lesionado", head, re.I)),
+            "injury": mister_status_from_html(head) in ("injured", "suspended")
+            or "lesionado" in head.lower(),
+            "mister_status": mister_status_from_html(head),
             "in_lineup": False,
             "from_lineup_only": False,
             "trend": trend_from_arrow(under),
@@ -1542,6 +1548,35 @@ def _sw_players_form(offset: int = 0) -> dict[str, Any]:
     }
 
 
+# Estado físico Mister: `status` de ajax/sw/players ("injury", "doubt",
+# "other"…) y clase `st-*` del avatar en el HTML (st-injury, st-doubt,
+# st-other). Antes solo se leía "injur*" y la regex HTML buscaba `st-injured`,
+# que Mister no usa: las dudas y las bajas de la plantilla se perdían.
+_MISTER_STATUS_HTML_RE = re.compile(
+    r"\bst-(injury|injured|doubt|doubtful|other|sanction\w*|suspen\w*)\b",
+    re.I,
+)
+
+
+def classify_mister_status(raw: Any) -> str | None:
+    """`injured` | `suspended` | `doubt` | `other` | None."""
+    s = str(raw or "").strip().lower()
+    if not s or s in ("none", "null", "ok", "available"):
+        return None
+    if "injur" in s or s == "out" or "lesion" in s:
+        return "injured"
+    if "sanction" in s or "suspen" in s or "sancion" in s:
+        return "suspended"
+    if "doubt" in s or "duda" in s:
+        return "doubt"
+    return "other"
+
+
+def mister_status_from_html(chunk: str | None) -> str | None:
+    m = _MISTER_STATUS_HTML_RE.search(chunk or "")
+    return classify_mister_status(m.group(1)) if m else None
+
+
 def normalize_sw_player(raw: dict[str, Any]) -> dict[str, Any] | None:
     """Normaliza un item de /ajax/sw/players al schema interno."""
     if not isinstance(raw, dict):
@@ -1562,8 +1597,8 @@ def normalize_sw_player(raw: dict[str, Any]) -> dict[str, Any] | None:
         form = float(avg_raw) if avg_raw is not None and avg_raw != "" else None
     except (TypeError, ValueError):
         form = None
-    status = str(raw.get("status") or "").lower()
-    injury = status in ("injured", "injured_out", "out", "doubtful") or "injur" in status
+    mister_status = classify_mister_status(raw.get("status"))
+    injury = mister_status in ("injured", "suspended")
     clause_raw = raw.get("clause")
     try:
         clause = int(clause_raw) if clause_raw is not None else None
@@ -1610,6 +1645,7 @@ def normalize_sw_player(raw: dict[str, Any]) -> dict[str, Any] | None:
         "form": form,
         "mister_avg": form,
         "injury": injury,
+        "mister_status": mister_status,
         "trend": ("up" if (delta_1d or 0) > 0 else "down" if (delta_1d or 0) < 0 else None),
         "price_delta_5d": None,
         "price_delta_1d": delta_1d,

@@ -39,6 +39,12 @@ propio `streak` y `prev_value` de Mister, sin peticiones extra ni bloqueos 403.
 El motor enriquece plantilla y mercado vía `src/external_data.py` + `src/scrapers/`:
 
 - Matching de nombres con `thefuzz` (umbral ≥ 85; desempate por club).
+- **Disponibilidad**: el estado de Mister (`status` de `ajax/sw/players` y clase
+  `st-injury` / `st-doubt` / `st-other` del HTML) se guarda en `mister_status` y
+  cuenta aunque FF no conozca al jugador. La previa de jornada (≥40% de titular)
+  manda sobre la lista de lesionados de FF, que arrastra a jugadores ya
+  recuperados: pasan a `doubt`, no a baja. `external.gw_out` («<40% en la
+  previa») no cuenta como «Descartado» en p_jugar: eso es solo el blank de Mister.
 - **Fail-soft**: timeouts cortos, try/except por fuente. Si scrape falla → `src/cache/external_latest.json` (TTL 12h) → `src/external_seed.json`.
 - **Ritmo y 429** (`src/scrapers/http_util.py`): un ciclo pide a FutbolFantasy las páginas de equipo, la previa y hasta 48 perfiles **por liga**, así que las peticiones al mismo host van espaciadas (0,4 s en FF), un 429 se reintenta respetando `Retry-After`, y a la tercera el host se da por caído durante 10 minutos y se deja de pedirle nada: seguir insistiendo solo alarga el bloqueo y devuelve datos a medias. El corte queda anotado en `meta.external.rate_limited`.
 - Cada mañana el JSON incluye `action_plan[]` (`buy_now` / `wait`+`wait_risk` / `avoid` / `sell`) y el dashboard muestra la **cola del día** con la fase del playbook (ver [docs/daily-playbook.md](docs/daily-playbook.md)).

@@ -12,6 +12,7 @@ from typing import Any
 from urllib.parse import urljoin
 
 from .http_util import get_soup, host_is_rate_limited
+from .name_match import normalize_name
 from .teams import display_team_from_slug, team_slug
 
 log = logging.getLogger("scrapers.ff")
@@ -40,6 +41,25 @@ def _abs(url: str | None) -> str | None:
     if not url:
         return None
     return urljoin(BASE, url)
+
+
+# alt de iconos que no son el jugador. «Más info» acompaña a quien tiene nota
+# (duda, rotación…) y va ANTES de la foto: tomarlo como nombre colapsaba a
+# Koundé, Cubarsí, Cancelo… en un único «Más info» y se perdía su %.
+_GENERIC_ALTS = frozenset({
+    "", "jugador", "player", "mas info", "más info", "info", "noticia",
+    "lesion", "lesión", "duda", "sancion", "sanción", "capitan", "capitán",
+})
+
+
+def _player_photo_img(box):
+    """Foto del jugador dentro de la tarjeta (no los iconos de estado)."""
+    for sel in (".fotocontainer img[alt]", "img.fotozoom[alt]", "img[alt]"):
+        for img in box.select(sel):
+            alt = (img.get("alt") or "").strip()
+            if alt.lower() not in _GENERIC_ALTS and len(alt) >= 2:
+                return img
+    return None
 
 
 def _parse_lesionados(path: str) -> list[dict[str, Any]]:
@@ -105,8 +125,8 @@ def _parse_team_page(path: str, slug: str) -> list[dict[str, Any]]:
     team_name = display_team_from_slug(slug)
     out: list[dict[str, Any]] = []
     for el in soup.select(".elemento_jugador.filters_ok, .elemento_jugador.clickable"):
-        img = el.select_one("img[alt]")
-        name = (img.get("alt") or "").strip() if img else ""
+        img = _player_photo_img(el)
+        name = (img.get("alt") or "").strip() if img is not None else ""
         if not name or name.lower() == "jugador":
             link = el.select_one("a[href*='/jugadores/']")
             if link:
@@ -151,7 +171,8 @@ def fetch_futbolfantasy(
         by_key: dict[str, dict[str, Any]] = {}
 
         def upsert(rec: dict[str, Any]) -> None:
-            key = (rec.get("name") or "").strip().lower()
+            # Sin acentos: lesionados y página de equipo escriben distinto.
+            key = normalize_name(rec.get("name") or "")
             if not key:
                 return
             prev = by_key.get(key)

@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from scrapers import fetch_all_external
-from scrapers.name_match import match_player
+from scrapers.name_match import match_player, normalize_name
 from scrapers.ff_points import (
     THIN_APPS,
     apps_to_lineup_prob,
@@ -47,6 +47,16 @@ AVAIL_PRIO = {
     "available": 1,
     "unknown": 0,
 }
+
+
+# La previa de jornada (FF matchday / Predicted11) es más fresca que la lista
+# de lesionados: con ≥40% de titular el jugador está en duda, no de baja.
+PREVIA_OVERRIDES_INJURY_PCT = 40
+
+
+def _name_key(name: Any) -> str:
+    """Clave de cruce entre registros: sin acentos, puntos ni mayúsculas."""
+    return normalize_name(str(name or ""))
 
 
 def _now() -> datetime:
@@ -81,7 +91,7 @@ def _merge_source_records(
     by_name: dict[str, dict[str, Any]] = {}
 
     def ensure(r: dict[str, Any]) -> dict[str, Any] | None:
-        key = (r.get("name") or "").strip().lower()
+        key = _name_key(r.get("name"))
         if not key:
             return None
         if key not in by_name:
@@ -270,14 +280,15 @@ def _apply_matchday_overlay(
     if not md_players:
         return candidates
 
-    # Índice por nombre lower
+    # Índice por nombre normalizado (sin acentos): «Koundé» de la ficha y
+    # «Kounde» del slug de la previa son el mismo jugador.
     by_key: dict[str, dict[str, Any]] = {
-        (c.get("name") or "").strip().lower(): c for c in candidates if c.get("name")
+        _name_key(c.get("name")): c for c in candidates if c.get("name")
     }
 
     for mp in md_players:
         name = (mp.get("name") or "").strip()
-        key = name.lower()
+        key = _name_key(name)
         if not key:
             continue
         pct = mp.get("lineup_prob")
@@ -291,6 +302,11 @@ def _apply_matchday_overlay(
         gw_out = bool(pct_i is not None and pct_i < 40)
 
         existing = by_key.get(key)
+        if not existing and mp.get("team"):
+            # La previa escribe el nombre distinto que la página de equipo
+            # («Cubarsí» vs «Pau Cubarsí»): sin este cruce el jugador quedaba
+            # con dos registros y el de la ficha, sin % de jornada, ganaba.
+            existing = _same_team_match(name, mp.get("team"), candidates)
         if existing:
             # Matchday pisa % (salvo lesionado/sancionado FF con prio)
             avail = existing.get("availability") or "unknown"
@@ -341,6 +357,34 @@ def _apply_matchday_overlay(
             candidates.append(rec)
 
     return candidates
+
+
+def _same_team_match(
+    name: str,
+    team: Any,
+    candidates: list[dict[str, Any]],
+) -> dict[str, Any] | None:
+    """Cruce difuso restringido al mismo club (umbral alto)."""
+    from scrapers.name_match import _teams_compatible, normalize_team
+
+    team_n = normalize_team(str(team or ""))
+    if not team_n:
+        return None
+    pool = [
+        c for c in candidates
+        if c.get("name")
+        and _teams_compatible(team_n, normalize_team(str(c.get("team") or ""))) is True
+    ]
+    if not pool:
+        return None
+    key = _name_key(name)
+    if key and " " not in key:
+        # Apellido suelto («Williams»): solo si no hay dos en el club.
+        same = [c for c in pool if _name_key(c.get("name")).split()[-1:] == [key]]
+        if len(same) > 1:
+            return None
+    hit, _score = match_player(name, team, pool, threshold=90)
+    return hit
 
 
 # Si Pred11 cubre el equipo y el jugador no está en esos onces → banquillo.
@@ -490,6 +534,50 @@ def _apply_predicted11_overlay(
 
 
 FPL_NEWS_MAX = 90
+
+
+def _previa_pct(ext: dict[str, Any]) -> int | None:
+    """% de la previa de jornada publicado (no el 18% inferido de Pred11)."""
+    if ext.get("gw_prob_inferred"):
+        return None
+    try:
+        v = ext.get("gw_lineup_prob")
+        return int(v) if v is not None else None
+    except (TypeError, ValueError):
+        return None
+
+
+def _apply_mister_status(player: dict[str, Any], ext: dict[str, Any]) -> None:
+    """
+    Cruza el estado físico de Mister (`mister_status` / `injury`) con lo
+    externo. Antes `availability` quedaba en «unknown»/«available» y
+    `probability_of_playing` nunca miraba el flag de Mister: un lesionado sin
+    match en FF (o que FF solo listaba en su página de equipo) contaba como sano.
+    Una previa ≥40% manda sobre la baja: es la señal más fresca.
+    """
+    status = player.get("mister_status")
+    if not status and player.get("injury") is True:
+        status = "injured"
+    if not status:
+        return
+    ext["mister_status"] = status
+    cur = str(ext.get("availability") or "unknown")
+    if cur not in ("unknown", "available"):
+        return
+    gw_pct = _previa_pct(ext)
+    if status in ("injured", "suspended"):
+        if gw_pct is not None and gw_pct >= PREVIA_OVERRIDES_INJURY_PCT:
+            ext["availability"] = "doubt"
+            ext["availability_source"] = "mister"
+            ext["availability_note"] = f"Mister lo marca {status}; previa {gw_pct}%"
+            player["injury"] = False
+            return
+        ext["availability"] = status
+        ext["availability_source"] = "mister"
+        player["injury"] = True
+    elif status in ("doubt", "other"):
+        ext["availability"] = "doubt"
+        ext["availability_source"] = "mister"
 
 
 def _apply_fpl(
@@ -646,6 +734,8 @@ def enrich_players_with_external(
                 "gw_role": best.get("gw_role"),
                 "gw_starter": bool(best.get("gw_starter")),
                 "gw_doubt": bool(best.get("gw_doubt")),
+                # Marca «<40% en la previa» para heurísticas de mercado. Para
+                # p_jugar solo cuenta el gw_out de Mister (blank).
                 "gw_out": bool(best.get("gw_out")),
                 "gw_opponent": best.get("gw_opponent"),
                 "gw_fixture_id": best.get("gw_fixture_id"),
@@ -658,6 +748,18 @@ def enrich_players_with_external(
             if ext_team and (not team_now or team_now.lower().startswith("club ")):
                 new_p["team"] = ext_team
                 new_p["team_resolved_from"] = "external"
+            gw_pct = _previa_pct(ext)
+            if avail in ("injured", "suspended") and gw_pct is not None and (
+                gw_pct >= PREVIA_OVERRIDES_INJURY_PCT
+            ):
+                # La lista de lesionados de FF arrastra a quien ya entrena y
+                # sale en la previa (Yuri 90%, en el once probable de Mister):
+                # tratarlo como baja lo dejaba al 2% de jugar.
+                avail = "doubt"
+                ext["availability"] = "doubt"
+                ext["availability_note"] = f"FF lo lista {best.get('availability')}; previa {gw_pct}%"
+                ext["lineup_prob_ext"] = gw_pct
+                new_p["injury"] = False
             if avail in ("injured", "suspended"):
                 new_p["injury"] = True
             if ext.get("lineup_prob_ext") is not None:
@@ -675,6 +777,7 @@ def enrich_players_with_external(
             # gw_out / gw_blank los pone Mister (equipo sin partido). La previa
             # solo aporta %. Copiar gw_out=True de Pred11/FF convertía un
             # banquillo (18%) en "Descartado" al 3% y pisaba onces probables.
+        _apply_mister_status(new_p, ext)
         # Señales endógenas: Mister ya trae racha y delta diario, no hacen
         # falta fuentes externas para derivarlas.
         ext["points_streak"] = str(new_p.get("points_trend") or "unknown")

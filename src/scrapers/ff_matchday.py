@@ -19,7 +19,7 @@ from typing import Any
 from urllib.parse import urljoin, unquote
 
 from .http_util import get_soup
-from .futbolfantasy import _ff_path, BASE
+from .futbolfantasy import _ff_path, _player_photo_img, BASE
 
 log = logging.getLogger("scrapers.ff_matchday")
 
@@ -429,16 +429,14 @@ def _parse_match_previa(fixture: dict[str, Any]) -> list[dict[str, Any]]:
             if box is None:
                 break
             link = box.select_one("a[href*='/jugadores/']")
-            img = box.select_one("img[alt]")
-            if link or (img and (img.get("alt") or "").strip()):
+            img = _player_photo_img(box)
+            if link or img is not None:
                 break
 
         href = _abs(link.get("href")) if link else None
         name = None
-        if img and (img.get("alt") or "").strip():
-            alt = (img.get("alt") or "").strip()
-            if alt.lower() not in ("jugador", "player", ""):
-                name = alt
+        if img is not None:
+            name = (img.get("alt") or "").strip()
         if not name:
             name = _name_from_player_url(href)
         if not name and link:

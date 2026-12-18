@@ -140,9 +140,11 @@ def _probability_core(
     if avail in ("injured", "suspended") and not (fpl_only and confirmed_xi):
         src = " · FPL" if fpl_only else ""
         return P_PLAY_UNAVAILABLE, f"Baja ({avail}{src})"
-    # gw_out es blank Mister (sin partido). No aplicar si el propio Mister
-    # tiene al jugador en el once probable: la previa no puede "descartarlo".
-    if (player.get("gw_out") or ext.get("gw_out")) and player.get("gw_probable_xi") is not True:
+    # gw_out es blank Mister (sin partido): Mister lo escribe en el jugador.
+    # El `external.gw_out` de la previa FF/JP solo dice «<40%» y ese % ya
+    # entra abajo; leerlo aquí dejaba a un suplente al 30% como «Descartado»
+    # al 3%. No aplicar si el propio Mister lo tiene en el once probable.
+    if player.get("gw_out") and player.get("gw_probable_xi") is not True:
         return P_PLAY_GW_OUT, "Descartado en la previa"
 
     ff_prob = _num(player.get("gw_lineup_prob")) or _num(ext.get("gw_lineup_prob"))
