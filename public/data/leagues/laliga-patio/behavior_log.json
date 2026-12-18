@@ -76873,12 +76873,64 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-18T19:17:46.856786+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9172000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15107",
+          "name": "M. Cucurella",
+          "amount": 11434500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "28779",
+          "name": "I. Romero",
+          "amount": 10151800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 8302600,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 420,
-      "won": 193,
+      "bids": 415,
+      "won": 185,
       "lost": 3,
       "lists": 10,
       "accepts": 10,
@@ -76894,12 +76946,12 @@
           "count": 81
         },
         {
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 23
-        },
-        {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
           "count": 22
+        },
+        {
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "count": 18
         },
         {
           "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
@@ -76909,7 +76961,7 @@
     },
     "d14": {
       "bids": 806,
-      "won": 480,
+      "won": 477,
       "lost": 6,
       "lists": 23,
       "accepts": 19,
@@ -76926,7 +76978,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 63
+          "count": 66
         },
         {
           "why": "sin caja",
@@ -76939,5 +76991,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T18:18:05.008217+00:00"
+  "updated_at": "2026-12-18T19:17:46.856786+00:00"
 }
