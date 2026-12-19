@@ -2,28 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-19T03:49:47.772484+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 5,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "sale_limit agotado: no se abren pujas nuevas"
-        }
-      ]
-    },
-    {
       "at": "2026-11-19T10:21:03.147839+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -77319,29 +77297,163 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-19T04:18:42.714428+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9234000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 9263720,
+          "market_value": 9234000,
+          "buy_price": 8997600,
+          "threshold": 9511020,
+          "status": "ejecutada",
+          "why": "Oferta 9.26M € no llega a 9.51M € (valor de mercado 9.23M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20175786045
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797739200
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "213",
+          "name": "S. Dimitrievski",
+          "amount": 9731800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836153",
+          "name": "J. David",
+          "amount": 8676900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "63780",
+          "name": "C. Espí",
+          "amount": 4130500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T04:20:01.392849+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9234000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "213",
+          "name": "S. Dimitrievski",
+          "amount": 9731800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836153",
+          "name": "J. David",
+          "amount": 8676900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "63780",
+          "name": "C. Espí",
+          "amount": 4130500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 380,
-      "won": 137,
+      "bids": 364,
+      "won": 121,
       "lost": 3,
-      "lists": 10,
+      "lists": 6,
       "accepts": 10,
       "profit": 5107440,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 85
-        },
-        {
-          "why": "sale_limit agotado: no se abren pujas nuevas",
           "count": 81
         },
         {
+          "why": "sale_limit agotado: no se abren pujas nuevas",
+          "count": 79
+        },
+        {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 42
+          "count": 48
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -77355,9 +77467,9 @@
     },
     "d14": {
       "bids": 816,
-      "won": 463,
+      "won": 457,
       "lost": 6,
-      "lists": 23,
+      "lists": 22,
       "accepts": 19,
       "profit": 9508780,
       "short_offers": 2,
@@ -77372,7 +77484,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 90
+          "count": 96
         },
         {
           "why": "sin caja",
@@ -77385,5 +77497,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T02:18:09.915653+00:00"
+  "updated_at": "2026-12-19T04:20:01.392849+00:00"
 }
