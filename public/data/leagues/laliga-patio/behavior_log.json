@@ -77215,12 +77215,64 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-19T01:44:26.026291+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9172000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "15107",
+          "name": "M. Cucurella",
+          "amount": 11434500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "28779",
+          "name": "I. Romero",
+          "amount": 10151800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "36048",
+          "name": "N. Tenaglia",
+          "amount": 8302600,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 389,
-      "won": 149,
+      "bids": 387,
+      "won": 145,
       "lost": 3,
       "lists": 10,
       "accepts": 10,
@@ -77229,7 +77281,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 88
+          "count": 87
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -77237,7 +77289,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 36
+          "count": 39
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -77251,7 +77303,7 @@
     },
     "d14": {
       "bids": 813,
-      "won": 466,
+      "won": 463,
       "lost": 6,
       "lists": 23,
       "accepts": 19,
@@ -77268,7 +77320,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 84
+          "count": 87
         },
         {
           "why": "sin caja",
@@ -77281,5 +77333,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T00:18:25.824409+00:00"
+  "updated_at": "2026-12-19T01:44:26.026291+00:00"
 }
