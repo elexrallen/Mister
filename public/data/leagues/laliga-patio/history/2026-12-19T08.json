@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "captured_at": "2026-12-19T08:18:35.787808+00:00",
+  "captured_at": "2026-12-19T08:39:20.704125+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6183,6 +6183,12 @@
         "name": "A. Mandi"
       },
       {
+        "player_id": "59476",
+        "action": "sell",
+        "price": 14820000.0,
+        "name": "J. Álvarez"
+      },
+      {
         "player_id": "431",
         "action": "sell",
         "price": 9636000.0,
@@ -6193,12 +6199,6 @@
         "action": "sell",
         "price": 613000.0,
         "name": "S. Boselli"
-      },
-      {
-        "player_id": "51135",
-        "action": "sell",
-        "price": 13363000.0,
-        "name": "P. Barrios"
       },
       {
         "player_id": "71000",
@@ -6316,6 +6316,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 122.5
+    "pipeline_seconds": 121.4
   }
 }
