@@ -2,28 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-19T10:33:08.504598+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 4,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
       "at": "2026-11-19T12:19:57.280249+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -77601,11 +77579,63 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2026-12-19T12:18:21.515946+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 1,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9234000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "213",
+          "name": "S. Dimitrievski",
+          "amount": 9731800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "4836153",
+          "name": "J. David",
+          "amount": 8676900,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "63780",
+          "name": "C. Espí",
+          "amount": 4130500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 375,
+      "bids": 376,
       "won": 121,
       "lost": 3,
       "lists": 6,
@@ -77619,11 +77649,11 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 72
+          "count": 70
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 66
+          "count": 69
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -77636,7 +77666,7 @@
       ]
     },
     "d14": {
-      "bids": 834,
+      "bids": 837,
       "won": 457,
       "lost": 6,
       "lists": 22,
@@ -77650,7 +77680,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 114
+          "count": 117
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -77667,5 +77697,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T10:23:50.815185+00:00"
+  "updated_at": "2026-12-19T12:18:21.515946+00:00"
 }
