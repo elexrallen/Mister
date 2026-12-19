@@ -30411,7 +30411,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30452,7 +30453,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30493,7 +30495,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30534,7 +30537,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30575,7 +30579,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30616,7 +30621,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30657,7 +30663,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30698,7 +30705,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30739,7 +30747,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -30780,7 +30789,8 @@
           "name": "S. Dimitrievski",
           "amount": 7843400,
           "status": "descartada",
-          "why": "modo proteger: sin reventa nueva"
+          "why": "modo proteger: sin reventa nueva",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77152,7 +77162,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77160,7 +77171,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77168,7 +77180,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77204,7 +77217,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77212,7 +77226,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77220,7 +77235,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77256,7 +77272,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77264,7 +77281,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77272,7 +77290,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77308,7 +77327,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77316,7 +77336,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77324,7 +77345,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77360,7 +77382,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77368,7 +77391,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77376,7 +77400,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77412,7 +77437,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77420,7 +77446,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77428,7 +77455,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77464,7 +77492,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77472,7 +77501,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77480,7 +77510,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77516,7 +77547,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77524,7 +77556,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77532,7 +77565,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77568,7 +77602,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77576,7 +77611,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77584,7 +77620,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77620,7 +77657,8 @@
           "name": "S. Dimitrievski",
           "amount": 9731800,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77628,7 +77666,8 @@
           "name": "J. David",
           "amount": 8676900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77636,7 +77675,8 @@
           "name": "C. Espí",
           "amount": 4130500,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         }
       ]
     },
@@ -77740,7 +77780,8 @@
                 "maxDebt": 70320065
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77780,7 +77821,8 @@
                 "maxDebt": 61643165
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77820,7 +77862,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -77895,7 +77938,8 @@
           "buy_price": 9731800,
           "threshold": 10023754,
           "status": "recomendada",
-          "why": "Puja 9.73M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 10.19M €."
+          "why": "Puja 9.73M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 10.19M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77906,7 +77950,8 @@
           "buy_price": 8676900,
           "threshold": 8937207,
           "status": "recomendada",
-          "why": "Puja 8.68M € (sube 113,000 € hoy, +30% (33,900 €)). La máquina puede llegar a 9.08M €."
+          "why": "Puja 8.68M € (sube 113,000 € hoy, +30% (33,900 €)). La máquina puede llegar a 9.08M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -77917,7 +77962,8 @@
           "buy_price": 4130500,
           "threshold": 4254415,
           "status": "recomendada",
-          "why": "Puja 4.13M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 4.32M €."
+          "why": "Puja 4.13M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 4.32M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -78021,7 +78067,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78061,7 +78108,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78101,7 +78149,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -78176,7 +78225,8 @@
           "buy_price": 9731800,
           "threshold": 10023754,
           "status": "recomendada",
-          "why": "Puja 9.73M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 10.19M €."
+          "why": "Puja 9.73M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 10.19M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78187,7 +78237,8 @@
           "buy_price": 8676900,
           "threshold": 8937207,
           "status": "recomendada",
-          "why": "Puja 8.68M € (sube 113,000 € hoy, +30% (33,900 €)). La máquina puede llegar a 9.08M €."
+          "why": "Puja 8.68M € (sube 113,000 € hoy, +30% (33,900 €)). La máquina puede llegar a 9.08M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78198,7 +78249,8 @@
           "buy_price": 4130500,
           "threshold": 4254415,
           "status": "recomendada",
-          "why": "Puja 4.13M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 4.32M €."
+          "why": "Puja 4.13M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 4.32M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -78302,7 +78354,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78342,7 +78395,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78382,7 +78436,8 @@
                 "maxDebt": 57512665
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -78457,7 +78512,8 @@
           "buy_price": 9731800,
           "threshold": 10023754,
           "status": "recomendada",
-          "why": "Puja 9.73M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 10.19M €."
+          "why": "Puja 9.73M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 10.19M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78468,7 +78524,8 @@
           "buy_price": 8676900,
           "threshold": 8937207,
           "status": "recomendada",
-          "why": "Puja 8.68M € (sube 113,000 € hoy, +30% (33,900 €)). La máquina puede llegar a 9.08M €."
+          "why": "Puja 8.68M € (sube 113,000 € hoy, +30% (33,900 €)). La máquina puede llegar a 9.08M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -78479,24 +78536,368 @@
           "buy_price": 4130500,
           "threshold": 4254415,
           "status": "recomendada",
-          "why": "Puja 4.13M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 4.32M €."
+          "why": "Puja 4.13M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 4.32M €.",
+          "result": "ganada"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T16:18:01.754379+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9234000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63780",
+            "name": "C. Espí",
+            "position": "FW",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63780.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 4130500,
+            "market_value": 4111000,
+            "status": "owned"
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 8643000,
+            "status": "owned"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 9709000,
+            "status": "owned"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 11485900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 8772300,
+          "market_value": 9234000,
+          "buy_price": 8997600,
+          "threshold": 9511020,
+          "status": "ejecutada",
+          "why": "Oferta 8.77M € no llega a 9.51M € (valor de mercado 9.23M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20182482543
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797782400
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "213",
+          "name": "S. Dimitrievski 💥",
+          "amount": 9709000,
+          "market_value": 9709000.0,
+          "buy_price": 9731800,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 9.71M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "213",
+              "action": "sale",
+              "price": 9709000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 213,
+              "id_market": 20185926959,
+              "action": "sale",
+              "price": 9709000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "63780",
+          "name": "C. Espí",
+          "amount": 4111000,
+          "market_value": 4111000.0,
+          "buy_price": 4130500,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 4.11M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "63780",
+              "action": "sale",
+              "price": 4111000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 63780,
+              "id_market": 20185926961,
+              "action": "sale",
+              "price": 4111000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "4836153",
+          "name": "J. David 💥",
+          "amount": 8643000,
+          "market_value": 8643000.0,
+          "buy_price": 8676900,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 8.64M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "4836153",
+              "action": "sale",
+              "price": 8643000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 4836153,
+              "id_market": 20185926964,
+              "action": "sale",
+              "price": 8643000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "56628",
+          "name": "L. Agoumé",
+          "amount": 11485900,
+          "market_value": 11467000.0,
+          "buy_price": 11485900,
+          "threshold": 11830477,
+          "status": "ejecutada",
+          "why": "Puja 11.49M € (sube 63,000 € hoy, +30% (18,900 €)). La máquina puede llegar a 12.04M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20185896256,
+              "id_player": "56628",
+              "action": "bid",
+              "bid": 11485900
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 56628,
+              "id_market": 20185896256,
+              "action": "bid",
+              "bid": 11485900,
+              "price": 11467000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -6156335,
+                "future": -17642235,
+                "maxDebt": 51642515
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T16:19:00.805163+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9234000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63780",
+            "name": "C. Espí",
+            "position": "FW",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63780.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 4130500,
+            "market_value": 4111000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 8643000,
+            "status": "listed"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 9709000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 11485900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "56628",
+          "name": "L. Agoumé",
+          "amount": 11485900,
+          "market_value": 11467000.0,
+          "buy_price": 11485900,
+          "threshold": 11830477,
+          "status": "recomendada",
+          "why": "Puja 11.49M € (sube 63,000 € hoy, +30% (18,900 €)). La máquina puede llegar a 12.04M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 394,
-      "won": 121,
+      "bids": 396,
+      "won": 169,
       "lost": 3,
-      "lists": 6,
-      "accepts": 10,
-      "profit": 5107440,
+      "lists": 9,
+      "accepts": 9,
+      "profit": 4909220,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 81
+          "count": 82
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -78504,7 +78905,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 67
+          "count": 66
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -78517,17 +78918,17 @@
       ]
     },
     "d14": {
-      "bids": 858,
-      "won": 457,
+      "bids": 861,
+      "won": 505,
       "lost": 6,
-      "lists": 22,
+      "lists": 25,
       "accepts": 19,
       "profit": 9508780,
       "short_offers": 2,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 164
+          "count": 165
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -78548,5 +78949,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T15:39:49.574815+00:00"
+  "updated_at": "2026-12-19T16:19:00.805163+00:00"
 }
