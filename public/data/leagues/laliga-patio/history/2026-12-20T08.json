@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "captured_at": "2026-12-20T08:18:28.817710+00:00",
+  "captured_at": "2026-12-20T08:47:15.252122+00:00",
   "cycle_hour_utc": 8,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6433,6 +6433,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 106.1
+    "pipeline_seconds": 108.6
   }
 }
