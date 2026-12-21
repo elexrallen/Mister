@@ -210,8 +210,9 @@
       "name": "A. Tchouaméni",
       "buy_price": 8997600,
       "opened_at": "2026-12-16T16:18:23.465152+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-21T16:19:41.126143+00:00"
     },
     "22604": {
       "player_id": "22604",
@@ -361,8 +362,9 @@
       "name": "C. Espí",
       "buy_price": 4130500,
       "opened_at": "2026-12-19T16:18:01.754379+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-21T16:19:41.126143+00:00"
     },
     "4836153": {
       "player_id": "4836153",
@@ -373,7 +375,20 @@
       "listed": true
     }
   },
-  "watches": {},
+  "watches": {
+    "22604": {
+      "player_id": "22604",
+      "name": "I. Vicente",
+      "buy_price": 15098700,
+      "bid_at": "2026-12-21T16:19:41.126143+00:00"
+    },
+    "27333": {
+      "player_id": "27333",
+      "name": "E. García",
+      "buy_price": 14518300,
+      "bid_at": "2026-12-21T16:19:41.126143+00:00"
+    }
+  },
   "activated_at": "2026-11-16T14:02:54.506417+00:00",
   "manual_ids": [
     "12900",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:18:29.040119+00:00",
+  "generated_at": "2026-12-21T16:19:41.092845+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -117,13 +117,13 @@
     }
   ],
   "balance": 0.0,
-  "squad_value": 290765000.0,
+  "squad_value": 277159000.0,
   "wealth": {
     "balance": 0.0,
-    "squad_value": 290765000.0,
-    "total": 290765000.0,
+    "squad_value": 277159000.0,
+    "total": 277159000.0,
     "liquidity_floor": 0.0,
-    "budget_cap": 290765000.0
+    "budget_cap": 277159000.0
   },
   "perfect_squad": [
     {
@@ -1159,19 +1159,19 @@
     "cash_lag_hours": 12.0,
     "settle_before_ko": false,
     "sale_limit": 5,
-    "sale_remaining": 0,
-    "max_debt": 55049015.0,
-    "bid_cap": 55049015.0,
+    "sale_remaining": 2,
+    "max_debt": 65703925.0,
+    "bid_cap": 65703925.0,
     "max_squad": 25,
-    "n_free": 193,
+    "n_free": 194,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 5.697675737222222
+    "hours_to_jornada": 3.6724239952777777
   },
   "finance": {
     "ok": false,
     "cost": 0,
-    "proceeds": 78588000.0,
+    "proceeds": 64982000.0,
     "peak": 0.0,
     "covers_with_sales": false,
     "reason": "sale_limit"
@@ -1760,23 +1760,6 @@
         "cash_lag_hours": 24.0
       },
       {
-        "player_id": "63780",
-        "name": "C. Espí",
-        "position": "FW",
-        "ep_score": 9.7,
-        "xpts": 0.88,
-        "price": 4223000.0,
-        "delta_5d": 0.0144,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~4,223,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 4223000.0,
-        "expected_proceeds": 4223000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
         "player_id": "59476",
         "name": "J. Álvarez",
         "position": "FW",
@@ -1805,23 +1788,6 @@
         "why": "Fuera del 15 al KO · lista a ~608,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
         "list_at": 608000.0,
         "expected_proceeds": 608000.0,
-        "buyer_channel": "system",
-        "settlement": "market_cycle",
-        "cycle_hours": 24.0,
-        "cash_lag_hours": 24.0
-      },
-      {
-        "player_id": "40166",
-        "name": "A. Tchouaméni",
-        "position": "MF",
-        "ep_score": 40.2,
-        "xpts": 2.38,
-        "price": 9383000.0,
-        "delta_5d": 0.0094,
-        "value_note": "stable",
-        "why": "Fuera del 15 al KO · lista a ~9,383,000 € (VM); el siguiente ciclo aceptas y cobra al instante (~24h)",
-        "list_at": 9383000.0,
-        "expected_proceeds": 9383000.0,
         "buyer_channel": "system",
         "settlement": "market_cycle",
         "cycle_hours": 24.0,
@@ -1875,7 +1841,7 @@
     "slots_filled": 15,
     "slots_target": 15,
     "flex": 0,
-    "sell_to_fund": 78588000.0,
+    "sell_to_fund": 64982000.0,
     "funded": false,
     "formation": "4-4-2",
     "ideal_buy_cost": 0.0,
@@ -1909,7 +1875,7 @@
     "incomplete": false,
     "keep": 15,
     "buy": 0,
-    "sell": 10,
+    "sell": 8,
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
