@@ -2,32 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-21T02:19:06.034172+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": []
-    },
-    {
-      "at": "2026-11-21T03:34:10.556736+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": []
-    },
-    {
       "at": "2026-11-21T04:20:41.893280+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -82751,11 +82725,329 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T04:18:10.008053+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9383000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63780",
+            "name": "C. Espí",
+            "position": "FW",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63780.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 4130500,
+            "market_value": 4223000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 8882000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11635000,
+            "status": "listed"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 9920000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "63780",
+          "name": "C. Espí",
+          "amount": 4329520,
+          "market_value": 4223000,
+          "buy_price": 4130500,
+          "threshold": 4349690,
+          "status": "ejecutada",
+          "why": "Oferta 4.33M € no llega a 4.35M € (valor de mercado 4.22M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20195846037
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 63780,
+              "offers": {
+                "pending": 4,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797912000
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "4836153",
+          "name": "J. David 💥",
+          "amount": 8928060,
+          "market_value": 8882000,
+          "buy_price": 8676900,
+          "threshold": 9148460,
+          "status": "ejecutada",
+          "why": "Oferta 8.93M € no llega a 9.15M € (valor de mercado 8.88M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20195846039
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 4836153,
+              "offers": {
+                "pending": 3,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797912000
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 9481920,
+          "market_value": 9383000,
+          "buy_price": 8997600,
+          "threshold": 9664490,
+          "status": "ejecutada",
+          "why": "Oferta 9.48M € no llega a 9.66M € (valor de mercado 9.38M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20195846042
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 40166,
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797912000
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "56628",
+          "name": "L. Agoumé 💥",
+          "amount": 11662470,
+          "market_value": 11635000,
+          "buy_price": 11485900,
+          "threshold": 11984050,
+          "status": "ejecutada",
+          "why": "Oferta 11.66M € no llega a 11.98M € (valor de mercado 11.63M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20195846043
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 56628,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797912000
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "213",
+          "name": "S. Dimitrievski 💥",
+          "amount": 9304300,
+          "market_value": 9920000,
+          "buy_price": 9731800,
+          "threshold": 10217600,
+          "status": "ejecutada",
+          "why": "Oferta 9.3M € no llega a 10.22M € (valor de mercado 9.92M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20195846044
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 213,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1797912000
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T04:19:11.641831+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 8997600,
+            "market_value": 9383000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63780",
+            "name": "C. Espí",
+            "position": "FW",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63780.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 4130500,
+            "market_value": 4223000,
+            "status": "listed"
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 8882000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11635000,
+            "status": "listed"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 9920000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 410,
+      "bids": 408,
       "won": 176,
       "lost": 3,
       "lists": 9,
@@ -82773,7 +83065,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 70
+          "count": 68
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -82786,12 +83078,12 @@
       ]
     },
     "d14": {
-      "bids": 835,
+      "bids": 834,
       "won": 461,
       "lost": 6,
       "lists": 22,
-      "accepts": 19,
-      "profit": 9508780,
+      "accepts": 18,
+      "profit": 9000700,
       "short_offers": 2,
       "top_skips": [
         {
@@ -82800,7 +83092,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 126
+          "count": 125
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -82817,5 +83109,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T02:18:10.977488+00:00"
+  "updated_at": "2026-12-21T04:19:11.641831+00:00"
 }
