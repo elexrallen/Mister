@@ -2,50 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-21T18:20:01.012260+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 2,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-21T19:53:52.041921+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 2,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
       "at": "2026-11-21T20:20:49.474228+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -83959,12 +83915,282 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T19:59:33.422396+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 8882000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11635000,
+            "status": "listed"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 9920000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27333",
+            "name": "E. García",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 14518300,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 15098700,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22604",
+          "name": "I. Vicente",
+          "amount": 15098700,
+          "market_value": 15075000.0,
+          "buy_price": 15098700,
+          "threshold": 15551661,
+          "status": "ejecutada",
+          "why": "Puja 15.1M € (sube 79,000 € hoy, +30% (23,700 €)). La máquina puede llegar a 15.83M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20206001486,
+              "id_player": "22604",
+              "action": "update",
+              "bid": 15098700
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 22604,
+              "id_market": 20206001486,
+              "action": "update",
+              "bid": 15098700,
+              "price": 15075000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -3585825,
+                "future": -33202825,
+                "maxDebt": 36086925
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "27333",
+          "name": "E. García",
+          "amount": 14518300,
+          "market_value": 14485000.0,
+          "buy_price": 14518300,
+          "threshold": 14953849,
+          "status": "ejecutada",
+          "why": "Puja 14.52M € (sube 111,000 € hoy, +30% (33,300 €)). La máquina puede llegar a 15.21M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20206001494,
+              "id_player": "27333",
+              "action": "update",
+              "bid": 14518300
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 27333,
+              "id_market": 20206001494,
+              "action": "update",
+              "bid": 14518300,
+              "price": 14485000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -3585825,
+                "future": -33202825,
+                "maxDebt": 36086925
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T20:00:38.034686+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 8882000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11635000,
+            "status": "listed"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 9920000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27333",
+            "name": "E. García",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 14518300,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "22604",
+            "name": "I. Vicente",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 15098700,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "22604",
+          "name": "I. Vicente",
+          "amount": 15098700,
+          "market_value": 15075000.0,
+          "buy_price": 15098700,
+          "threshold": 15551661,
+          "status": "recomendada",
+          "why": "Puja 15.1M € (sube 79,000 € hoy, +30% (23,700 €)). La máquina puede llegar a 15.83M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "27333",
+          "name": "E. García",
+          "amount": 14518300,
+          "market_value": 14485000.0,
+          "buy_price": 14518300,
+          "threshold": 14953849,
+          "status": "recomendada",
+          "why": "Puja 14.52M € (sube 111,000 € hoy, +30% (33,300 €)). La máquina puede llegar a 15.21M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 411,
-      "won": 172,
+      "bids": 415,
+      "won": 171,
       "lost": 2,
       "lists": 9,
       "accepts": 10,
@@ -83973,7 +84199,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 89
+          "count": 90
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -83994,7 +84220,7 @@
       ]
     },
     "d14": {
-      "bids": 826,
+      "bids": 832,
       "won": 445,
       "lost": 6,
       "lists": 21,
@@ -84004,7 +84230,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 165
+          "count": 167
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -84025,5 +84251,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T18:19:48.257709+00:00"
+  "updated_at": "2026-12-21T20:00:38.034686+00:00"
 }
