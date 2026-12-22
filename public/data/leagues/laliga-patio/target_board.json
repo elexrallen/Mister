@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:18:13.377786+00:00",
+  "generated_at": "2026-12-22T09:36:25.751906+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1834,7 +1834,7 @@
     "ep_sum_starters": 64.08,
     "xpts_starters": 64.08,
     "xpts_total": 73.89,
-    "xpts_ceiling": 79.28,
+    "xpts_ceiling": 79.07,
     "xpts_yours": 64.08,
     "cost_sum": 213304000.0,
     "net_buys": 0.0,
