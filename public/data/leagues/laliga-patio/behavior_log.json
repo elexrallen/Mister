@@ -2,140 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-22T14:59:06.797235+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 1,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "25621",
-          "name": "A. Rațiu",
-          "amount": 8425800,
-          "market_value": 8403000.0,
-          "buy_price": 8425800,
-          "threshold": 8678574,
-          "status": "ejecutada",
-          "why": "Puja 8.43M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 8.82M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19877579249,
-              "id_player": "25621",
-              "action": "update",
-              "bid": 8425800
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 25621,
-              "id_market": 19877579249,
-              "action": "update",
-              "bid": 8425800,
-              "price": 8403000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -3807976,
-                "future": -20072476,
-                "maxDebt": 35149524
-              }
-            }
-          },
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "24",
-          "name": "U. López",
-          "amount": 7838700,
-          "market_value": 7806000.0,
-          "buy_price": 7838700,
-          "threshold": 8073861,
-          "status": "ejecutada",
-          "why": "Puja 7.84M € (sube 109,000 € hoy, +30% (32,700 €)). La máquina puede llegar a 8.2M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19877579268,
-              "id_player": "24",
-              "action": "update",
-              "bid": 7838700
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 24,
-              "id_market": 19877579268,
-              "action": "update",
-              "bid": 7838700,
-              "price": 7806000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -3807976,
-                "future": -20072476,
-                "maxDebt": 35149524
-              }
-            }
-          },
-          "result": "ganada"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-22T15:09:45.434049+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 1,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "25621",
-          "name": "A. Rațiu",
-          "amount": 8425800,
-          "market_value": 8403000.0,
-          "buy_price": 8425800,
-          "threshold": 8678574,
-          "status": "recomendada",
-          "why": "Puja 8.43M € (sube 76,000 € hoy, +30% (22,800 €)). La máquina puede llegar a 8.82M €.",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "24",
-          "name": "U. López",
-          "amount": 7838700,
-          "market_value": 7806000.0,
-          "buy_price": 7838700,
-          "threshold": 8073861,
-          "status": "recomendada",
-          "why": "Puja 7.84M € (sube 109,000 € hoy, +30% (32,700 €)). La máquina puede llegar a 8.2M €.",
-          "result": "ganada"
-        }
-      ]
-    },
-    {
       "at": "2026-11-22T16:20:35.671458+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -86756,16 +86622,359 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-22T16:13:21.762877+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 9027000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11723000,
+            "status": "listed"
+          },
+          {
+            "player_id": "213",
+            "name": "S. Dimitrievski 💥",
+            "position": "GK",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/213.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 9731800,
+            "market_value": 10045000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27517",
+            "name": "I. Palazón",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5341500,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "52372",
+            "name": "J. Guerra",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7552400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "4836153",
+          "name": "J. David 💥",
+          "amount": 8665920,
+          "market_value": 9027000,
+          "buy_price": 8676900,
+          "threshold": 9297810,
+          "status": "ejecutada",
+          "why": "Oferta 8.67M € no llega a 9.3M € (valor de mercado 9.03M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20212699149
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 4836153,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798041600
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "56628",
+          "name": "L. Agoumé 💥",
+          "amount": 11840230,
+          "market_value": 11723000,
+          "buy_price": 11485900,
+          "threshold": 12074690,
+          "status": "ejecutada",
+          "why": "Oferta 11.84M € no llega a 12.07M € (valor de mercado 11.72M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20212699150
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 56628,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798041600
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "213",
+          "name": "S. Dimitrievski 💥",
+          "amount": 10346350,
+          "market_value": 10045000,
+          "buy_price": 9731800,
+          "threshold": 10346350,
+          "status": "ejecutada",
+          "why": "Oferta 10.35M € llega al +3% del valor de mercado (10.04M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "856511962",
+              "type": "accept",
+              "amount": 10346350
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20212699151,
+              "id_player": 213,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": 10610525,
+                "future": 10610525,
+                "maxDebt": 77637525
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 614550
+        },
+        {
+          "kind": "bid",
+          "player_id": "52372",
+          "name": "J. Guerra",
+          "amount": 7552400,
+          "market_value": 7544000.0,
+          "buy_price": 7552400,
+          "threshold": 7778972,
+          "status": "ejecutada",
+          "why": "Puja 7.55M € (sube 28,000 € hoy, +30% (8,400 €)). La máquina puede llegar a 7.92M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20215940573,
+              "id_player": "52372",
+              "action": "bid",
+              "bid": 7552400
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 52372,
+              "id_market": 20215940573,
+              "action": "bid",
+              "bid": 7552400,
+              "price": 7544000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 10610525,
+                "future": 3058125,
+                "maxDebt": 70085125
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "27517",
+          "name": "I. Palazón",
+          "amount": 5341500,
+          "market_value": 5337000.0,
+          "buy_price": 5341500,
+          "threshold": 5501745,
+          "status": "ejecutada",
+          "why": "Puja 5.34M € (sube 15,000 € hoy, +30% (4,500 €)). La máquina puede llegar a 5.6M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20215940561,
+              "id_player": "27517",
+              "action": "bid",
+              "bid": 5341500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 27517,
+              "id_market": 20215940561,
+              "action": "bid",
+              "bid": 5341500,
+              "price": 5337000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 10610525,
+                "future": -2283375,
+                "maxDebt": 64743625
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T16:14:26.313040+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 8676900,
+            "market_value": 9027000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11723000,
+            "status": "listed"
+          },
+          {
+            "player_id": "27517",
+            "name": "I. Palazón",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 5341500,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "52372",
+            "name": "J. Guerra",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7552400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "52372",
+          "name": "J. Guerra",
+          "amount": 7552400,
+          "market_value": 7544000.0,
+          "buy_price": 7552400,
+          "threshold": 7778972,
+          "status": "recomendada",
+          "why": "Puja 7.55M € (sube 28,000 € hoy, +30% (8,400 €)). La máquina puede llegar a 7.92M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "27517",
+          "name": "I. Palazón",
+          "amount": 5341500,
+          "market_value": 5337000.0,
+          "buy_price": 5341500,
+          "threshold": 5501745,
+          "status": "recomendada",
+          "why": "Puja 5.34M € (sube 15,000 € hoy, +30% (4,500 €)). La máquina puede llegar a 5.6M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 444,
+      "bids": 448,
       "won": 159,
       "lost": 49,
       "lists": 8,
-      "accepts": 7,
-      "profit": 3960430,
+      "accepts": 8,
+      "profit": 4574980,
       "short_offers": 0,
       "top_skips": [
         {
@@ -86791,13 +87000,13 @@
       ]
     },
     "d14": {
-      "bids": 870,
-      "won": 429,
+      "bids": 871,
+      "won": 426,
       "lost": 53,
       "lists": 20,
-      "accepts": 17,
-      "profit": 8465310,
-      "short_offers": 2,
+      "accepts": 18,
+      "profit": 9079860,
+      "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -86809,7 +87018,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 120
+          "count": 117
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -86822,5 +87031,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T14:40:10.208852+00:00"
+  "updated_at": "2026-12-22T16:14:26.313040+00:00"
 }
