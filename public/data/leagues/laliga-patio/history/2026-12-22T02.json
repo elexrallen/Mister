@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "captured_at": "2026-12-22T02:19:51.043047+00:00",
+  "captured_at": "2026-12-22T02:29:23.513552+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "laliga-patio",
   "jornada": 17,
@@ -6341,10 +6341,10 @@
         "name": "V. Júnior 💥"
       },
       {
-        "player_id": "17453",
+        "player_id": "59476",
         "action": "sell",
-        "price": 5271000.0,
-        "name": "F. De Jong"
+        "price": 14666000.0,
+        "name": "J. Álvarez"
       },
       {
         "player_id": "64491",
@@ -6426,6 +6426,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 69.2
+    "pipeline_seconds": 69.4
   }
 }
