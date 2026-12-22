@@ -2,145 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-20T15:52:51.920528+00:00",
-      "dry_run": false,
-      "enabled": true,
-      "reason": null,
-      "budget": {
-        "balance": -17642235.0,
-        "usable": 25910765.0,
-        "cash_in": 0.0,
-        "spent": 0.0,
-        "projected_cash": -17642235.0,
-        "cycle_cap": 15546459.0,
-        "single_cap": 10364306.0,
-        "clause_cap": 7773230.0,
-        "min_cash_floor": 0.0,
-        "free_slots_left": 0
-      },
-      "context": {
-        "transfer_wait_hours": 0.0,
-        "transfer_locked": [],
-        "stale_offers": [],
-        "sale_remaining_after": 0,
-        "hours_to_jornada": null,
-        "pending_offers": 0,
-        "gameweek_live": true,
-        "league_rules": {
-          "provider": "mix",
-          "provider_label": "Mixto",
-          "max_squad": 25,
-          "market_mode": "auction",
-          "clauses": true,
-          "clause_rules": {
-            "enabled": true,
-            "block": false,
-            "signs": 1,
-            "gameweek": 1,
-            "daily_limit": 1,
-            "max_inbound": 2,
-            "shields": true
-          },
-          "clauses_block": false,
-          "clauses_signs": 1,
-          "clauses_gameweek": 1,
-          "clauses_daily": 1,
-          "max_inbound_clauses": 2,
-          "loans": true,
-          "loans_floor": 10,
-          "market_speed": 2,
-          "market_stay": 1,
-          "transfer_wait": 0,
-          "salaries": false,
-          "live_changes": true,
-          "show_balances": false,
-          "rewards": true,
-          "sale_limit": 5,
-          "prizes": {
-            "points": 0,
-            "goals": 200000,
-            "best_xi": 250000,
-            "positions": {
-              "1": 1200000,
-              "2": 1400000,
-              "3": 1600000,
-              "4": 1800000,
-              "9": 3000000,
-              "8": 2800000,
-              "7": 2600000,
-              "6": 2300000,
-              "5": 2000000,
-              "10": 3200000
-            }
-          },
-          "custom_rules": null,
-          "type": "comunio",
-          "mode": "private",
-          "external": "laliga",
-          "source": "fg_user+admin",
-          "is_admin": false,
-          "captain": {
-            "enabled": false,
-            "known": true,
-            "mode": "off",
-            "multiplier": 1.0,
-            "source": "admin",
-            "multiplier_source": "off"
-          },
-          "economy": {
-            "gw_cash_bonus": true,
-            "no_gw_cash_bonus": false,
-            "credit_prizes": false,
-            "expected_gw_cash": 3110000,
-            "source": "ledger_real",
-            "confidence": "high",
-            "when": "after_gameweek",
-            "prizes": {
-              "goals": 200000.0,
-              "positions_avg": 2190000.0
-            },
-            "prize_cash_total": 2390000.0,
-            "salaries": false,
-            "sale_limit": 5,
-            "max_debt": 4.0,
-            "usable_for_bids_today": false,
-            "ledger_sample": 5,
-            "expected_gw_cash_by_uc": {
-              "15402265": 3330000,
-              "15399848": 2280000,
-              "15399113": 2470000,
-              "15399168": 3110000,
-              "15399131": 3270000,
-              "15399697": 2500000,
-              "15399759": 2130000,
-              "15399715": 2280000,
-              "15556877": 1760000
-            }
-          },
-          "factors": [
-            "scoring_mixto",
-            "auction_urgency",
-            "clause_bids",
-            "loans_liquidity",
-            "max_squad_25",
-            "fast_market",
-            "gw_cash_bonus",
-            "sale_limit_5",
-            "transfer_wait_off"
-          ],
-          "market_urgency": 1.4
-        }
-      },
-      "operations": [],
-      "skipped": [],
-      "counts": {
-        "planned": 0,
-        "executed": 0,
-        "failed": 0,
-        "skipped": 0
-      }
-    },
-    {
       "at": "2026-12-20T16:18:13.708837+00:00",
       "dry_run": false,
       "enabled": true,
@@ -7933,31 +7794,253 @@
         "failed": 0,
         "skipped": 0
       }
+    },
+    {
+      "at": "2026-12-22T16:18:41.316508+00:00",
+      "dry_run": false,
+      "enabled": true,
+      "reason": null,
+      "budget": {
+        "balance": 10610525.0,
+        "usable": 31360525.0,
+        "cash_in": 0.0,
+        "spent": 12893900.0,
+        "projected_cash": -2283375.0,
+        "cycle_cap": 18816315.0,
+        "single_cap": 12544210.0,
+        "clause_cap": 9408158.0,
+        "min_cash_floor": 0.0,
+        "free_slots_left": 1
+      },
+      "context": {
+        "transfer_wait_hours": 0.0,
+        "transfer_locked": [],
+        "stale_offers": [],
+        "sale_remaining_after": 3,
+        "hours_to_jornada": null,
+        "pending_offers": 0,
+        "gameweek_live": false,
+        "league_rules": {
+          "provider": "mix",
+          "provider_label": "Mixto",
+          "max_squad": 25,
+          "market_mode": "auction",
+          "clauses": true,
+          "clause_rules": {
+            "enabled": true,
+            "block": false,
+            "signs": 1,
+            "gameweek": 1,
+            "daily_limit": 1,
+            "max_inbound": 2,
+            "shields": true
+          },
+          "clauses_block": false,
+          "clauses_signs": 1,
+          "clauses_gameweek": 1,
+          "clauses_daily": 1,
+          "max_inbound_clauses": 2,
+          "loans": true,
+          "loans_floor": 10,
+          "market_speed": 2,
+          "market_stay": 1,
+          "transfer_wait": 0,
+          "salaries": false,
+          "live_changes": true,
+          "show_balances": false,
+          "rewards": true,
+          "sale_limit": 5,
+          "prizes": {
+            "points": 0,
+            "goals": 200000,
+            "best_xi": 250000,
+            "positions": {
+              "1": 1200000,
+              "2": 1400000,
+              "3": 1600000,
+              "4": 1800000,
+              "9": 3000000,
+              "8": 2800000,
+              "7": 2600000,
+              "6": 2300000,
+              "5": 2000000,
+              "10": 3200000
+            }
+          },
+          "custom_rules": null,
+          "type": "comunio",
+          "mode": "private",
+          "external": "laliga",
+          "source": "fg_user+admin",
+          "is_admin": false,
+          "captain": {
+            "enabled": false,
+            "known": true,
+            "mode": "off",
+            "multiplier": 1.0,
+            "source": "admin",
+            "multiplier_source": "off"
+          },
+          "economy": {
+            "gw_cash_bonus": true,
+            "no_gw_cash_bonus": false,
+            "credit_prizes": false,
+            "expected_gw_cash": 3130000,
+            "source": "ledger_real",
+            "confidence": "high",
+            "when": "after_gameweek",
+            "prizes": {
+              "goals": 200000.0,
+              "positions_avg": 2190000.0
+            },
+            "prize_cash_total": 2390000.0,
+            "salaries": false,
+            "sale_limit": 5,
+            "max_debt": 4.0,
+            "usable_for_bids_today": false,
+            "ledger_sample": 5,
+            "expected_gw_cash_by_uc": {
+              "15402265": 3380000,
+              "15399848": 2260000,
+              "15399113": 2640000,
+              "15399168": 3130000,
+              "15399131": 3350000,
+              "15399697": 2570000,
+              "15399759": 2180000,
+              "15399715": 2080000,
+              "15556877": 1810000
+            }
+          },
+          "factors": [
+            "scoring_mixto",
+            "auction_urgency",
+            "clause_bids",
+            "loans_liquidity",
+            "max_squad_25",
+            "fast_market",
+            "gw_cash_bonus",
+            "sale_limit_5",
+            "transfer_wait_off"
+          ],
+          "market_urgency": 1.4
+        }
+      },
+      "operations": [
+        {
+          "kind": "bid",
+          "player_id": "52372",
+          "name": "J. Guerra",
+          "position": "MF",
+          "amount": 7552400.0,
+          "status": "ok",
+          "error": null,
+          "unverified": null,
+          "why": "Puja 7.55M € (sube 28,000 € hoy, +30% (8,400 €)). La máquina puede llegar a 7.92M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20215940573,
+              "id_player": "52372",
+              "action": "update",
+              "bid": 7552400
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 52372,
+              "id_market": 20215940573,
+              "action": "update",
+              "bid": 7552400,
+              "price": 7544000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 10610525,
+                "future": -2283375,
+                "maxDebt": 64743625
+              }
+            }
+          },
+          "http_status": null
+        },
+        {
+          "kind": "bid",
+          "player_id": "27517",
+          "name": "I. Palazón",
+          "position": "MF",
+          "amount": 5341500.0,
+          "status": "ok",
+          "error": null,
+          "unverified": null,
+          "why": "Puja 5.34M € (sube 15,000 € hoy, +30% (4,500 €)). La máquina puede llegar a 5.6M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20215940561,
+              "id_player": "27517",
+              "action": "update",
+              "bid": 5341500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 27517,
+              "id_market": 20215940561,
+              "action": "update",
+              "bid": 5341500,
+              "price": 5337000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 10610525,
+                "future": -2283375,
+                "maxDebt": 64743625
+              }
+            }
+          },
+          "http_status": null
+        }
+      ],
+      "skipped": [],
+      "counts": {
+        "planned": 2,
+        "executed": 2,
+        "failed": 0,
+        "skipped": 0
+      }
     }
   ],
-  "updated_at": "2026-12-22T16:13:23.348915+00:00",
+  "updated_at": "2026-12-22T16:18:41.316508+00:00",
   "last_cycle": {
-    "at": "2026-12-22T16:13:23.348915+00:00",
+    "at": "2026-12-22T16:18:41.316508+00:00",
     "dry_run": false,
     "enabled": true,
     "reason": null,
     "budget": {
-      "balance": 264175.0,
+      "balance": 10610525.0,
       "usable": 31360525.0,
-      "cash_in": 10346350.0,
+      "cash_in": 0.0,
       "spent": 12893900.0,
       "projected_cash": -2283375.0,
       "cycle_cap": 18816315.0,
       "single_cap": 12544210.0,
       "clause_cap": 9408158.0,
       "min_cash_floor": 0.0,
-      "free_slots_left": 2
+      "free_slots_left": 1
     },
     "context": {
       "transfer_wait_hours": 0.0,
       "transfer_locked": [],
       "stale_offers": [],
-      "sale_remaining_after": 2,
+      "sale_remaining_after": 3,
       "hours_to_jornada": null,
       "pending_offers": 0,
       "gameweek_live": false,
@@ -8068,108 +8151,6 @@
     },
     "operations": [
       {
-        "kind": "accept_offer",
-        "player_id": "213",
-        "name": "S. Dimitrievski 💥",
-        "position": "GK",
-        "amount": 10346350.0,
-        "status": "ok",
-        "error": null,
-        "unverified": true,
-        "why": "Oferta 10.35M € llega al +3% del valor de mercado (10.04M €).",
-        "request": {
-          "path": "/ajax/offer",
-          "data": {
-            "id_bid": "856511962",
-            "type": "accept",
-            "amount": 10346350
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_market": 20212699151,
-            "id_player": 213,
-            "type": "accept",
-            "status": "accept",
-            "offers": {
-              "pending": 2,
-              "accept": 0,
-              "decline": 0
-            },
-            "balance": {
-              "current": 10610525,
-              "future": 10610525,
-              "maxDebt": 77637525
-            }
-          }
-        },
-        "http_status": null
-      },
-      {
-        "kind": "renew_offer",
-        "player_id": "4836153",
-        "name": "J. David 💥",
-        "position": "FW",
-        "amount": 8665920.0,
-        "status": "ok",
-        "error": null,
-        "unverified": true,
-        "why": "Oferta 8.67M € no llega a 9.3M € (valor de mercado 9.03M € +3%). Se renueva el listado.",
-        "request": {
-          "path": "/ajax/resale",
-          "data": {
-            "id_market": 20212699149
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 4836153,
-            "offers": {
-              "pending": 1,
-              "accept": 0,
-              "decline": 0
-            },
-            "ends": 1798041600
-          }
-        },
-        "http_status": null
-      },
-      {
-        "kind": "renew_offer",
-        "player_id": "56628",
-        "name": "L. Agoumé 💥",
-        "position": "MF",
-        "amount": 11840230.0,
-        "status": "ok",
-        "error": null,
-        "unverified": true,
-        "why": "Oferta 11.84M € no llega a 12.07M € (valor de mercado 11.72M € +3%). Se renueva el listado.",
-        "request": {
-          "path": "/ajax/resale",
-          "data": {
-            "id_market": 20212699150
-          }
-        },
-        "response": {
-          "status": "ok",
-          "data": {
-            "owner": 15399168,
-            "id_player": 56628,
-            "offers": {
-              "pending": 0,
-              "accept": 0,
-              "decline": 0
-            },
-            "ends": 1798041600
-          }
-        },
-        "http_status": null
-      },
-      {
         "kind": "bid",
         "player_id": "52372",
         "name": "J. Guerra",
@@ -8185,7 +8166,7 @@
             "offeree_id": 0,
             "id_market": 20215940573,
             "id_player": "52372",
-            "action": "bid",
+            "action": "update",
             "bid": 7552400
           }
         },
@@ -8195,7 +8176,7 @@
             "owner": 0,
             "id_player": 52372,
             "id_market": 20215940573,
-            "action": "bid",
+            "action": "update",
             "bid": 7552400,
             "price": 7544000,
             "public": 1,
@@ -8203,8 +8184,8 @@
             "community_mode": "private",
             "balance": {
               "current": 10610525,
-              "future": 3058125,
-              "maxDebt": 70085125
+              "future": -2283375,
+              "maxDebt": 64743625
             }
           }
         },
@@ -8226,7 +8207,7 @@
             "offeree_id": 0,
             "id_market": 20215940561,
             "id_player": "27517",
-            "action": "bid",
+            "action": "update",
             "bid": 5341500
           }
         },
@@ -8236,7 +8217,7 @@
             "owner": 0,
             "id_player": 27517,
             "id_market": 20215940561,
-            "action": "bid",
+            "action": "update",
             "bid": 5341500,
             "price": 5337000,
             "public": 1,
@@ -8254,8 +8235,8 @@
     ],
     "skipped": [],
     "counts": {
-      "planned": 5,
-      "executed": 5,
+      "planned": 2,
+      "executed": 2,
       "failed": 0,
       "skipped": 0
     }
