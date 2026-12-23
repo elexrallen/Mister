@@ -88595,12 +88595,63 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-23T08:18:07.196133+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "27517",
+            "name": "I. Palazón",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27517.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 5341500,
+            "market_value": 5369000,
+            "status": "listed"
+          },
+          {
+            "player_id": "52372",
+            "name": "J. Guerra",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52372.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 7552400,
+            "market_value": 7627000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11811000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 409,
-      "won": 150,
+      "bids": 401,
+      "won": 146,
       "lost": 47,
       "lists": 7,
       "accepts": 8,
@@ -88613,7 +88664,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 71
+          "count": 67
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -88630,8 +88681,8 @@
       ]
     },
     "d14": {
-      "bids": 841,
-      "won": 407,
+      "bids": 835,
+      "won": 404,
       "lost": 51,
       "lists": 19,
       "accepts": 19,
@@ -88640,7 +88691,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 178
+          "count": 175
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -88661,5 +88712,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T06:37:45.523872+00:00"
+  "updated_at": "2026-12-23T08:18:07.196133+00:00"
 }
