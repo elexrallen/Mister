@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:17:59.624322+00:00",
+  "generated_at": "2026-12-23T11:54:21.884804+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -335,7 +335,7 @@
       "position": "MF",
       "role": "starter",
       "player_id": "4947927",
-      "name": "Y. Fofana",
+      "name": "Y. Fofana 💥",
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 45.9,
@@ -849,7 +849,7 @@
       "position": "MF",
       "role": "starter",
       "player_id": "4947927",
-      "name": "Y. Fofana",
+      "name": "Y. Fofana 💥",
       "team": "Sevilla",
       "team_id": "17",
       "ep_score": 45.9,
@@ -1166,7 +1166,7 @@
     "n_free": 178,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 242.70557814249997
+    "hours_to_jornada": 241.0993924463889
   },
   "finance": {
     "ok": false,
@@ -1387,7 +1387,7 @@
         "position": "MF",
         "role": "starter",
         "player_id": "4947927",
-        "name": "Y. Fofana",
+        "name": "Y. Fofana 💥",
         "team": "Sevilla",
         "team_id": "17",
         "ep_score": 45.9,
@@ -1744,7 +1744,7 @@
       },
       {
         "player_id": "12900",
-        "name": "V. Júnior 💥",
+        "name": "V. Júnior",
         "position": "FW",
         "ep_score": 13.9,
         "xpts": 1.37,
@@ -1778,7 +1778,7 @@
       },
       {
         "player_id": "18186",
-        "name": "J. Koundé",
+        "name": "J. Koundé 💥",
         "position": "DF",
         "ep_score": 42.0,
         "xpts": 3.34,
