@@ -2,323 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-23T14:31:44.027874+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 4,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "25621",
-            "name": "A. Rațiu 💥",
-            "position": "DF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 8425800,
-            "market_value": 8460000,
-            "status": "listed"
-          },
-          {
-            "player_id": "29223",
-            "name": "M. Soriano 💥",
-            "position": "MF",
-            "team": "Deportivo",
-            "team_id": "6",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29223.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/6.png",
-            "buy_price": 11826300,
-            "market_value": 11836000,
-            "status": "listed"
-          },
-          {
-            "player_id": "4836165",
-            "name": "R. Revivo 💥",
-            "position": "DF",
-            "team": "Elche",
-            "team_id": "23",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836165.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
-            "buy_price": 4529200,
-            "market_value": 4622000,
-            "status": "listed"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López 💥",
-            "position": "MF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 7838700,
-            "market_value": 7944000,
-            "status": "listed"
-          },
-          {
-            "player_id": "22601",
-            "name": "Pepelu",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 7278900,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "22601",
-          "name": "Pepelu",
-          "amount": 7278900,
-          "market_value": 7257000.0,
-          "buy_price": 7278900,
-          "threshold": 7497267,
-          "status": "recomendada",
-          "why": "Puja 7.28M € (sube 73,000 € hoy, +30% (21,900 €)). La máquina puede llegar a 7.62M €.",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-23T15:29:12.746401+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 4,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "25621",
-            "name": "A. Rațiu 💥",
-            "position": "DF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 8425800,
-            "market_value": 8460000,
-            "status": "listed"
-          },
-          {
-            "player_id": "29223",
-            "name": "M. Soriano 💥",
-            "position": "MF",
-            "team": "Deportivo",
-            "team_id": "6",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29223.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/6.png",
-            "buy_price": 11826300,
-            "market_value": 11836000,
-            "status": "listed"
-          },
-          {
-            "player_id": "4836165",
-            "name": "R. Revivo 💥",
-            "position": "DF",
-            "team": "Elche",
-            "team_id": "23",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836165.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
-            "buy_price": 4529200,
-            "market_value": 4622000,
-            "status": "listed"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López 💥",
-            "position": "MF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 7838700,
-            "market_value": 7944000,
-            "status": "listed"
-          },
-          {
-            "player_id": "22601",
-            "name": "Pepelu",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 7278900,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "22601",
-          "name": "Pepelu",
-          "amount": 7278900,
-          "market_value": 7257000.0,
-          "buy_price": 7278900,
-          "threshold": 7497267,
-          "status": "ejecutada",
-          "why": "Puja 7.28M € (sube 73,000 € hoy, +30% (21,900 €)). La máquina puede llegar a 7.62M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19888930744,
-              "id_player": "22601",
-              "action": "update",
-              "bid": 7278900
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 22601,
-              "id_market": 19888930744,
-              "action": "update",
-              "bid": 7278900,
-              "price": 7257000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -29149376,
-                "future": -36428276,
-                "maxDebt": 25496474
-              }
-            }
-          },
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-23T15:37:02.229753+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 4,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "25621",
-            "name": "A. Rațiu 💥",
-            "position": "DF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 8425800,
-            "market_value": 8460000,
-            "status": "listed"
-          },
-          {
-            "player_id": "29223",
-            "name": "M. Soriano 💥",
-            "position": "MF",
-            "team": "Deportivo",
-            "team_id": "6",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29223.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/6.png",
-            "buy_price": 11826300,
-            "market_value": 11836000,
-            "status": "listed"
-          },
-          {
-            "player_id": "4836165",
-            "name": "R. Revivo 💥",
-            "position": "DF",
-            "team": "Elche",
-            "team_id": "23",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836165.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
-            "buy_price": 4529200,
-            "market_value": 4622000,
-            "status": "listed"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López 💥",
-            "position": "MF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 7838700,
-            "market_value": 7944000,
-            "status": "listed"
-          },
-          {
-            "player_id": "22601",
-            "name": "Pepelu",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 7278900,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "22601",
-          "name": "Pepelu",
-          "amount": 7278900,
-          "market_value": 7257000.0,
-          "buy_price": 7278900,
-          "threshold": 7497267,
-          "status": "recomendada",
-          "why": "Puja 7.28M € (sube 73,000 € hoy, +30% (21,900 €)). La máquina puede llegar a 7.62M €.",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
       "at": "2026-11-23T16:19:13.964615+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -87471,16 +87154,255 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-23T16:01:59.395546+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "27517",
+            "name": "I. Palazón",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27517.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 5341500,
+            "market_value": 5369000,
+            "status": "listed"
+          },
+          {
+            "player_id": "52372",
+            "name": "J. Guerra",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52372.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 7552400,
+            "market_value": 7627000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11811000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "27517",
+          "name": "I. Palazón",
+          "amount": 5422690,
+          "market_value": 5369000,
+          "buy_price": 5341500,
+          "threshold": 5530070,
+          "status": "ejecutada",
+          "why": "Oferta 5.42M € no llega a 5.53M € (valor de mercado 5.37M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20222704756
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 27517,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798128000
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "52372",
+          "name": "J. Guerra",
+          "amount": 8008350,
+          "market_value": 7627000,
+          "buy_price": 7552400,
+          "threshold": 7855810,
+          "status": "ejecutada",
+          "why": "Oferta 8.01M € llega al +3% del valor de mercado (7.63M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "856739599",
+              "type": "accept",
+              "amount": 8008350
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20222704758,
+              "id_player": 52372,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": 15203325,
+                "future": 15203325,
+                "maxDebt": 81555575
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 455950
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "56628",
+          "name": "L. Agoumé 💥",
+          "amount": 11692890,
+          "market_value": 11811000,
+          "buy_price": 11485900,
+          "threshold": 12165330,
+          "status": "ejecutada",
+          "why": "Oferta 11.69M € no llega a 12.17M € (valor de mercado 11.81M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20222704755
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 56628,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798128000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-23T16:03:02.900905+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "27517",
+            "name": "I. Palazón",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27517.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 5341500,
+            "market_value": 5369000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11811000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10608500,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "28779",
+            "name": "I. Romero",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10072400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25621",
+          "name": "A. Rațiu",
+          "amount": 10608500,
+          "market_value": 10595000.0,
+          "buy_price": 10608500,
+          "threshold": 10926755,
+          "status": "recomendada",
+          "why": "Puja 10.61M € (sube 45,000 € hoy, +30% (13,500 €)). La máquina puede llegar a 11.12M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "28779",
+          "name": "I. Romero",
+          "amount": 10072400,
+          "market_value": 10055000.0,
+          "buy_price": 10072400,
+          "threshold": 10374572,
+          "status": "recomendada",
+          "why": "Puja 10.07M € (sube 58,000 € hoy, +30% (17,400 €)). La máquina puede llegar a 10.56M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 369,
-      "won": 130,
+      "bids": 367,
+      "won": 128,
       "lost": 47,
       "lists": 7,
-      "accepts": 8,
-      "profit": 4861730,
+      "accepts": 9,
+      "profit": 5317680,
       "short_offers": 0,
       "top_skips": [
         {
@@ -87493,7 +87415,7 @@
         },
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 51
+          "count": 49
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -87506,17 +87428,17 @@
       ]
     },
     "d14": {
-      "bids": 817,
-      "won": 395,
+      "bids": 815,
+      "won": 393,
       "lost": 51,
       "lists": 19,
-      "accepts": 19,
-      "profit": 9881310,
+      "accepts": 20,
+      "profit": 10337260,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 166
+          "count": 164
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -87537,5 +87459,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T14:24:22.503990+00:00"
+  "updated_at": "2026-12-23T16:03:02.900905+00:00"
 }
