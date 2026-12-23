@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "captured_at": "2026-12-23T00:19:32.292500+00:00",
+  "captured_at": "2026-12-23T00:50:25.505248+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6135,16 +6135,16 @@
         "name": "V. Júnior 💥"
       },
       {
-        "player_id": "59476",
-        "action": "sell",
-        "price": 14569000.0,
-        "name": "J. Álvarez"
-      },
-      {
         "player_id": "18186",
         "action": "sell",
         "price": 7227000.0,
         "name": "J. Koundé"
+      },
+      {
+        "player_id": "68497",
+        "action": "sell",
+        "price": 568000.0,
+        "name": "S. Boselli"
       },
       {
         "player_id": "49275",
@@ -6268,6 +6268,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 65.9
+    "pipeline_seconds": 56.8
   }
 }
