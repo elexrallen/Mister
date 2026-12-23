@@ -2,40 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-23T04:28:04.066649+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 4,
-        "max_open": 5,
-        "eligible": 0
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "22601",
-          "name": "Pepelu",
-          "amount": 7278900,
-          "market_value": 7257000.0,
-          "buy_price": 7278900,
-          "threshold": 7497267,
-          "status": "recomendada",
-          "why": "Puja 7.28M € (sube 73,000 € hoy, +30% (21,900 €)). La máquina puede llegar a 7.62M €.",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
       "at": "2026-11-23T06:20:36.329397+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -88624,12 +88590,63 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-23T06:18:38.622146+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "27517",
+            "name": "I. Palazón",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/27517.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 5341500,
+            "market_value": 5369000,
+            "status": "listed"
+          },
+          {
+            "player_id": "52372",
+            "name": "J. Guerra",
+            "position": "MF",
+            "team": "Valencia",
+            "team_id": "19",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/52372.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/19.png",
+            "buy_price": 7552400,
+            "market_value": 7627000,
+            "status": "listed"
+          },
+          {
+            "player_id": "56628",
+            "name": "L. Agoumé 💥",
+            "position": "MF",
+            "team": "Sevilla",
+            "team_id": "17",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/56628.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
+            "buy_price": 11485900,
+            "market_value": 11811000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 417,
-      "won": 154,
+      "bids": 411,
+      "won": 151,
       "lost": 47,
       "lists": 7,
       "accepts": 8,
@@ -88638,7 +88655,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 75
+          "count": 72
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -88659,8 +88676,8 @@
       ]
     },
     "d14": {
-      "bids": 849,
-      "won": 411,
+      "bids": 843,
+      "won": 408,
       "lost": 51,
       "lists": 19,
       "accepts": 19,
@@ -88669,7 +88686,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 182
+          "count": 179
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -88690,5 +88707,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T04:19:46.769773+00:00"
+  "updated_at": "2026-12-23T06:18:38.622146+00:00"
 }
