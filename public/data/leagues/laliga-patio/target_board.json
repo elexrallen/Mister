@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:50:25.020896+00:00",
+  "generated_at": "2026-12-23T02:18:59.812568+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1155,7 +1155,7 @@
   "watch_frees": [],
   "path": [],
   "constraints": {
-    "cycles_left": 21,
+    "cycles_left": 20,
     "cash_lag_hours": 12.0,
     "settle_before_ko": true,
     "sale_limit": 5,
@@ -1166,7 +1166,7 @@
     "n_free": 178,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 252.16027153972223
+    "hours_to_jornada": 250.68378467166667
   },
   "finance": {
     "ok": false,
@@ -1868,7 +1868,7 @@
     "formation": "3-5-2",
     "xi_rule": "formación 3-5-2 · once por xPts · 15 al KO",
     "flex": 0,
-    "cycles_left": 21
+    "cycles_left": 20
   },
   "summary_aspirational": {
     "mode": "aspirational",
