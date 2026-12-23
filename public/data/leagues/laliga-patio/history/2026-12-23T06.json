@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "captured_at": "2026-12-23T06:18:39.193367+00:00",
+  "captured_at": "2026-12-23T06:37:45.905828+00:00",
   "cycle_hour_utc": 6,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6117,10 +6117,10 @@
         "name": "R. García de Haro"
       },
       {
-        "player_id": "18186",
+        "player_id": "70255",
         "action": "sell",
-        "price": 7370000.0,
-        "name": "J. Koundé"
+        "price": 2015000.0,
+        "name": "I. Luque 💥"
       },
       {
         "player_id": "17568",
@@ -6250,6 +6250,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 122.6
+    "pipeline_seconds": 101.0
   }
 }
