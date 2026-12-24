@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:25:56.519022+00:00",
+  "generated_at": "2026-12-24T15:59:40.404264+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1166,7 +1166,7 @@
     "n_free": 175,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 214.5683454163889
+    "hours_to_jornada": 213.00615926194445
   },
   "finance": {
     "ok": false,
@@ -1778,7 +1778,7 @@
       },
       {
         "player_id": "70255",
-        "name": "I. Luque 💥",
+        "name": "I. Luque",
         "position": "MF",
         "ep_score": 41.9,
         "xpts": 3.29,
