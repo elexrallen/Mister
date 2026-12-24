@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "captured_at": "2026-12-24T00:19:22.029141+00:00",
+  "captured_at": "2026-12-24T00:56:37.536445+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6107,16 +6107,16 @@
         "name": "V. Júnior"
       },
       {
-        "player_id": "17453",
-        "action": "sell",
-        "price": 5222000.0,
-        "name": "F. De Jong"
-      },
-      {
         "player_id": "18186",
         "action": "sell",
         "price": 7370000.0,
         "name": "J. Koundé 💥"
+      },
+      {
+        "player_id": "70255",
+        "action": "sell",
+        "price": 2015000.0,
+        "name": "I. Luque 💥"
       },
       {
         "player_id": "2196106",
@@ -6240,6 +6240,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 63.8
+    "pipeline_seconds": 57.0
   }
 }
