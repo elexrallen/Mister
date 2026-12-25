@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "captured_at": "2026-12-25T02:19:32.562085+00:00",
+  "captured_at": "2026-12-25T02:49:43.435345+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6108,22 +6108,22 @@
         "name": "Chupete"
       },
       {
-        "player_id": "12900",
-        "action": "sell",
-        "price": 17274000.0,
-        "name": "V. Júnior"
-      },
-      {
-        "player_id": "17453",
-        "action": "sell",
-        "price": 5238000.0,
-        "name": "F. De Jong"
-      },
-      {
         "player_id": "18186",
         "action": "sell",
         "price": 7512000.0,
         "name": "J. Koundé 💥"
+      },
+      {
+        "player_id": "431",
+        "action": "sell",
+        "price": 10148000.0,
+        "name": "J. Cancelo 💥"
+      },
+      {
+        "player_id": "70255",
+        "action": "sell",
+        "price": 2006000.0,
+        "name": "I. Luque"
       },
       {
         "player_id": "5521763",
@@ -6247,6 +6247,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 61.1
+    "pipeline_seconds": 59.6
   }
 }
