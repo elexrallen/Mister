@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "captured_at": "2026-12-25T16:03:17.240852+00:00",
+  "captured_at": "2026-12-25T16:08:48.157441+00:00",
   "cycle_hour_utc": 16,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6045,6 +6045,12 @@
     ],
     "actions": [
       {
+        "player_id": "17453",
+        "action": "sell",
+        "price": 5278000.0,
+        "name": "F. De Jong"
+      },
+      {
         "player_id": "53098",
         "action": "sell",
         "price": 12453000.0,
@@ -6052,27 +6058,9 @@
       },
       {
         "player_id": "65704",
-        "action": "sell",
+        "action": "lineup",
         "price": 12631000.0,
         "name": "G. Mikautadze 💥"
-      },
-      {
-        "player_id": "4753",
-        "action": "wait",
-        "price": 160000.0,
-        "name": "Y. Álvarez"
-      },
-      {
-        "player_id": "18531",
-        "action": "wait",
-        "price": 409000.0,
-        "name": "A. Febas"
-      },
-      {
-        "player_id": "5517529",
-        "action": "wait",
-        "price": 160000.0,
-        "name": "C. Imga"
       },
       {
         "player_id": "48657",
@@ -6157,11 +6145,29 @@
         "action": "wait",
         "price": 203000.0,
         "name": "S. Eriksson"
+      },
+      {
+        "player_id": "52117",
+        "action": "wait",
+        "price": 5416000.0,
+        "name": "J. Ander Olasagasti"
+      },
+      {
+        "player_id": "58820",
+        "action": "wait",
+        "price": 2057000.0,
+        "name": "M. Casadó"
+      },
+      {
+        "player_id": "270",
+        "action": "wait",
+        "price": 3802000.0,
+        "name": "R. García"
       }
     ],
     "allocation": {
       "balance": -20636565.0,
-      "usable": 34310435.0,
+      "usable": 21679435.0,
       "planned_spend": 0,
       "max_op_cost": 0.0,
       "top_share": 0.0,
@@ -6184,6 +6190,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 69.3
+    "pipeline_seconds": 71.9
   }
 }
