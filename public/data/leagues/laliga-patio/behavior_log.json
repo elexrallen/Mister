@@ -94840,12 +94840,84 @@
           "why": "sin plaza"
         }
       ]
+    },
+    {
+      "at": "2026-12-25T23:15:07.944650+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 24,
+        "open_count": 4,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "53098",
+            "name": "A. Moleiro 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/53098.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 12474000,
+            "market_value": 12453000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10691000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9047800,
+            "market_value": 9113000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14811",
+            "name": "U. Simón",
+            "position": "GK",
+            "team": "Athletic",
+            "team_id": "1",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
+            "buy_price": 10049400,
+            "market_value": 10059000,
+            "status": "listed"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "70918",
+          "name": "B. Silva",
+          "amount": 9636400,
+          "status": "descartada",
+          "why": "sin plaza"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 490,
-      "won": 297,
+      "bids": 488,
+      "won": 295,
       "lost": 49,
       "lists": 13,
       "accepts": 9,
@@ -94858,7 +94930,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 45
+          "count": 42
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -94866,13 +94938,13 @@
         },
         {
           "why": "sin plaza",
-          "count": 9
+          "count": 10
         }
       ]
     },
     "d14": {
-      "bids": 895,
-      "won": 484,
+      "bids": 886,
+      "won": 476,
       "lost": 52,
       "lists": 23,
       "accepts": 19,
@@ -94881,7 +94953,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 186
+          "count": 184
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -94902,5 +94974,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T22:18:11.420304+00:00"
+  "updated_at": "2026-12-25T23:15:07.944650+00:00"
 }
