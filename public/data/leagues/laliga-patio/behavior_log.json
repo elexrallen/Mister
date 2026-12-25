@@ -93497,11 +93497,241 @@
           "why": "Puja 9.05M € (sube 106,000 € hoy, +30% (31,800 €)). La máquina puede llegar a 9.47M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-25T02:18:27.540244+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10652000,
+            "status": "listed"
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11648200,
+            "market_value": 11632000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9047800,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "14811",
+            "name": "U. Simón",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10049400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14811",
+          "name": "U. Simón",
+          "amount": 10049400,
+          "market_value": 10041000.0,
+          "buy_price": 10049400,
+          "threshold": 10350882,
+          "status": "ejecutada",
+          "why": "Puja 10.05M € (sube 28,000 € hoy, +30% (8,400 €)). La máquina puede llegar a 10.54M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20236035729,
+              "id_player": "14811",
+              "action": "update",
+              "bid": 10049400
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 14811,
+              "id_market": 20236035729,
+              "action": "update",
+              "bid": 10049400,
+              "price": 10041000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 11389835,
+                "future": -7707365,
+                "maxDebt": 60143635
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "63705",
+          "name": "I. Radu",
+          "amount": 9047800,
+          "market_value": 9016000.0,
+          "buy_price": 9047800,
+          "threshold": 9319234,
+          "status": "ejecutada",
+          "why": "Puja 9.05M € (sube 106,000 € hoy, +30% (31,800 €)). La máquina puede llegar a 9.47M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20236035728,
+              "id_player": "63705",
+              "action": "update",
+              "bid": 9047800
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 63705,
+              "id_market": 20236035728,
+              "action": "update",
+              "bid": 9047800,
+              "price": 9016000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 11389835,
+                "future": -7707365,
+                "maxDebt": 60143635
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-25T02:19:32.200961+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 23,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10652000,
+            "status": "listed"
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11648200,
+            "market_value": 11632000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9047800,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "14811",
+            "name": "U. Simón",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10049400,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14811",
+          "name": "U. Simón",
+          "amount": 10049400,
+          "market_value": 10041000.0,
+          "buy_price": 10049400,
+          "threshold": 10350882,
+          "status": "recomendada",
+          "why": "Puja 10.05M € (sube 28,000 € hoy, +30% (8,400 €)). La máquina puede llegar a 10.54M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "63705",
+          "name": "I. Radu",
+          "amount": 9047800,
+          "market_value": 9016000.0,
+          "buy_price": 9047800,
+          "threshold": 9319234,
+          "status": "recomendada",
+          "why": "Puja 9.05M € (sube 106,000 € hoy, +30% (31,800 €)). La máquina puede llegar a 9.47M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 465,
+      "bids": 467,
       "won": 233,
       "lost": 49,
       "lists": 9,
@@ -93524,15 +93754,11 @@
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
           "count": 22
-        },
-        {
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
-          "count": 2
         }
       ]
     },
     "d14": {
-      "bids": 880,
+      "bids": 884,
       "won": 460,
       "lost": 52,
       "lists": 19,
@@ -93563,5 +93789,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T00:53:15.747693+00:00"
+  "updated_at": "2026-12-25T02:19:32.200961+00:00"
 }
