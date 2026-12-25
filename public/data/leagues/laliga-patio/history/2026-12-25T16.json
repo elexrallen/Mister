@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "captured_at": "2026-12-25T16:08:48.157441+00:00",
+  "captured_at": "2026-12-25T16:18:19.844898+00:00",
   "cycle_hour_utc": 16,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6045,10 +6045,10 @@
     ],
     "actions": [
       {
-        "player_id": "17453",
+        "player_id": "25621",
         "action": "sell",
-        "price": 5278000.0,
-        "name": "F. De Jong"
+        "price": 10691000.0,
+        "name": "A. Rațiu 💥"
       },
       {
         "player_id": "53098",
@@ -6061,6 +6061,12 @@
         "action": "lineup",
         "price": 12631000.0,
         "name": "G. Mikautadze 💥"
+      },
+      {
+        "player_id": "51135",
+        "action": "sell",
+        "price": 13371000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "48657",
@@ -6103,12 +6109,6 @@
         "action": "sell",
         "price": 10059000.0,
         "name": "U. Simón"
-      },
-      {
-        "player_id": "25621",
-        "action": "sell",
-        "price": 10691000.0,
-        "name": "A. Rațiu 💥"
       },
       {
         "player_id": "63705",
@@ -6190,6 +6190,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 71.9
+    "pipeline_seconds": 111.2
   }
 }
