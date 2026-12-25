@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "captured_at": "2026-12-25T00:19:25.261350+00:00",
+  "captured_at": "2026-12-25T00:53:16.248582+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6114,10 +6114,10 @@
         "name": "V. Júnior"
       },
       {
-        "player_id": "431",
+        "player_id": "17453",
         "action": "sell",
-        "price": 10148000.0,
-        "name": "J. Cancelo 💥"
+        "price": 5238000.0,
+        "name": "F. De Jong"
       },
       {
         "player_id": "70255",
@@ -6247,6 +6247,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 59.0
+    "pipeline_seconds": 63.1
   }
 }
