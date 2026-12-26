@@ -95760,12 +95760,191 @@
           "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-26T18:18:14.825788+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 24,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10721000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9047800,
+            "market_value": 9213000,
+            "status": "listed"
+          },
+          {
+            "player_id": "58980",
+            "name": "V. Rosier",
+            "position": "DF",
+            "team": "Osasuna",
+            "team_id": "50",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/58980.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/50.png",
+            "buy_price": 4667100,
+            "market_value": 4632000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8104200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14911",
+          "name": "Á. García",
+          "amount": 8104200,
+          "market_value": 8067000.0,
+          "buy_price": 8104200,
+          "threshold": 8347326,
+          "status": "ejecutada",
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20256081977,
+              "id_player": "14911",
+              "action": "update",
+              "bid": 8104200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 14911,
+              "id_market": 20256081977,
+              "action": "update",
+              "bid": 8104200,
+              "price": 8067000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -1600965,
+                "future": -9705165,
+                "maxDebt": 62281335
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T18:19:18.995807+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 24,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10721000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9047800,
+            "market_value": 9213000,
+            "status": "listed"
+          },
+          {
+            "player_id": "58980",
+            "name": "V. Rosier",
+            "position": "DF",
+            "team": "Osasuna",
+            "team_id": "50",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/58980.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/50.png",
+            "buy_price": 4667100,
+            "market_value": 4632000,
+            "status": "listed"
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 8104200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14911",
+          "name": "Á. García",
+          "amount": 8104200,
+          "market_value": 8067000.0,
+          "buy_price": 8104200,
+          "threshold": 8347326,
+          "status": "recomendada",
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 453,
-      "won": 257,
+      "won": 256,
       "lost": 49,
       "lists": 11,
       "accepts": 11,
@@ -95774,7 +95953,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 90
+          "count": 89
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -95788,7 +95967,7 @@
     },
     "d14": {
       "bids": 847,
-      "won": 455,
+      "won": 454,
       "lost": 52,
       "lists": 20,
       "accepts": 20,
@@ -95797,7 +95976,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 171
+          "count": 170
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -95818,5 +95997,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T17:55:24.954915+00:00"
+  "updated_at": "2026-12-26T18:19:18.995807+00:00"
 }
