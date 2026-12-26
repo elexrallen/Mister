@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "captured_at": "2026-12-26T22:18:34.545986+00:00",
+  "captured_at": "2026-12-26T22:29:59.638008+00:00",
   "cycle_hour_utc": 22,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6110,10 +6110,10 @@
         "name": "G. Mikautadze 💥"
       },
       {
-        "player_id": "12900",
+        "player_id": "431",
         "action": "sell",
-        "price": 17235000.0,
-        "name": "V. Júnior"
+        "price": 10211000.0,
+        "name": "J. Cancelo 💥"
       },
       {
         "player_id": "5528330",
@@ -6249,6 +6249,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 119.5
+    "pipeline_seconds": 122.1
   }
 }
