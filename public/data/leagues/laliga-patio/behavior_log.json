@@ -2,63 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-26T22:01:51.153354+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 2,
-        "max_open": 5,
-        "eligible": 2,
-        "players": [
-          {
-            "player_id": "33053",
-            "name": "A. de la Fuente",
-            "position": "DF",
-            "team": "Levante",
-            "team_id": "12",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
-            "buy_price": 8993000,
-            "market_value": 9099000,
-            "status": "listed"
-          },
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9677000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "10967",
-          "name": "G. Guedes",
-          "amount": 8669200,
-          "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "result": "perdida"
-        },
-        {
-          "kind": "bid",
-          "player_id": "56925",
-          "name": "J. Aramburu",
-          "amount": 5077300,
-          "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
-        }
-      ]
-    },
-    {
       "at": "2026-11-26T22:20:42.033669+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -96296,21 +96239,58 @@
           "why": "Pon en venta a F. De Jong: el VM ya no sube, juega poco. El siguiente ciclo aceptas (≈ 5.3M €) y el dinero llega al instante."
         }
       ]
+    },
+    {
+      "at": "2026-12-26T22:18:34.062756+00:00",
+      "league": "laliga-patio",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "49275",
+          "name": "A. Almeida",
+          "amount": 1131970.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Puja por A. Almeida (1.1M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza); lista a V. Júnior: el siguiente ciclo aceptas y recuperas el negativo antes de la jornada."
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "12900",
+          "name": "V. Júnior",
+          "amount": 17235000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 442,
-      "won": 247,
+      "bids": 441,
+      "won": 246,
       "lost": 49,
-      "lists": 13,
+      "lists": 14,
       "accepts": 11,
       "profit": 6160770,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 80
+          "count": 79
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -96323,17 +96303,17 @@
       ]
     },
     "d14": {
-      "bids": 848,
-      "won": 451,
+      "bids": 847,
+      "won": 450,
       "lost": 52,
-      "lists": 22,
+      "lists": 23,
       "accepts": 20,
       "profit": 11069990,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 167
+          "count": 166
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -96354,5 +96334,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T21:58:09.015278+00:00"
+  "updated_at": "2026-12-26T22:18:34.062756+00:00"
 }
