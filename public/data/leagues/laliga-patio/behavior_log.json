@@ -2,57 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-26T12:20:26.619121+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "33053",
-            "name": "A. de la Fuente",
-            "position": "DF",
-            "team": "Levante",
-            "team_id": "12",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
-            "buy_price": 8993000,
-            "market_value": 9099000,
-            "status": "listed"
-          },
-          {
-            "player_id": "29223",
-            "name": "M. Soriano 💥",
-            "position": "MF",
-            "team": "Deportivo",
-            "team_id": "6",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/29223.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/6.png",
-            "buy_price": 11826300,
-            "market_value": 11906000,
-            "status": "listed"
-          },
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9677000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": []
-    },
-    {
       "at": "2026-11-26T14:20:18.751564+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -94886,12 +94835,224 @@
           "why": "Puja 4.67M € (sube 117,000 € hoy, +30% (35,100 €)). La máquina puede llegar a 4.86M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-26T13:46:02.269344+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 24,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "53098",
+            "name": "A. Moleiro 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/53098.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 12474000,
+            "market_value": 12515000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10721000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9047800,
+            "market_value": 9213000,
+            "status": "listed"
+          },
+          {
+            "player_id": "58980",
+            "name": "V. Rosier",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 4667100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "unlist",
+          "player_id": "70255",
+          "name": "I. Luque",
+          "amount": null,
+          "market_value": 1950000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Plantilla congelada: se retira del mercado. La reventa no lo vende.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "70255",
+              "action": "remove"
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 70255,
+              "id_market": 20255878723,
+              "action": "remove",
+              "price": 1950000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "58980",
+          "name": "V. Rosier",
+          "amount": 4667100,
+          "market_value": 4632000.0,
+          "buy_price": 4667100,
+          "threshold": 4807113,
+          "status": "ejecutada",
+          "why": "Puja 4.67M € (sube 117,000 € hoy, +30% (35,100 €)). La máquina puede llegar a 4.86M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20252375507,
+              "id_player": "58980",
+              "action": "update",
+              "bid": 4667100
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 58980,
+              "id_market": 20252375507,
+              "action": "update",
+              "bid": 4667100,
+              "price": 4632000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -10074615,
+                "future": -14741715,
+                "maxDebt": 59215535
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T13:47:05.274985+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 24,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "53098",
+            "name": "A. Moleiro 💥",
+            "position": "MF",
+            "team": "Villarreal",
+            "team_id": "20",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/53098.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
+            "buy_price": 12474000,
+            "market_value": 12515000,
+            "status": "listed"
+          },
+          {
+            "player_id": "25621",
+            "name": "A. Rațiu 💥",
+            "position": "DF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25621.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 10608500,
+            "market_value": 10721000,
+            "status": "listed"
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9047800,
+            "market_value": 9213000,
+            "status": "listed"
+          },
+          {
+            "player_id": "58980",
+            "name": "V. Rosier",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 4667100,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "58980",
+          "name": "V. Rosier",
+          "amount": 4667100,
+          "market_value": 4632000.0,
+          "buy_price": 4667100,
+          "threshold": 4807113,
+          "status": "recomendada",
+          "why": "Puja 4.67M € (sube 117,000 € hoy, +30% (35,100 €)). La máquina puede llegar a 4.86M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 469,
-      "won": 260,
+      "bids": 468,
+      "won": 257,
       "lost": 49,
       "lists": 13,
       "accepts": 10,
@@ -94909,15 +95070,11 @@
         {
           "why": "sin plaza",
           "count": 14
-        },
-        {
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 3
         }
       ]
     },
     "d14": {
-      "bids": 844,
+      "bids": 846,
       "won": 436,
       "lost": 52,
       "lists": 19,
@@ -94948,5 +95105,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T12:19:16.100733+00:00"
+  "updated_at": "2026-12-26T13:47:05.274985+00:00"
 }
