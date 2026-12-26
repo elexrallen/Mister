@@ -96248,21 +96248,69 @@
           "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-26T21:58:09.015278+00:00",
+      "league": "laliga-patio",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "49275",
+          "name": "A. Almeida",
+          "amount": 1131970.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Puja por A. Almeida (1.1M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza); lista a V. Júnior: el siguiente ciclo aceptas y recuperas el negativo antes de la jornada."
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "12900",
+          "name": "V. Júnior",
+          "amount": 17235000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "17453",
+          "name": "F. De Jong",
+          "amount": 5336000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Pon en venta a F. De Jong: el VM ya no sube, juega poco. El siguiente ciclo aceptas (≈ 5.3M €) y el dinero llega al instante."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 445,
-      "won": 249,
+      "bids": 442,
+      "won": 247,
       "lost": 49,
-      "lists": 11,
+      "lists": 13,
       "accepts": 11,
       "profit": 6160770,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 82
+          "count": 80
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -96275,10 +96323,10 @@
       ]
     },
     "d14": {
-      "bids": 847,
+      "bids": 848,
       "won": 451,
       "lost": 52,
-      "lists": 20,
+      "lists": 22,
       "accepts": 20,
       "profit": 11069990,
       "short_offers": 0,
@@ -96306,5 +96354,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T20:33:26.350324+00:00"
+  "updated_at": "2026-12-26T21:58:09.015278+00:00"
 }
