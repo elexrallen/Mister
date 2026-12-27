@@ -2,52 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-27T18:32:45.032542+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 1,
-        "max_open": 5,
-        "eligible": 2,
-        "players": [
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9742000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "12900",
-          "name": "V. Júnior",
-          "amount": 16703800,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "64382",
-          "name": "G. Suazo",
-          "amount": 9795200,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "perdida"
-        }
-      ]
-    },
-    {
       "at": "2026-11-27T19:42:54.952414+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -97647,11 +97601,196 @@
           "why": "Puja 10.05M € (sube 24,000 € hoy, +30% (7,200 €)). La máquina puede llegar a 10.55M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-27T19:11:25.173990+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "70918",
+            "name": "B. Silva",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70918.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 9903300,
+            "market_value": 9864000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9310000,
+            "market_value": 9310000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8178000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10050200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10050200,
+          "market_value": 10043000.0,
+          "buy_price": 10050200,
+          "threshold": 10351706,
+          "status": "ejecutada",
+          "why": "Puja 10.05M € (sube 24,000 € hoy, +30% (7,200 €)). La máquina puede llegar a 10.55M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20266263787,
+              "id_player": "40166",
+              "action": "update",
+              "bid": 10050200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 40166,
+              "id_market": 20266263787,
+              "action": "update",
+              "bid": 10050200,
+              "price": 10043000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -1723025,
+                "future": -11773225,
+                "maxDebt": 60612275
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T19:12:44.916645+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "70918",
+            "name": "B. Silva",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70918.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 9903300,
+            "market_value": 9864000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9310000,
+            "market_value": 9310000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8178000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10050200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10050200,
+          "market_value": 10043000.0,
+          "buy_price": 10050200,
+          "threshold": 10351706,
+          "status": "recomendada",
+          "why": "Puja 10.05M € (sube 24,000 € hoy, +30% (7,200 €)). La máquina puede llegar a 10.55M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 437,
+      "bids": 438,
       "won": 285,
       "lost": 49,
       "lists": 25,
@@ -97665,7 +97804,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 24
+          "count": 23
         },
         {
           "why": "sin plaza",
@@ -97674,7 +97813,7 @@
       ]
     },
     "d14": {
-      "bids": 843,
+      "bids": 845,
       "won": 489,
       "lost": 52,
       "lists": 34,
@@ -97705,5 +97844,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T18:20:11.405811+00:00"
+  "updated_at": "2026-12-27T19:12:44.916645+00:00"
 }
