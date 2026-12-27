@@ -4018,8 +4018,8 @@
         const id = rec.player_id || rec.id || "";
         const status = statusLabel[player.status] || "En reventa";
         const price = player.buy_price != null ? formatMoney(player.buy_price) : "";
-        // El añadido guarda el valor del día en que entró, no lo que costó.
-        const paid = player.added_by_hand && price ? `Añadido a mano a ${price}` : price;
+        // El añadido no tiene precio de compra: guarda el valor del día en que entró.
+        const paid = player.added_by_hand ? "A mano" : price;
         const detail = [status, paid].filter(Boolean).join(" · ");
         return `<div class="flip-roster-row">
           ${playerMedia(rec, "is-row")}
