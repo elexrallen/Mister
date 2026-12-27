@@ -2,64 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-27T14:29:19.494623+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 2,
-        "max_open": 5,
-        "eligible": 2,
-        "players": [
-          {
-            "player_id": "33053",
-            "name": "A. de la Fuente",
-            "position": "DF",
-            "team": "Levante",
-            "team_id": "12",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
-            "buy_price": 8993000,
-            "market_value": 9233000,
-            "status": "listed"
-          },
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9742000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "28779",
-          "name": "I. Romero",
-          "amount": 10042000,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "12915",
-          "name": "C. Hernández",
-          "amount": 6594700,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "perdida"
-        }
-      ]
-    },
-    {
       "at": "2026-11-27T16:20:43.352781+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -97077,11 +97019,170 @@
           "why": "Puja 9.9M € (sube 131,000 € hoy, +30% (39,300 €)). La máquina puede llegar a 10.36M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-27T15:42:34.266746+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9310000,
+            "market_value": 9310000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8178000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "70918",
+            "name": "B. Silva",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9903300,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "70918",
+          "name": "B. Silva",
+          "amount": 9903300,
+          "market_value": 9864000.0,
+          "buy_price": 9903300,
+          "threshold": 10200399,
+          "status": "ejecutada",
+          "why": "Puja 9.9M € (sube 131,000 € hoy, +30% (39,300 €)). La máquina puede llegar a 10.36M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20262323851,
+              "id_player": "70918",
+              "action": "update",
+              "bid": 9903300
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 70918,
+              "id_market": 20262323851,
+              "action": "update",
+              "bid": 9903300,
+              "price": 9864000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8180275,
+                "future": -1723025,
+                "maxDebt": 68196475
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T15:43:42.691692+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9310000,
+            "market_value": 9310000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8178000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "70918",
+            "name": "B. Silva",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9903300,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "70918",
+          "name": "B. Silva",
+          "amount": 9903300,
+          "market_value": 9864000.0,
+          "buy_price": 9903300,
+          "threshold": 10200399,
+          "status": "recomendada",
+          "why": "Puja 9.9M € (sube 131,000 € hoy, +30% (39,300 €)). La máquina puede llegar a 10.36M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 435,
+      "bids": 436,
       "won": 251,
       "lost": 49,
       "lists": 24,
@@ -97095,7 +97196,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 30
+          "count": 29
         },
         {
           "why": "sin plaza",
@@ -97104,7 +97205,7 @@
       ]
     },
     "d14": {
-      "bids": 839,
+      "bids": 841,
       "won": 455,
       "lost": 52,
       "lists": 33,
@@ -97135,5 +97236,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T14:19:37.208519+00:00"
+  "updated_at": "2026-12-27T15:43:42.691692+00:00"
 }
