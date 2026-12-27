@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "captured_at": "2026-12-27T22:19:08.963684+00:00",
+  "captured_at": "2026-12-27T22:44:40.790822+00:00",
   "cycle_hour_utc": 22,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6128,10 +6128,10 @@
         "name": "K. Lomónaco"
       },
       {
-        "player_id": "17453",
+        "player_id": "12900",
         "action": "sell",
-        "price": 5386000.0,
-        "name": "F. De Jong"
+        "price": 17204000.0,
+        "name": "V. Júnior"
       },
       {
         "player_id": "5917",
@@ -6140,10 +6140,10 @@
         "name": "I. Zubeldia"
       },
       {
-        "player_id": "51135",
+        "player_id": "17453",
         "action": "sell",
-        "price": 13443000.0,
-        "name": "P. Barrios"
+        "price": 5386000.0,
+        "name": "F. De Jong"
       },
       {
         "player_id": "71037",
@@ -6261,6 +6261,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 142.3
+    "pipeline_seconds": 118.0
   }
 }
