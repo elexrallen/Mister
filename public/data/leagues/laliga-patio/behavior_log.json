@@ -96051,6 +96051,76 @@
           "why": "Oferta 8.8M € vs 9.3M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
         }
       ]
+    },
+    {
+      "at": "2026-12-27T08:18:28.284081+00:00",
+      "league": "laliga-patio",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "12900",
+          "name": "V. Júnior",
+          "amount": 17204000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "70255",
+          "name": "I. Luque",
+          "amount": 1872000.0,
+          "market_value": 1944000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 1.9M € vs 1.9M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "25621",
+          "name": "A. Rațiu 💥",
+          "amount": 11149840.0,
+          "market_value": 10752000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 11.1M € vs 10.8M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "58980",
+          "name": "V. Rosier",
+          "amount": 4863600.0,
+          "market_value": 4747000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 4.9M € vs 4.7M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "63705",
+          "name": "I. Radu",
+          "amount": 8752350.0,
+          "market_value": 9310000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 8.8M € vs 9.3M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        }
+      ]
     }
   ],
   "summary": {
@@ -96058,7 +96128,7 @@
       "bids": 424,
       "won": 251,
       "lost": 49,
-      "lists": 21,
+      "lists": 22,
       "accepts": 11,
       "profit": 6160770,
       "short_offers": 0,
@@ -96078,10 +96148,10 @@
       ]
     },
     "d14": {
-      "bids": 829,
+      "bids": 826,
       "won": 455,
       "lost": 52,
-      "lists": 30,
+      "lists": 31,
       "accepts": 20,
       "profit": 11069990,
       "short_offers": 0,
@@ -96092,7 +96162,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 102
+          "count": 99
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -96109,5 +96179,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T06:40:41.892061+00:00"
+  "updated_at": "2026-12-27T08:18:28.284081+00:00"
 }
