@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "captured_at": "2026-12-27T13:09:05.891311+00:00",
+  "captured_at": "2026-12-27T13:28:03.415216+00:00",
   "cycle_hour_utc": 13,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6138,12 +6138,6 @@
         "name": "J. Koundé 💥"
       },
       {
-        "player_id": "51135",
-        "action": "sell",
-        "price": 13443000.0,
-        "name": "P. Barrios"
-      },
-      {
         "player_id": "58820",
         "action": "wait",
         "price": 1980000.0,
@@ -6198,6 +6192,12 @@
         "name": "Bright Ede"
       },
       {
+        "player_id": "14911",
+        "action": "sell",
+        "price": 8178000.0,
+        "name": "Á. García"
+      },
+      {
         "player_id": "63705",
         "action": "sell",
         "price": 9310000.0,
@@ -6236,10 +6236,10 @@
     ],
     "allocation": {
       "balance": 8180275.0,
-      "usable": 17490275.0,
+      "usable": 25668275.0,
       "planned_spend": 9903300.0,
       "max_op_cost": 9903300.0,
-      "top_share": 0.5662,
+      "top_share": 0.3858,
       "ops": 1,
       "xi_gap_count": 0
     },
@@ -6259,6 +6259,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 66.5
+    "pipeline_seconds": 59.8
   }
 }
