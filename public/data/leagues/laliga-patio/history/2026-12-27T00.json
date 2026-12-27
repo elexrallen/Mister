@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "captured_at": "2026-12-27T00:09:25.157264+00:00",
+  "captured_at": "2026-12-27T00:18:41.668426+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6110,10 +6110,16 @@
         "name": "G. Mikautadze 💥"
       },
       {
-        "player_id": "17453",
+        "player_id": "25621",
         "action": "sell",
-        "price": 5336000.0,
-        "name": "F. De Jong"
+        "price": 10721000.0,
+        "name": "A. Rațiu 💥"
+      },
+      {
+        "player_id": "51135",
+        "action": "sell",
+        "price": 13406000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "5528330",
@@ -6168,12 +6174,6 @@
         "action": "avoid",
         "price": null,
         "name": "Sebastián Cáceres"
-      },
-      {
-        "player_id": "25621",
-        "action": "sell",
-        "price": 10721000.0,
-        "name": "A. Rațiu 💥"
       },
       {
         "player_id": "58980",
@@ -6249,6 +6249,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 108.6
+    "pipeline_seconds": 126.8
   }
 }

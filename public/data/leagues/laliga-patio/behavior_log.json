@@ -96236,21 +96236,58 @@
           "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
         }
       ]
+    },
+    {
+      "at": "2026-12-27T00:18:41.149579+00:00",
+      "league": "laliga-patio",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "49275",
+          "name": "A. Almeida",
+          "amount": 1131970.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Puja por A. Almeida (1.1M €, titular real; tendencia positiva; cubre un hueco de plantilla; revaloriza +0%; sigue al alza); lista a V. Júnior: el siguiente ciclo aceptas y recuperas el negativo antes de la jornada."
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "12900",
+          "name": "V. Júnior",
+          "amount": 17235000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 437,
-      "won": 243,
+      "bids": 436,
+      "won": 242,
       "lost": 49,
-      "lists": 16,
+      "lists": 17,
       "accepts": 11,
       "profit": 6160770,
       "short_offers": 0,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 76
+          "count": 75
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -96263,10 +96300,10 @@
       ]
     },
     "d14": {
-      "bids": 843,
+      "bids": 844,
       "won": 447,
       "lost": 52,
-      "lists": 25,
+      "lists": 26,
       "accepts": 20,
       "profit": 11069990,
       "short_offers": 0,
@@ -96294,5 +96331,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T00:09:24.729608+00:00"
+  "updated_at": "2026-12-27T00:18:41.149579+00:00"
 }
