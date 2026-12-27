@@ -3531,6 +3531,73 @@ body[data-view="today"] #today-opportunities-panel {
   outline-offset: 2px;
 }
 
+.flip-frozen {
+  margin-top: 1rem;
+}
+
+.flip-frozen summary {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.flip-frozen p {
+  margin: 0.5rem 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.flip-frozen-list {
+  display: grid;
+  gap: 0.4rem;
+  max-height: 22rem;
+  overflow-y: auto;
+}
+
+.flip-frozen-row {
+  border-color: rgba(148, 163, 184, 0.28);
+  cursor: pointer;
+}
+
+.flip-frozen-row:has(input:checked) {
+  border-color: #5eead4;
+}
+
+.flip-frozen-row:has(input:disabled) {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.flip-add-check {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: #5eead4;
+}
+
+.flip-add {
+  margin-top: 0.6rem;
+  border: 1px solid #5eead4;
+  background: transparent;
+  color: #5eead4;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.flip-add:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.flip-add:focus-visible,
+.flip-frozen summary:focus-visible {
+  outline: 2px solid #5eead4;
+  outline-offset: 2px;
+}
+
 .behavior-summary {
   display: grid;
   gap: 0.75rem;

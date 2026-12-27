@@ -1,6 +1,6 @@
 # Meter congelados en la reventa: plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** Pasar congelados elegidos a la reventa sin apagar el modo.
 
@@ -30,19 +30,19 @@
 
 **Interfaces — Produces:** `apply_flip_add(league, raw, *, root=None) -> bool`; `plan["flip"]["frozen_players"]` con `player_id, name, position, team, team_id, photo_url, team_logo_url, market_value, starter`; `added_by_hand` en `plan["flip"]["players"]`.
 
-- [ ] Tests que fallan: alta y listado; cupo; Review Focus; diario sin beneficio ni `frozen_players`
-- [ ] Implementar hasta `flip mode ok`; commit
+- [x] Tests que fallan: alta y listado; cupo; Review Focus; diario sin beneficio ni `frozen_players`
+- [x] Implementar hasta `flip mode ok`; commit
 
 ### Task 2: Transporte
 
 **Files:** `workers/refresh-proxy/src/index.js`, `.github/workflows/daily_update.yml`
 
-- [ ] Worker valida y devuelve `flip_add` igual que `flip_release`; workflow llama a `apply_flip_add` y entra en el grupo de concurrencia `flip-…`
-- [ ] Probar el Worker con `fetch` simulado y el script del workflow con un evento de prueba; commit
+- [x] Worker valida y devuelve `flip_add` igual que `flip_release`; workflow llama a `apply_flip_add` y entra en el grupo de concurrencia `flip-…`
+- [x] Probar el Worker con `fetch` simulado y el script del workflow con un evento de prueba; commit
 
 ### Task 3: Interfaz
 
 **Files:** `public/app.js`, `public/styles.css`, `public/index.html`, `public/sw.js` (versiones)
 
-- [ ] Lista plegada con casillas, tope de plazas, aviso de titulares y botón «Meter en la reventa (N)»
-- [ ] Probar en Chromium con datos simulados: tope, confirmación y cuerpo enviado; commit
+- [x] Lista plegada con casillas, tope de plazas, aviso de titulares y botón «Meter en la reventa (N)»
+- [x] Probar en Chromium con datos simulados: tope, confirmación y cuerpo enviado; commit

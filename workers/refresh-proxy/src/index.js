@@ -50,7 +50,7 @@ function clientIp(request) {
   );
 }
 
-function flipReleaseIds(raw) {
+function flipIds(raw) {
   if (!Array.isArray(raw)) return null;
   const ids = [];
   const seen = new Set();
@@ -64,11 +64,12 @@ function flipReleaseIds(raw) {
   return ids.length ? ids : null;
 }
 
-async function dispatchRefresh(env, league, flipMode, flipRelease) {
+async function dispatchRefresh(env, league, flipMode, flipRelease, flipAdd) {
   const repo = (env.GITHUB_REPO || "elexrallen/Mister").replace(/^\/+|\/+$/g, "");
   const client_payload = { league };
   if (flipMode !== null) client_payload.flip_mode = flipMode;
   if (flipRelease) client_payload.flip_release = flipRelease;
+  if (flipAdd) client_payload.flip_add = flipAdd;
   return fetch(`https://api.github.com/repos/${repo}/dispatches`, {
     method: "POST",
     headers: {
@@ -92,7 +93,7 @@ export default {
       return;
     }
     ctx.waitUntil(
-      dispatchRefresh(env, "all", null, null).then(async (gh) => {
+      dispatchRefresh(env, "all", null, null, null).then(async (gh) => {
         if (!gh.ok) {
           const text = await gh.text();
           console.log(`scheduled dispatch failed ${gh.status} ${text.slice(0, 300)}`);
@@ -138,6 +139,7 @@ export default {
     let league = "all";
     let flipMode = null;
     let flipRelease = null;
+    let flipAdd = null;
     try {
       const body = await request.json();
       if (body && typeof body.league === "string" && body.league.trim()) {
@@ -147,7 +149,10 @@ export default {
         flipMode = body.flip_mode;
       }
       if (body && Array.isArray(body.flip_release)) {
-        flipRelease = flipReleaseIds(body.flip_release);
+        flipRelease = flipIds(body.flip_release);
+      }
+      if (body && Array.isArray(body.flip_add)) {
+        flipAdd = flipIds(body.flip_add);
       }
     } catch {
       // body vacío → all
@@ -157,7 +162,7 @@ export default {
       league = "all";
     }
 
-    const gh = await dispatchRefresh(env, league, flipMode, flipRelease);
+    const gh = await dispatchRefresh(env, league, flipMode, flipRelease, flipAdd);
 
     if (!gh.ok) {
       const text = await gh.text();
@@ -189,6 +194,7 @@ export default {
         league,
         flip_mode: flipMode,
         flip_release: flipRelease,
+        flip_add: flipAdd,
         accepted_at: new Date(now).toISOString(),
         recommended_poll_seconds: 15,
         expected_duration_minutes: 12,
