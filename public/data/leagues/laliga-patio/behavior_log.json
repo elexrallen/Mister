@@ -2,216 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-27T21:44:25.316962+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 1,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9742000,
-            "status": "listed"
-          },
-          {
-            "player_id": "64382",
-            "name": "G. Suazo",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 9795200,
-            "market_value": null,
-            "status": "bid"
-          },
-          {
-            "player_id": "12900",
-            "name": "V. Júnior",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 16703800,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "12900",
-          "name": "V. Júnior",
-          "amount": 16703800,
-          "market_value": 16690000.0,
-          "buy_price": 16703800,
-          "threshold": 17204914,
-          "status": "ejecutada",
-          "why": "Puja 16.7M € (sube 46,000 € hoy, +30% (13,800 €)). La máquina puede llegar a 17.52M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19938837601,
-              "id_player": "12900",
-              "action": "update",
-              "bid": 16703800
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 12900,
-              "id_market": 19938837601,
-              "action": "update",
-              "bid": 16703800,
-              "price": 16690000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": 733114,
-                "future": -25765886,
-                "maxDebt": 31610114
-              }
-            }
-          },
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "64382",
-          "name": "G. Suazo",
-          "amount": 9795200,
-          "market_value": 9749000.0,
-          "buy_price": 9795200,
-          "threshold": 10089056,
-          "status": "ejecutada",
-          "why": "Puja 9.8M € (sube 154,000 € hoy, +30% (46,200 €)). La máquina puede llegar a 10.24M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19938837598,
-              "id_player": "64382",
-              "action": "update",
-              "bid": 9795200
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 64382,
-              "id_market": 19938837598,
-              "action": "update",
-              "bid": 9795200,
-              "price": 9749000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": 733114,
-                "future": -25765886,
-                "maxDebt": 31610114
-              }
-            }
-          },
-          "result": "perdida"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-27T21:54:46.521202+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 1,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9742000,
-            "status": "listed"
-          },
-          {
-            "player_id": "64382",
-            "name": "G. Suazo",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 9795200,
-            "market_value": null,
-            "status": "bid"
-          },
-          {
-            "player_id": "12900",
-            "name": "V. Júnior",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 16703800,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "12900",
-          "name": "V. Júnior",
-          "amount": 16703800,
-          "market_value": 16690000.0,
-          "buy_price": 16703800,
-          "threshold": 17204914,
-          "status": "recomendada",
-          "why": "Puja 16.7M € (sube 46,000 € hoy, +30% (13,800 €)). La máquina puede llegar a 17.52M €.",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "64382",
-          "name": "G. Suazo",
-          "amount": 9795200,
-          "market_value": 9749000.0,
-          "buy_price": 9795200,
-          "threshold": 10089056,
-          "status": "recomendada",
-          "why": "Puja 9.8M € (sube 154,000 € hoy, +30% (46,200 €)). La máquina puede llegar a 10.24M €.",
-          "result": "perdida"
-        }
-      ]
-    },
-    {
       "at": "2026-11-27T22:20:04.271920+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -97900,11 +97690,89 @@
           "why": "Puja 10.05M € (sube 24,000 € hoy, +30% (7,200 €)). La máquina puede llegar a 10.55M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-27T22:19:08.558647+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "70918",
+            "name": "B. Silva",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/70918.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 9903300,
+            "market_value": 9864000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "63705",
+            "name": "I. Radu",
+            "position": "GK",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/63705.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 9310000,
+            "market_value": 9310000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8178000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10050200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10050200,
+          "market_value": 10043000.0,
+          "buy_price": 10050200,
+          "threshold": 10351706,
+          "status": "recomendada",
+          "why": "Puja 10.05M € (sube 24,000 € hoy, +30% (7,200 €)). La máquina puede llegar a 10.55M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 440,
+      "bids": 439,
       "won": 285,
       "lost": 49,
       "lists": 25,
@@ -97918,7 +97786,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 21
+          "count": 19
         },
         {
           "why": "sin plaza",
@@ -97927,7 +97795,7 @@
       ]
     },
     "d14": {
-      "bids": 848,
+      "bids": 849,
       "won": 489,
       "lost": 52,
       "lists": 34,
@@ -97958,5 +97826,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T21:09:54.038395+00:00"
+  "updated_at": "2026-12-27T22:19:08.558647+00:00"
 }
