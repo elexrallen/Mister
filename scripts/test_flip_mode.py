@@ -1443,6 +1443,129 @@ def test_frozen_player_on_sale_is_withdrawn() -> None:
     _assert("1" not in book["manual_ids"], book["manual_ids"])
 
 
+def _add_book(**over) -> dict:
+    book = fresh_book()
+    book.update({"active": True, "frozen_ids": ["1", "2"]})
+    book.update(over)
+    return book
+
+
+def _add_cycle(book: dict, squad: list[dict], *, market=None, sales=None) -> tuple[dict, dict]:
+    return build_flip_cycle(
+        book=book,
+        enabled=True,
+        squad=squad,
+        market=market or [],
+        sales_state=sales or {},
+        me={"balance": 20 * M},
+        league_rules=_rules(),
+        now=NOW,
+    )
+
+
+def test_apply_flip_add_only_takes_frozen_ids() -> None:
+    import tempfile
+
+    from flip_mode import apply_flip_add
+
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        save_book("laliga", _add_book(), root=root)
+        _assert(apply_flip_add("laliga", ["99"], root=root) is False, "no congelado")
+        _assert(apply_flip_add("laliga", ["no id"], root=root) is False, "id raro")
+        _assert(apply_flip_add("all", ["1"], root=root) is False, "all")
+        _assert(apply_flip_add("laliga", ["1", "99"], root=root) is True, "congelado")
+        _assert(load_book("laliga", root)["pending_adds"] == ["1"], load_book("laliga", root))
+        save_book("laliga", _add_book(active=False), root=root)
+        _assert(apply_flip_add("laliga", ["1"], root=root) is False, "modo apagado")
+
+
+def test_added_frozen_player_is_listed_as_flip() -> None:
+    squad = [
+        {**_player("1", name="Uno", vm=6 * M, ask=6 * M), "in_lineup": True},
+        _player("2", name="Dos", vm=3 * M, ask=3 * M),
+    ]
+    plan, book = _add_cycle(_add_book(pending_adds=["1"], manual_ids=["1"]), squad)
+    pos = book["positions"]["1"]
+    _assert(pos["buy_price"] == 6 * M and pos["added_by_hand"] is True, pos)
+    _assert(book["frozen_ids"] == ["2"] and book["manual_ids"] == [], book)
+    _assert(book["pending_adds"] == [], book)
+    _assert(_move_kinds(plan) == {("1", "list_for_sale")}, plan["moves"])
+    _assert([r["player_id"] for r in plan["flip"]["players"]] == ["1"], plan["flip"])
+    _assert(plan["flip"]["players"][0]["added_by_hand"] is True, plan["flip"])
+    _assert([r["player_id"] for r in plan["flip"]["frozen_players"]] == ["2"], plan["flip"])
+    _assert(plan["flip"]["frozen_players"][0]["starter"] is False, plan["flip"])
+    plan, _book = _add_cycle(_add_book(), squad)
+    _assert(plan["flip"]["frozen_players"][0]["starter"] is True, plan["flip"])
+
+
+def test_added_listed_player_keeps_listing_and_sells() -> None:
+    """Listado y con oferta: ni se retira ni suma beneficio de compra."""
+    from behavior_log import decisions_from_plan
+
+    squad = [_player("1", name="Uno", vm=6 * M, ask=6 * M, on_sale=True)]
+    offer = {"player_id": "1", "name": "Uno", "amount": 6.3 * M, "status": "pending", "id_bid": 7}
+    plan, book = _add_cycle(
+        _add_book(pending_adds=["1"], manual_ids=["1"]), squad, sales={"pending_offers": [offer]}
+    )
+    _assert(_move_kinds(plan) == {("1", "accept_offer")}, plan["moves"])
+    log = record_cycle({}, {"at": NOW.isoformat(), "decisions": decisions_from_plan(plan)}, NOW)
+    log = reconcile(log, squad_ids=set(), market_ids=set(), now=NOW)
+    _assert(log["summary"]["d7"]["profit"] == 0, log["summary"])
+    _assert(log["summary"]["d7"]["short_offers"] == 0, log["summary"])
+
+
+def test_add_respects_shared_cap() -> None:
+    """Tres abiertas y una puja viva dejan una plaza: entra el primero, el otro sigue congelado."""
+    squad = [_player(str(i), name=f"P{i}", vm=6 * M, ask=6 * M) for i in (1, 2, 11, 12, 13)]
+    positions = {
+        str(i): {"player_id": str(i), "buy_price": 5 * M, "status": "owned"} for i in (11, 12, 13)
+    }
+    watch = {"player_id": "21", "name": "Soler", "buy_price": 6 * M}
+    market = [_player("21", name="Soler", vm=6 * M, ask=6 * M)]
+    # Una puja que ya no está en el mercado no ocupa plaza.
+    watches = {"21": watch, "22": {**watch, "player_id": "22"}}
+    plan, book = _add_cycle(
+        _add_book(pending_adds=["1", "2"], positions=positions, watches=watches), squad, market=market
+    )
+    _assert("1" in book["positions"] and "2" not in book["positions"], book)
+    _assert(book["frozen_ids"] == ["2"] and book["pending_adds"] == [], book)
+    _assert(any(r["player_id"] == "2" and "cupo" in r["why"] for r in plan["flip_skipped"]), plan)
+
+
+def test_add_without_value_or_player_stays_frozen() -> None:
+    squad = [_player("1", name="Uno", vm=0, ask=0)]
+    plan, book = _add_cycle(_add_book(pending_adds=["1", "2"]), squad)
+    _assert(book["positions"] == {} and book["frozen_ids"] == ["1", "2"], book)
+    _assert({r["player_id"] for r in plan["flip_skipped"]} == {"1", "2"}, plan["flip_skipped"])
+
+
+def test_release_cancels_pending_add_and_returns_added() -> None:
+    from flip_mode import release_from_book
+
+    book = release_from_book(_add_book(pending_adds=["1"]), ["1"])
+    _assert(book["pending_adds"] == [] and "1" in book["frozen_ids"], book)
+    squad = [_player("1", name="Uno", vm=6 * M, ask=6 * M)]
+    _plan, book = _add_cycle(_add_book(pending_adds=["1"]), squad)
+    book = release_from_book(book, ["1"])
+    _assert("1" in book["frozen_ids"] and "1" not in book["positions"], book)
+
+
+def test_log_drops_frozen_players() -> None:
+    import tempfile
+
+    from behavior_log import update_league_log
+
+    with tempfile.TemporaryDirectory() as tmp:
+        flip = {"enabled": True, "frozen_count": 1, "frozen_players": [{"player_id": "1"}]}
+        log = update_league_log(
+            "laliga", mode="reventa", plan={}, squad_ids=set(), market_ids=set(),
+            at=NOW, flip=flip, root=Path(tmp),
+        )
+        _assert("frozen_players" not in log["cycles"][-1]["flip"], log["cycles"])
+        _assert("frozen_players" in flip, "no muta el plan")
+
+
 def main() -> None:
     test_allow_new_false_opens_nothing()
     test_frozen_player_on_sale_is_withdrawn()
@@ -1481,6 +1604,13 @@ def main() -> None:
     test_flip_play_ignores_xi_and_percent_caps()
     test_flip_skips_without_positive_revaluation()
     test_apply_flip_toggle_accepts_quoted_json()
+    test_apply_flip_add_only_takes_frozen_ids()
+    test_added_frozen_player_is_listed_as_flip()
+    test_added_listed_player_keeps_listing_and_sells()
+    test_add_respects_shared_cap()
+    test_add_without_value_or_player_stays_frozen()
+    test_release_cancels_pending_add_and_returns_added()
+    test_log_drops_frozen_players()
     print("flip mode ok")
 
 

@@ -235,7 +235,8 @@ def update_league_log(
             "at": ref.isoformat(),
             "league": slug,
             "mode": mode,
-            "flip": flip or {},
+            # La lista de congelados es para la interfaz; en el diario solo pesa.
+            "flip": {k: v for k, v in (flip or {}).items() if k != "frozen_players"},
             "decisions": decisions_from_plan(plan),
         },
         now=ref,

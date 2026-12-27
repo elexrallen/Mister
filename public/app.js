@@ -2150,7 +2150,7 @@
     const clock = cycleClockLabel(data);
     if (hint) {
       hint.textContent = flipOn
-        ? "Reventa: la plantilla congelada no se toca. Solo se acepta una oferta si llega al valor de mercado actual más un 3%."
+        ? "Reventa: la plantilla congelada no se toca, salvo que metas a alguien a mano. Solo se acepta una oferta si llega al valor de mercado actual más un 3%."
         : clock
           ? `${clock}. Listas ahora; el siguiente ciclo aceptas (≈ VM) y el dinero llega al instante.`
           : "Solo movimientos de este ciclo. Listas ahora; el siguiente aceptas y cobra al instante.";
@@ -2195,6 +2195,7 @@
         ${squadDelta ? `<span class="${Number(squadVm.delta_5d) >= 0 ? "delta-up" : "delta-down"}">VM ${escapeHtml(squadDelta)}</span>` : ""}
       </div>
       ${flipRosterHtml(flipOn ? flip.players : [])}
+      ${flipFrozenHtml(flipOn ? flip : {})}
     </article>`;
 
     const groups = [
@@ -2252,6 +2253,7 @@
     bindAssetFallbacks(listRoot);
     bindFlipToggle(flipOn);
     bindFlipRoster();
+    bindFlipFrozen();
     listRoot.querySelectorAll(".cycle-move-chip").forEach((btn) => {
       btn.addEventListener("click", () => {
         const id = btn.getAttribute("data-player-id");
@@ -4015,7 +4017,9 @@
         const rec = tacticalRecord(player);
         const id = rec.player_id || rec.id || "";
         const status = statusLabel[player.status] || "En reventa";
-        const paid = player.buy_price != null ? formatMoney(player.buy_price) : "";
+        const price = player.buy_price != null ? formatMoney(player.buy_price) : "";
+        // El añadido no tiene precio de compra: guarda el valor del día en que entró.
+        const paid = player.added_by_hand ? "A mano" : price;
         const detail = [status, paid].filter(Boolean).join(" · ");
         return `<div class="flip-roster-row">
           ${playerMedia(rec, "is-row")}
@@ -4043,6 +4047,90 @@
         );
       });
     });
+  }
+
+  function flipFrozenHtml(flip) {
+    const rows = Array.isArray(flip.frozen_players) ? flip.frozen_players : [];
+    if (!rows.length) return "";
+    const used = Array.isArray(flip.players) ? flip.players.length : 0;
+    const max = Number(flip.max_open) || 0;
+    const free = Math.max(0, max - used);
+    const items = rows
+      .map((player) => {
+        const rec = tacticalRecord(player);
+        const value = player.market_value ? formatMoney(player.market_value) : "Sin valor";
+        const detail = [player.position, value, player.starter ? "Titular" : ""].filter(Boolean).join(" · ");
+        const off = !free || !player.market_value;
+        return `<label class="flip-roster-row flip-frozen-row">
+          ${playerMedia(rec, "is-row")}
+          <span class="flip-roster-main">
+            <strong>${escapeHtml(player.name || "Jugador")}</strong>
+            <small>${escapeHtml(detail)}</small>
+          </span>
+          <input type="checkbox" class="flip-add-check" data-player-id="${escapeHtml(player.player_id || "")}" data-player-name="${escapeHtml(player.name || "este jugador")}" data-starter="${player.starter ? "1" : ""}" data-no-value="${player.market_value ? "" : "1"}"${off ? " disabled" : ""} />
+        </label>`;
+      })
+      .join("");
+    const note = free
+      ? `${free === 1 ? "Queda 1 plaza" : `Quedan ${free} plazas`} de ${max}. Cada jugador que metas ocupa una hasta que se venda.`
+      : `Las ${max} plazas están ocupadas. Saca a alguien o espera a que se venda.`;
+    return `<details class="flip-frozen" data-free="${free}">
+      <summary>Plantilla congelada (${rows.length})</summary>
+      <p>${escapeHtml(note)}</p>
+      <div class="flip-frozen-list">${items}</div>
+      <button type="button" class="flip-add" disabled>Meter en la reventa</button>
+    </details>`;
+  }
+
+  function bindFlipFrozen() {
+    const root = document.querySelector(".flip-frozen");
+    if (!root) return;
+    const free = Number(root.getAttribute("data-free")) || 0;
+    const btn = root.querySelector(".flip-add");
+    const checks = [...root.querySelectorAll(".flip-add-check")];
+    const picked = () => checks.filter((c) => c.checked);
+    const sync = () => {
+      const n = picked().length;
+      checks.forEach((c) => {
+        c.disabled = Boolean(c.getAttribute("data-no-value")) || (!c.checked && n >= free);
+      });
+      btn.disabled = !n;
+      btn.textContent = n ? `Meter en la reventa (${n})` : "Meter en la reventa";
+    };
+    checks.forEach((c) => c.addEventListener("change", sync));
+    btn.addEventListener("click", () => {
+      requestFlipAdd(
+        picked().map((c) => ({
+          id: c.getAttribute("data-player-id") || "",
+          name: c.getAttribute("data-player-name") || "este jugador",
+          starter: Boolean(c.getAttribute("data-starter")),
+        }))
+      );
+    });
+    sync();
+  }
+
+  async function requestFlipAdd(players) {
+    const rows = players.filter((p) => p.id);
+    if (!rows.length) return;
+    const names = rows.map((p) => p.name).join(", ");
+    const starters = rows.filter((p) => p.starter).map((p) => p.name);
+    const message = [
+      `¿Meter en la reventa a ${names}? Se ponen en venta y se acepta una oferta según el valor de mercado, aunque pagaras más.`,
+      starters.length ? `Ojo, en tu once ahora: ${starters.join(", ")}.` : "",
+    ]
+      .filter(Boolean)
+      .join("\n\n");
+    if (!window.confirm(message)) return;
+    const league = currentLeagueSlug || "";
+    if (!league) {
+      setRefreshUi("error", "Elige una liga antes de meter jugadores en la reventa.");
+      return;
+    }
+    await postRefresh(
+      { league, flip_add: rows.map((p) => p.id) },
+      `Metiendo en la reventa a ${names}…`
+    );
   }
 
   async function requestFlipRelease(playerId, name, status) {
@@ -4142,6 +4230,14 @@
         setRefreshUi(
           "error",
           "El Worker desplegado no reenvía la salida de reventa. Redesplega workers/refresh-proxy (npx wrangler deploy)."
+        );
+        return;
+      }
+      const askedAdd = body && Array.isArray(body.flip_add);
+      if (askedAdd && !(payload && Array.isArray(payload.flip_add))) {
+        setRefreshUi(
+          "error",
+          "El Worker desplegado no reenvía la entrada en reventa. Redesplega workers/refresh-proxy (npx wrangler deploy)."
         );
         return;
       }

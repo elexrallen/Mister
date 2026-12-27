@@ -12,7 +12,9 @@ momento de activarlo queda congelada. Un alta posterior solo es reventa si
 la máquina ya la tenía vigilada: la cláusula y la puja hecha a mano se
 congelan igual y, si están en el mercado, se retiran. Cada compra abierta
 y cada puja vigilada se pueden sacar a mano: pasan a la plantilla congelada
-y el modo deja de venderlas. Apagar el modo borra el libro: las compras de
+y el modo deja de venderlas. Un congelado también se puede meter a mano: ocupa
+plaza del cupo y entra con el valor de mercado de ese ciclo, no con lo que se
+pagó. Apagar el modo borra el libro: las compras de
 esa tanda dejan de ser reventa y, al volver a activarlo, entran en la
 plantilla que se congela.
 """
@@ -68,7 +70,7 @@ def _now_iso(now: datetime | None) -> str:
 
 
 def fresh_book() -> dict[str, Any]:
-    return {"active": False, "frozen_ids": [], "positions": {}, "watches": {}, "manual_ids": []}
+    return {"active": False, "frozen_ids": [], "positions": {}, "watches": {}, "manual_ids": [], "pending_adds": []}
 
 
 def leagues_root(root: Path | None = None) -> Path:
@@ -143,6 +145,7 @@ def load_book(slug: str, root: Path | None = None) -> dict[str, Any]:
     data.setdefault("positions", {})
     data.setdefault("watches", {})
     data.setdefault("manual_ids", [])
+    data.setdefault("pending_adds", [])
     return data
 
 
@@ -200,6 +203,7 @@ def release_from_book(book: dict[str, Any] | None, ids: list[str]) -> dict[str, 
         watches.pop(pid, None)
         _freeze(book, frozen, pid)
         _mark_manual(book, pid)
+    book["pending_adds"] = [pid for pid in book.get("pending_adds") or [] if str(pid) not in ids]
     return book
 
 
@@ -210,6 +214,29 @@ def apply_flip_release(league: str, raw: Any, *, root: Path | None = None) -> bo
     if not slug or slug == "all" or not ids:
         return False
     save_book(slug, release_from_book(load_book(slug, root), ids), root=root)
+    return True
+
+
+def apply_flip_add(league: str, raw: Any, *, root: Path | None = None) -> bool:
+    """Deja pedidos los congelados que el siguiente ciclo mete en la reventa.
+
+    El alta necesita el valor de mercado, que aquí no se conoce. Con el modo sin
+    activar, o si ningún id está congelado, no toca nada.
+    """
+    slug = str(league or "").strip()
+    ids = _release_ids(raw)
+    if not slug or slug == "all" or not ids:
+        return False
+    book = load_book(slug, root)
+    if not book.get("active"):
+        return False
+    frozen = {str(pid) for pid in book.get("frozen_ids") or []}
+    ids = [pid for pid in ids if pid in frozen]
+    if not ids:
+        return False
+    pending = [str(pid) for pid in book.get("pending_adds") or []]
+    book["pending_adds"] = pending + [pid for pid in ids if pid not in pending]
+    save_book(slug, book, root=root)
     return True
 
 
@@ -350,20 +377,104 @@ def _mark_manual(book: dict[str, Any], pid: str) -> None:
         ids.append(pid)
 
 
+def _market_index(market: list[dict[str, Any]] | None) -> dict[str, dict[str, Any]]:
+    """El universo y los libres llegan juntos. Si hay dos fichas, manda la de hoy."""
+    out: dict[str, dict[str, Any]] = {}
+    for row in market or []:
+        if not isinstance(row, dict):
+            continue
+        pid = _pid(row)
+        if not pid:
+            continue
+        prev = out.get(pid)
+        if prev is None or (_free_daily_listing(row) and not _free_daily_listing(prev)):
+            out[pid] = row
+    return out
+
+
+def _take_pending_adds(
+    book: dict[str, Any],
+    *,
+    by_id: dict[str, dict[str, Any]],
+    by_market: dict[str, dict[str, Any]],
+    now_iso: str,
+) -> list[dict[str, Any]]:
+    """Abre como reventa los congelados pedidos a mano. Devuelve los que no entran.
+
+    La orden vale para un ciclo: lo que no cabe o no trae valor sigue congelado.
+    """
+    pending = [str(pid) for pid in book.get("pending_adds") or []]
+    book["pending_adds"] = []
+    frozen = {str(pid) for pid in book.get("frozen_ids") or []}
+    positions = book["positions"]
+    max_open = int(config.FLIP_MAX_OPEN)
+    open_ids = {
+        str(pid)
+        for pid, pos in positions.items()
+        if isinstance(pos, dict) and pos.get("status") != "sold"
+    }
+    # Solo ocupa plaza la puja cuyo libre sigue hoy en la subasta.
+    bids = {
+        str(pid)
+        for pid in book.get("watches") or {}
+        if str(pid) not in by_id and _free_daily_listing(by_market.get(str(pid)))
+    }
+    taken = len(open_ids | bids)
+    rejected: list[dict[str, Any]] = []
+    for pid in pending:
+        if pid not in frozen:
+            continue
+        player = by_id.get(pid)
+        vm = _vm(player) if player else 0.0
+        why = None
+        if player is None:
+            why = "ya no está en la plantilla: no entra en la reventa"
+        elif vm <= 0:
+            why = "sin valor de mercado: sigue congelado"
+        elif taken >= max_open:
+            why = f"cupo de reventa lleno ({max_open}): sigue congelado"
+        if why:
+            rejected.append(
+                {
+                    "kind": KIND_LIST,
+                    "player_id": pid,
+                    "name": (player or {}).get("name") or "",
+                    "why": why,
+                    "status": "descartada",
+                }
+            )
+            continue
+        listed = _listed(player)
+        positions[pid] = {
+            "player_id": pid,
+            "name": player.get("name"),
+            "buy_price": round(vm),
+            "added_by_hand": True,
+            "opened_at": now_iso,
+            "status": "listed" if listed else "owned",
+            "listed": listed,
+        }
+        for key in ("frozen_ids", "manual_ids"):
+            book[key] = [item for item in book.get(key) or [] if str(item) != pid]
+        taken += 1
+    return rejected
+
+
 def _sync_book(
     book: dict[str, Any] | None,
     *,
     enabled: bool,
     squad: list[dict[str, Any]],
+    by_market: dict[str, dict[str, Any]],
     now_iso: str,
-) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+) -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, Any]]]:
     book = deepcopy(book) if isinstance(book, dict) else fresh_book()
     book.setdefault("frozen_ids", [])
     book.setdefault("positions", {})
     book.setdefault("watches", {})
     book.setdefault("manual_ids", [])
     if not enabled:
-        return fresh_book(), []
+        return fresh_book(), [], []
     by_id: dict[str, dict[str, Any]] = {}
     order: list[str] = []
     for player in squad:
@@ -434,6 +545,9 @@ def _sync_book(
             pull_off.append(player)
         del book["positions"][pid]
 
+    rejected = _take_pending_adds(book, by_id=by_id, by_market=by_market, now_iso=now_iso)
+    frozen = {str(pid) for pid in book.get("frozen_ids") or []}
+
     # El libro se guarda antes del POST. Si el retiro falló, el siguiente ciclo lo repite.
     queued = {_pid(player) for player in pull_off}
     for raw in book.get("manual_ids") or []:
@@ -452,7 +566,7 @@ def _sync_book(
         if _listed(player):
             pull_off.append(player)
             queued.add(pid)
-    return book, pull_off
+    return book, pull_off, rejected
 
 
 def _move(player: dict[str, Any], *, kind: str, amount: float, why: str, extra: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -660,6 +774,7 @@ def _flip_roster(book: dict[str, Any], squad: list[dict[str, Any]]) -> list[dict
                 "buy_price": None if buy is None else round(buy),
                 "market_value": round(vm) if vm > 0 else None,
                 "status": "listed" if listed else "owned",
+                "added_by_hand": bool(pos.get("added_by_hand")),
             }
         )
     owned = {row["player_id"] for row in rows}
@@ -684,6 +799,28 @@ def _flip_roster(book: dict[str, Any], squad: list[dict[str, Any]]) -> list[dict
         )
     order = {"listed": 0, "owned": 1, "bid": 2}
     rows.sort(key=lambda row: (order.get(str(row.get("status")), 9), str(row.get("name") or "")))
+    return rows
+
+
+def _frozen_roster(book: dict[str, Any], squad: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Congelados que siguen en plantilla: los que se pueden meter a mano."""
+    frozen = {str(pid) for pid in book.get("frozen_ids") or []}
+    rows = [
+        {
+            "player_id": _pid(player),
+            "name": player.get("name") or "",
+            "position": player.get("position"),
+            "team": player.get("team"),
+            "team_id": player.get("team_id"),
+            "photo_url": player.get("photo_url"),
+            "team_logo_url": player.get("team_logo_url"),
+            "market_value": round(_vm(player)) or None,
+            "starter": player.get("in_lineup") is True,
+        }
+        for player in squad
+        if _pid(player) in frozen
+    ]
+    rows.sort(key=lambda row: -(row["market_value"] or 0))
     return rows
 
 
@@ -720,7 +857,10 @@ def build_flip_cycle(
         for p in (squad or [])
         if isinstance(p, dict)
     ]
-    book, manual_listed = _sync_book(book, enabled=enabled, squad=squad, now_iso=now_iso)
+    by_market = _market_index(market)
+    book, manual_listed, rejected_adds = _sync_book(
+        book, enabled=enabled, squad=squad, by_market=by_market, now_iso=now_iso
+    )
     rules = league_rules or {}
     me = me if isinstance(me, dict) else {}
     cap = _max_squad(rules, max_squad)
@@ -745,7 +885,7 @@ def build_flip_cycle(
     profit_label = _profit_label(min_profit)
 
     moves: list[dict[str, Any]] = []
-    skipped: list[dict[str, Any]] = []
+    skipped: list[dict[str, Any]] = list(rejected_adds)
     accept_ids: set[str] = set()
     cash_in = 0.0
 
@@ -811,7 +951,8 @@ def build_flip_cycle(
         if vm <= 0:
             vm = _vm(offer)
         extra = {
-            "buy_price": round(buy),
+            # El añadido a mano no tiene precio de compra: el diario no le suma beneficio.
+            "buy_price": None if pos.get("added_by_hand") else round(buy),
             "market_value": round(vm) if vm > 0 else None,
             "from_machine": offer.get("from_machine", True),
             # El check y el botón circular identifican la oferta y el listado,
@@ -908,7 +1049,10 @@ def build_flip_cycle(
                 kind=KIND_LIST,
                 amount=price,
                 why=f"Listar a {_fmt_money(price)} para que la máquina oferte en el siguiente ciclo.",
-                extra={"buy_price": None if buy is None else round(buy), "list_reason": "flip"},
+                extra={
+                    "buy_price": None if buy is None or pos.get("added_by_hand") else round(buy),
+                    "list_reason": "flip",
+                },
             )
         )
         list_room -= 1
@@ -984,17 +1128,6 @@ def build_flip_cycle(
             )
 
     max_open = int(config.FLIP_MAX_OPEN)
-    by_market: dict[str, dict[str, Any]] = {}
-    for row in market or []:
-        if not isinstance(row, dict):
-            continue
-        pid = _pid(row)
-        if not pid:
-            continue
-        # El universo y los libres llegan juntos. Si hay dos fichas, manda la de hoy.
-        prev = by_market.get(pid)
-        if prev is None or (_free_daily_listing(row) and not _free_daily_listing(prev)):
-            by_market[pid] = row
     pending_sale = {
         pid
         for pid, pos in positions.items()
@@ -1253,6 +1386,7 @@ def build_flip_cycle(
             "max_open": max_open,
             "eligible": len(quotes),
             "players": _flip_roster(book, squad),
+            "frozen_players": _frozen_roster(book, squad),
         },
         "flip_skipped": skipped,
     }
