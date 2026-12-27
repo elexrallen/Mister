@@ -23,6 +23,14 @@ npx --yes wrangler@4 deploy
 
 Anota la URL que imprime Wrangler (`https://mister-refresh.<cuenta>.workers.dev`).
 
+### Despliegue automático
+
+Tras esa primera vez, `.github/workflows/deploy_worker.yml` lo despliega solo al
+mergear en `main` cambios de esta carpeta. También se lanza a mano desde Actions.
+Necesita el secreto del repo `CLOUDFLARE_API_TOKEN`, creado con la plantilla
+**Edit Cloudflare Workers**. Si el token ve más de una cuenta, añade también
+`CLOUDFLARE_ACCOUNT_ID`. Los secretos del Worker se conservan en cada despliegue.
+
 ## 3. Config de la PWA
 
 ```bash
