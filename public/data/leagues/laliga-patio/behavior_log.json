@@ -2,120 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-27T02:19:59.391512+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 2,
-        "max_open": 5,
-        "eligible": 2,
-        "players": [
-          {
-            "player_id": "33053",
-            "name": "A. de la Fuente",
-            "position": "DF",
-            "team": "Levante",
-            "team_id": "12",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
-            "buy_price": 8993000,
-            "market_value": 9099000,
-            "status": "listed"
-          },
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9677000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "10967",
-          "name": "G. Guedes",
-          "amount": 8669200,
-          "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "result": "perdida"
-        },
-        {
-          "kind": "bid",
-          "player_id": "56925",
-          "name": "J. Aramburu",
-          "amount": 5077300,
-          "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-27T03:20:29.181077+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 21,
-        "open_count": 2,
-        "max_open": 5,
-        "eligible": 2,
-        "players": [
-          {
-            "player_id": "33053",
-            "name": "A. de la Fuente",
-            "position": "DF",
-            "team": "Levante",
-            "team_id": "12",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/33053.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/12.png",
-            "buy_price": 8993000,
-            "market_value": 9099000,
-            "status": "listed"
-          },
-          {
-            "player_id": "14811",
-            "name": "U. Simón",
-            "position": "GK",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14811.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 9614700,
-            "market_value": 9677000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "10967",
-          "name": "G. Guedes",
-          "amount": 8669200,
-          "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "result": "perdida"
-        },
-        {
-          "kind": "bid",
-          "player_id": "56925",
-          "name": "J. Aramburu",
-          "amount": 5077300,
-          "status": "descartada",
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
-        }
-      ]
-    },
-    {
       "at": "2026-11-27T04:20:33.187988+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -94811,7 +94697,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -94886,7 +94773,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -94990,7 +94878,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -95065,7 +94954,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -95169,7 +95059,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -95244,7 +95135,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -95348,7 +95240,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -95423,7 +95316,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -95527,7 +95421,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -95602,7 +95497,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -95706,7 +95602,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -95781,7 +95678,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -95885,7 +95783,8 @@
                 "maxDebt": 62281335
               }
             }
-          }
+          },
+          "result": "ganada"
         }
       ]
     },
@@ -95960,7 +95859,8 @@
           "buy_price": 8104200,
           "threshold": 8347326,
           "status": "recomendada",
-          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €."
+          "why": "Puja 8.1M € (sube 124,000 € hoy, +30% (37,200 €)). La máquina puede llegar a 8.47M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -96233,12 +96133,82 @@
           "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
         }
       ]
+    },
+    {
+      "at": "2026-12-27T04:18:35.692998+00:00",
+      "league": "laliga-patio",
+      "mode": "normal",
+      "flip": {
+        "enabled": false,
+        "frozen_count": 0,
+        "open_count": 0,
+        "max_open": 5,
+        "eligible": 0,
+        "players": []
+      },
+      "decisions": [
+        {
+          "kind": "list_for_sale",
+          "player_id": "12900",
+          "name": "V. Júnior",
+          "amount": 17204000.0,
+          "market_value": null,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Pon en venta a V. Júnior (≈ 17.2M €): el siguiente ciclo aceptas y el dinero llega al instante, antes de la jornada."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "70255",
+          "name": "I. Luque",
+          "amount": 1872000.0,
+          "market_value": 1944000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 1.9M € vs 1.9M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "25621",
+          "name": "A. Rațiu 💥",
+          "amount": 11149840.0,
+          "market_value": 10752000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 11.1M € vs 10.8M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "58980",
+          "name": "V. Rosier",
+          "amount": 4863600.0,
+          "market_value": 4747000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 4.9M € vs 4.7M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        },
+        {
+          "kind": "hold_offer",
+          "player_id": "63705",
+          "name": "I. Radu",
+          "amount": 8752350.0,
+          "market_value": 9310000.0,
+          "buy_price": null,
+          "threshold": null,
+          "status": "recomendada",
+          "why": "Oferta 8.8M € vs 9.3M € de VM: en cartera, no hace falta cerrarla. Sigue listado como colchón."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 430,
-      "won": 238,
+      "bids": 427,
+      "won": 251,
       "lost": 49,
       "lists": 19,
       "accepts": 11,
@@ -96247,11 +96217,11 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 71
+          "count": 70
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 41
+          "count": 40
         },
         {
           "why": "sin plaza",
@@ -96260,8 +96230,8 @@
       ]
     },
     "d14": {
-      "bids": 838,
-      "won": 443,
+      "bids": 833,
+      "won": 455,
       "lost": 52,
       "lists": 28,
       "accepts": 20,
@@ -96270,11 +96240,11 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 159
+          "count": 157
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 107
+          "count": 106
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -96291,5 +96261,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T02:18:24.374544+00:00"
+  "updated_at": "2026-12-27T04:18:35.692998+00:00"
 }
