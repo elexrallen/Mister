@@ -40,14 +40,22 @@
       "opened_at": "2026-12-27T13:27:01.121962+00:00",
       "status": "listed",
       "listed": true
-    }
-  },
-  "watches": {
+    },
     "70918": {
       "player_id": "70918",
       "name": "B. Silva",
       "buy_price": 9903300,
-      "bid_at": "2026-12-27T15:43:42.691692+00:00"
+      "opened_at": "2026-12-27T16:18:36.290089+00:00",
+      "status": "listed",
+      "listed": true
+    }
+  },
+  "watches": {
+    "40166": {
+      "player_id": "40166",
+      "name": "A. Tchouaméni",
+      "buy_price": 10050200,
+      "bid_at": "2026-12-27T16:19:54.652731+00:00"
     }
   },
   "manual_ids": [],
