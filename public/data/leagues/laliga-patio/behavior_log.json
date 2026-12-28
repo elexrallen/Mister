@@ -2,75 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-28T10:20:52.946965+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 22,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "33053",
-            "name": "A. de la Fuente",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 9368200,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "33053",
-          "name": "A. de la Fuente",
-          "amount": 9368200,
-          "market_value": 9337000.0,
-          "buy_price": 9368200,
-          "threshold": 9649246,
-          "status": "ejecutada",
-          "why": "Puja 9.37M € (sube 104,000 € hoy, +30% (31,200 €)). La máquina puede llegar a 9.8M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19945947718,
-              "id_player": "33053",
-              "action": "update",
-              "bid": 9368200
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 33053,
-              "id_market": 19945947718,
-              "action": "update",
-              "bid": 9368200,
-              "price": 9337000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -10141385,
-                "future": -19509585,
-                "maxDebt": 39738915
-              }
-            }
-          },
-          "result": "ganada"
-        }
-      ]
-    },
-    {
       "at": "2026-11-28T10:32:00.555958+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -98085,11 +98016,170 @@
           "why": "Puja 10.07M € (sube 163,000 € hoy, +30% (48,900 €)). La máquina puede llegar a 10.52M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-28T10:25:38.423658+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10050200,
+            "market_value": 10040000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8279000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10070900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "4836153",
+          "name": "J. David",
+          "amount": 10070900,
+          "market_value": 10022000.0,
+          "buy_price": 10070900,
+          "threshold": 10373027,
+          "status": "ejecutada",
+          "why": "Puja 10.07M € (sube 163,000 € hoy, +30% (48,900 €)). La máquina puede llegar a 10.52M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20272455178,
+              "id_player": "4836153",
+              "action": "update",
+              "bid": 10070900
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 4836153,
+              "id_market": 20272455178,
+              "action": "update",
+              "bid": 10070900,
+              "price": 10022000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8359475,
+                "future": -1711425,
+                "maxDebt": 68628825
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T10:26:37.319524+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10050200,
+            "market_value": 10040000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8279000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 10070900,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "4836153",
+          "name": "J. David",
+          "amount": 10070900,
+          "market_value": 10022000.0,
+          "buy_price": 10070900,
+          "threshold": 10373027,
+          "status": "recomendada",
+          "why": "Puja 10.07M € (sube 163,000 € hoy, +30% (48,900 €)). La máquina puede llegar a 10.52M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 446,
+      "bids": 448,
       "won": 306,
       "lost": 49,
       "lists": 26,
@@ -98112,7 +98202,7 @@
       ]
     },
     "d14": {
-      "bids": 853,
+      "bids": 855,
       "won": 510,
       "lost": 52,
       "lists": 35,
@@ -98143,5 +98233,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T10:19:34.574330+00:00"
+  "updated_at": "2026-12-28T10:26:37.319524+00:00"
 }
