@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:19:24.221485+00:00",
+  "generated_at": "2026-12-28T06:19:56.099293+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -1163,10 +1163,10 @@
     "max_debt": 68628825.0,
     "bid_cap": 68628825.0,
     "max_squad": 25,
-    "n_free": 178,
+    "n_free": 180,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 128.67731750333334
+    "hours_to_jornada": 126.66850578333333
   },
   "finance": {
     "ok": false,
