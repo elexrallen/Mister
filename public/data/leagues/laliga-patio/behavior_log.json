@@ -96908,11 +96908,245 @@
           "why": "Puja 7.3M € (sube 74,000 € hoy, +30% (22,200 €)). La máquina puede llegar a 7.64M €."
         }
       ]
+    },
+    {
+      "at": "2026-12-29T14:18:29.199816+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 10070900,
+            "market_value": 10068000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8365000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7300200,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9413500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9413500,
+          "market_value": 9394000.0,
+          "buy_price": 9413500,
+          "threshold": 9695905,
+          "status": "ejecutada",
+          "why": "Puja 9.41M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 9.86M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20282430567,
+              "id_player": "25630",
+              "action": "update",
+              "bid": 9413500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 25630,
+              "id_market": 20282430567,
+              "action": "update",
+              "bid": 9413500,
+              "price": 9394000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8629775,
+                "future": -8083925,
+                "maxDebt": 62482575
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "28395",
+          "name": "M. Dituro",
+          "amount": 7300200,
+          "market_value": 7278000.0,
+          "buy_price": 7300200,
+          "threshold": 7519206,
+          "status": "ejecutada",
+          "why": "Puja 7.3M € (sube 74,000 € hoy, +30% (22,200 €)). La máquina puede llegar a 7.64M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20282430561,
+              "id_player": "28395",
+              "action": "update",
+              "bid": 7300200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 28395,
+              "id_market": 20282430561,
+              "action": "update",
+              "bid": 7300200,
+              "price": 7278000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8629775,
+                "future": -8083925,
+                "maxDebt": 62482575
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T14:19:41.373219+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 10070900,
+            "market_value": 10068000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8365000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7300200,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9413500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9413500,
+          "market_value": 9394000.0,
+          "buy_price": 9413500,
+          "threshold": 9695905,
+          "status": "recomendada",
+          "why": "Puja 9.41M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 9.86M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "28395",
+          "name": "M. Dituro",
+          "amount": 7300200,
+          "market_value": 7278000.0,
+          "buy_price": 7300200,
+          "threshold": 7519206,
+          "status": "recomendada",
+          "why": "Puja 7.3M € (sube 74,000 € hoy, +30% (22,200 €)). La máquina puede llegar a 7.64M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 414,
+      "bids": 418,
       "won": 323,
       "lost": 2,
       "lists": 27,
@@ -96935,7 +97169,7 @@
       ]
     },
     "d14": {
-      "bids": 858,
+      "bids": 862,
       "won": 511,
       "lost": 51,
       "lists": 35,
@@ -96966,5 +97200,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T13:12:06.767116+00:00"
+  "updated_at": "2026-12-29T14:19:41.373219+00:00"
 }
