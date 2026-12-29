@@ -96715,21 +96715,367 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-29T04:18:27.286163+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "40166",
+            "name": "A. Tchouaméni",
+            "position": "MF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/40166.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 10050200,
+            "market_value": 10005000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 10070900,
+            "market_value": 10068000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8365000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7300200,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9413500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "4836153",
+          "name": "J. David 💥",
+          "amount": 10122220,
+          "market_value": 10068000,
+          "buy_price": 10070900,
+          "threshold": 10370040,
+          "status": "ejecutada",
+          "why": "Oferta 10.12M € no llega a 10.37M € (valor de mercado 10.07M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20276206160
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 4836153,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798603200
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "14911",
+          "name": "Á. García",
+          "amount": 8361790,
+          "market_value": 8365000,
+          "buy_price": null,
+          "threshold": 8615950,
+          "status": "ejecutada",
+          "why": "Oferta 8.36M € no llega a 8.62M € (valor de mercado 8.37M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20276206158
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 14911,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798603200
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "40166",
+          "name": "A. Tchouaméni",
+          "amount": 10341200,
+          "market_value": 10005000,
+          "buy_price": 10050200,
+          "threshold": 10305150,
+          "status": "ejecutada",
+          "why": "Oferta 10.34M € llega al +3% del valor de mercado (10.01M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "857802853",
+              "type": "accept",
+              "amount": 10341200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20276206159,
+              "id_player": 40166,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": 8629775,
+                "future": 8629775,
+                "maxDebt": 79196275
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9413500,
+          "market_value": 9394000.0,
+          "buy_price": 9413500,
+          "threshold": 9695905,
+          "status": "ejecutada",
+          "why": "Puja 9.41M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 9.86M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20282430567,
+              "id_player": "25630",
+              "action": "bid",
+              "bid": 9413500
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 25630,
+              "id_market": 20282430567,
+              "action": "bid",
+              "bid": 9413500,
+              "price": 9394000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8629775,
+                "future": -783725,
+                "maxDebt": 69782775
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "28395",
+          "name": "M. Dituro",
+          "amount": 7300200,
+          "market_value": 7278000.0,
+          "buy_price": 7300200,
+          "threshold": 7519206,
+          "status": "ejecutada",
+          "why": "Puja 7.3M € (sube 74,000 € hoy, +30% (22,200 €)). La máquina puede llegar a 7.64M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20282430561,
+              "id_player": "28395",
+              "action": "bid",
+              "bid": 7300200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 28395,
+              "id_market": 20282430561,
+              "action": "bid",
+              "bid": 7300200,
+              "price": 7278000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": 8629775,
+                "future": -8083925,
+                "maxDebt": 62482575
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T04:19:37.659675+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 2,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 10070900,
+            "market_value": 10068000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8365000,
+            "status": "listed",
+            "added_by_hand": true
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 7300200,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9413500,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9413500,
+          "market_value": 9394000.0,
+          "buy_price": 9413500,
+          "threshold": 9695905,
+          "status": "recomendada",
+          "why": "Puja 9.41M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 9.86M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "28395",
+          "name": "M. Dituro",
+          "amount": 7300200,
+          "market_value": 7278000.0,
+          "buy_price": 7300200,
+          "threshold": 7519206,
+          "status": "recomendada",
+          "why": "Puja 7.3M € (sube 74,000 € hoy, +30% (22,200 €)). La máquina puede llegar a 7.64M €."
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 384,
+      "bids": 382,
       "won": 323,
-      "lost": 6,
+      "lost": 2,
       "lists": 27,
       "accepts": 10,
       "profit": 5686360,
-      "short_offers": 0,
+      "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 46
+          "count": 44
         },
         {
           "why": "sin plaza",
@@ -96742,13 +97088,13 @@
       ]
     },
     "d14": {
-      "bids": 823,
+      "bids": 826,
       "won": 511,
       "lost": 51,
-      "lists": 36,
-      "accepts": 20,
-      "profit": 11146190,
-      "short_offers": 0,
+      "lists": 35,
+      "accepts": 17,
+      "profit": 9646790,
+      "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
@@ -96760,7 +97106,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 71
+          "count": 70
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -96773,5 +97119,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T03:17:32.757141+00:00"
+  "updated_at": "2026-12-29T04:19:37.659675+00:00"
 }
