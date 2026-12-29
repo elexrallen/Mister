@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "captured_at": "2026-12-29T00:00:06.804646+00:00",
+  "captured_at": "2026-12-29T00:18:15.015868+00:00",
   "cycle_hour_utc": 0,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6161,16 +6161,16 @@
         "name": "G. Mikautadze 💥"
       },
       {
-        "player_id": "12900",
-        "action": "sell",
-        "price": 17181000.0,
-        "name": "V. Júnior"
-      },
-      {
         "player_id": "17453",
         "action": "sell",
         "price": 5435000.0,
         "name": "F. De Jong"
+      },
+      {
+        "player_id": "51135",
+        "action": "sell",
+        "price": 13473000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "14432",
@@ -6300,6 +6300,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 106.4
+    "pipeline_seconds": 106.7
   }
 }
