@@ -2,284 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-27T16:18:38.409500+00:00",
-      "dry_run": false,
-      "enabled": true,
-      "reason": null,
-      "budget": {
-        "balance": -1723025.0,
-        "usable": 25628975.0,
-        "cash_in": 0.0,
-        "spent": 10050200.0,
-        "projected_cash": -11773225.0,
-        "cycle_cap": 15377385.0,
-        "single_cap": 10251590.0,
-        "clause_cap": 7688692.0,
-        "min_cash_floor": 0.0,
-        "free_slots_left": 1
-      },
-      "context": {
-        "transfer_wait_hours": 0.0,
-        "transfer_locked": [],
-        "stale_offers": [],
-        "sale_remaining_after": 2,
-        "hours_to_jornada": null,
-        "pending_offers": 0,
-        "gameweek_live": false,
-        "league_rules": {
-          "provider": "mix",
-          "provider_label": "Mixto",
-          "max_squad": 25,
-          "market_mode": "auction",
-          "clauses": true,
-          "clause_rules": {
-            "enabled": true,
-            "block": false,
-            "signs": 1,
-            "gameweek": 1,
-            "daily_limit": 1,
-            "max_inbound": 2,
-            "shields": true
-          },
-          "clauses_block": false,
-          "clauses_signs": 1,
-          "clauses_gameweek": 1,
-          "clauses_daily": 1,
-          "max_inbound_clauses": 2,
-          "loans": true,
-          "loans_floor": 10,
-          "market_speed": 2,
-          "market_stay": 1,
-          "transfer_wait": 0,
-          "salaries": false,
-          "live_changes": true,
-          "show_balances": false,
-          "rewards": true,
-          "sale_limit": 5,
-          "prizes": {
-            "points": 0,
-            "goals": 200000,
-            "best_xi": 250000,
-            "positions": {
-              "1": 1200000,
-              "2": 1400000,
-              "3": 1600000,
-              "4": 1800000,
-              "9": 3000000,
-              "8": 2800000,
-              "7": 2600000,
-              "6": 2300000,
-              "5": 2000000,
-              "10": 3200000
-            }
-          },
-          "custom_rules": null,
-          "type": "comunio",
-          "mode": "private",
-          "external": "laliga",
-          "source": "fg_user+admin",
-          "is_admin": false,
-          "captain": {
-            "enabled": false,
-            "known": true,
-            "mode": "off",
-            "multiplier": 1.0,
-            "source": "admin",
-            "multiplier_source": "off"
-          },
-          "economy": {
-            "gw_cash_bonus": true,
-            "no_gw_cash_bonus": false,
-            "credit_prizes": false,
-            "expected_gw_cash": 3130000,
-            "source": "ledger_real",
-            "confidence": "high",
-            "when": "after_gameweek",
-            "prizes": {
-              "goals": 200000.0,
-              "positions_avg": 2190000.0
-            },
-            "prize_cash_total": 2390000.0,
-            "salaries": false,
-            "sale_limit": 5,
-            "max_debt": 4.0,
-            "usable_for_bids_today": false,
-            "ledger_sample": 5,
-            "expected_gw_cash_by_uc": {
-              "15402265": 3380000,
-              "15399848": 2260000,
-              "15399113": 2640000,
-              "15399168": 3130000,
-              "15399131": 3350000,
-              "15399697": 2570000,
-              "15399759": 2180000,
-              "15399715": 2080000,
-              "15556877": 1810000
-            }
-          },
-          "factors": [
-            "scoring_mixto",
-            "auction_urgency",
-            "clause_bids",
-            "loans_liquidity",
-            "max_squad_25",
-            "fast_market",
-            "gw_cash_bonus",
-            "sale_limit_5",
-            "transfer_wait_off"
-          ],
-          "market_urgency": 1.4
-        }
-      },
-      "operations": [
-        {
-          "kind": "renew_offer",
-          "player_id": "14911",
-          "name": "Á. García",
-          "position": "MF",
-          "amount": 8341560.0,
-          "status": "ok",
-          "error": null,
-          "unverified": true,
-          "why": "Oferta 8.34M € no llega a 8.42M € (valor de mercado 8.18M € +3%). Se renueva el listado.",
-          "request": {
-            "path": "/ajax/resale",
-            "data": {
-              "id_market": 20266062318
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 14911,
-              "offers": {
-                "pending": 1,
-                "accept": 0,
-                "decline": 0
-              },
-              "ends": 1798473600
-            }
-          },
-          "http_status": null
-        },
-        {
-          "kind": "renew_offer",
-          "player_id": "63705",
-          "name": "I. Radu",
-          "position": "GK",
-          "amount": 9403100.0,
-          "status": "ok",
-          "error": null,
-          "unverified": true,
-          "why": "Oferta 9.4M € no llega a 9.59M € (valor de mercado 9.31M € +3%). Se renueva el listado.",
-          "request": {
-            "path": "/ajax/resale",
-            "data": {
-              "id_market": 20266060668
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 63705,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              },
-              "ends": 1798473600
-            }
-          },
-          "http_status": null
-        },
-        {
-          "kind": "list_for_sale",
-          "player_id": "70918",
-          "name": "B. Silva",
-          "position": "MF",
-          "amount": 9864000.0,
-          "status": "ok",
-          "error": null,
-          "unverified": null,
-          "why": "Listar a 9.86M € para que la máquina oferte en el siguiente ciclo.",
-          "request": {
-            "path": "/ajax/sale",
-            "data": {
-              "id_player": "70918",
-              "action": "sale",
-              "price": 9864000
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 15399168,
-              "id_player": 70918,
-              "id_market": 20266296539,
-              "action": "sale",
-              "price": 9864000,
-              "offers": {
-                "pending": 0,
-                "accept": 0,
-                "decline": 0
-              }
-            }
-          },
-          "http_status": null
-        },
-        {
-          "kind": "bid",
-          "player_id": "40166",
-          "name": "A. Tchouaméni",
-          "position": "MF",
-          "amount": 10050200.0,
-          "status": "ok",
-          "error": null,
-          "unverified": null,
-          "why": "Puja 10.05M € (sube 24,000 € hoy, +30% (7,200 €)). La máquina puede llegar a 10.55M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 20266263787,
-              "id_player": "40166",
-              "action": "bid",
-              "bid": 10050200
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 40166,
-              "id_market": 20266263787,
-              "action": "bid",
-              "bid": 10050200,
-              "price": 10043000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -1723025,
-                "future": -11773225,
-                "maxDebt": 60612275
-              }
-            }
-          },
-          "http_status": null
-        }
-      ],
-      "skipped": [],
-      "counts": {
-        "planned": 4,
-        "executed": 4,
-        "failed": 0,
-        "skipped": 0
-      }
-    },
-    {
       "at": "2026-12-27T17:08:39.716052+00:00",
       "dry_run": false,
       "enabled": true,
@@ -8424,31 +8146,344 @@
         "failed": 0,
         "skipped": 0
       }
+    },
+    {
+      "at": "2026-12-29T16:18:19.877439+00:00",
+      "dry_run": false,
+      "enabled": true,
+      "reason": null,
+      "budget": {
+        "balance": -8083925.0,
+        "usable": 27021075.0,
+        "cash_in": 0.0,
+        "spent": 11807900.0,
+        "projected_cash": -19891825.0,
+        "cycle_cap": 16212645.0,
+        "single_cap": 10808430.0,
+        "clause_cap": 8106322.0,
+        "min_cash_floor": 0.0,
+        "free_slots_left": 0
+      },
+      "context": {
+        "transfer_wait_hours": 0.0,
+        "transfer_locked": [],
+        "stale_offers": [],
+        "sale_remaining_after": 1,
+        "hours_to_jornada": null,
+        "pending_offers": 0,
+        "gameweek_live": false,
+        "league_rules": {
+          "provider": "mix",
+          "provider_label": "Mixto",
+          "max_squad": 25,
+          "market_mode": "auction",
+          "clauses": true,
+          "clause_rules": {
+            "enabled": true,
+            "block": false,
+            "signs": 1,
+            "gameweek": 1,
+            "daily_limit": 1,
+            "max_inbound": 2,
+            "shields": true
+          },
+          "clauses_block": false,
+          "clauses_signs": 1,
+          "clauses_gameweek": 1,
+          "clauses_daily": 1,
+          "max_inbound_clauses": 2,
+          "loans": true,
+          "loans_floor": 10,
+          "market_speed": 2,
+          "market_stay": 1,
+          "transfer_wait": 0,
+          "salaries": false,
+          "live_changes": true,
+          "show_balances": false,
+          "rewards": true,
+          "sale_limit": 5,
+          "prizes": {
+            "points": 0,
+            "goals": 200000,
+            "best_xi": 250000,
+            "positions": {
+              "1": 1200000,
+              "2": 1400000,
+              "3": 1600000,
+              "4": 1800000,
+              "9": 3000000,
+              "8": 2800000,
+              "7": 2600000,
+              "6": 2300000,
+              "5": 2000000,
+              "10": 3200000
+            }
+          },
+          "custom_rules": null,
+          "type": "comunio",
+          "mode": "private",
+          "external": "laliga",
+          "source": "fg_user+admin",
+          "is_admin": false,
+          "captain": {
+            "enabled": false,
+            "known": true,
+            "mode": "off",
+            "multiplier": 1.0,
+            "source": "admin",
+            "multiplier_source": "off"
+          },
+          "economy": {
+            "gw_cash_bonus": true,
+            "no_gw_cash_bonus": false,
+            "credit_prizes": false,
+            "expected_gw_cash": 3130000,
+            "source": "ledger_real",
+            "confidence": "high",
+            "when": "after_gameweek",
+            "prizes": {
+              "goals": 200000.0,
+              "positions_avg": 2190000.0
+            },
+            "prize_cash_total": 2390000.0,
+            "salaries": false,
+            "sale_limit": 5,
+            "max_debt": 4.0,
+            "usable_for_bids_today": false,
+            "ledger_sample": 5,
+            "expected_gw_cash_by_uc": {
+              "15402265": 3380000,
+              "15399848": 2260000,
+              "15399113": 2640000,
+              "15399168": 3130000,
+              "15399131": 3350000,
+              "15399697": 2570000,
+              "15399759": 2180000,
+              "15399715": 2080000,
+              "15556877": 1810000
+            }
+          },
+          "factors": [
+            "scoring_mixto",
+            "auction_urgency",
+            "clause_bids",
+            "loans_liquidity",
+            "max_squad_25",
+            "fast_market",
+            "gw_cash_bonus",
+            "sale_limit_5",
+            "transfer_wait_off"
+          ],
+          "market_urgency": 1.4
+        }
+      },
+      "operations": [
+        {
+          "kind": "renew_offer",
+          "player_id": "4836153",
+          "name": "J. David 💥",
+          "position": "FW",
+          "amount": 10168680.0,
+          "status": "ok",
+          "error": null,
+          "unverified": true,
+          "why": "Oferta 10.17M € no llega a 10.37M € (valor de mercado 10.07M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20282925392
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 4836153,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798646400
+            }
+          },
+          "http_status": null
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "14911",
+          "name": "Á. García",
+          "position": "MF",
+          "amount": 8448650.0,
+          "status": "ok",
+          "error": null,
+          "unverified": true,
+          "why": "Oferta 8.45M € no llega a 8.62M € (valor de mercado 8.37M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20282925396
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 14911,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798646400
+            }
+          },
+          "http_status": null
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "28395",
+          "name": "M. Dituro 💥",
+          "position": "GK",
+          "amount": 7278000.0,
+          "status": "ok",
+          "error": null,
+          "unverified": null,
+          "why": "Listar a 7.28M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "28395",
+              "action": "sale",
+              "price": 7278000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 28395,
+              "id_market": 20286417507,
+              "action": "sale",
+              "price": 7278000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          },
+          "http_status": null
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "position": "DF",
+          "amount": 9394000.0,
+          "status": "ok",
+          "error": null,
+          "unverified": null,
+          "why": "Listar a 9.39M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "25630",
+              "action": "sale",
+              "price": 9394000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 25630,
+              "id_market": 20286417509,
+              "action": "sale",
+              "price": 9394000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          },
+          "http_status": null
+        },
+        {
+          "kind": "bid",
+          "player_id": "15107",
+          "name": "M. Cucurella",
+          "position": "DF",
+          "amount": 11807900.0,
+          "status": "ok",
+          "error": null,
+          "unverified": null,
+          "why": "Puja 11.81M € (sube 23,000 € hoy, +30% (6,900 €)). La máquina puede llegar a 12.39M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20286384730,
+              "id_player": "15107",
+              "action": "bid",
+              "bid": 11807900
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 15107,
+              "id_market": 20286384730,
+              "action": "bid",
+              "bid": 11807900,
+              "price": 11801000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -8083925,
+                "future": -19891825,
+                "maxDebt": 54842675
+              }
+            }
+          },
+          "http_status": null
+        }
+      ],
+      "skipped": [],
+      "counts": {
+        "planned": 5,
+        "executed": 5,
+        "failed": 0,
+        "skipped": 0
+      }
     }
   ],
-  "updated_at": "2026-12-29T15:29:33.015922+00:00",
+  "updated_at": "2026-12-29T16:18:19.877439+00:00",
   "last_cycle": {
-    "at": "2026-12-29T15:29:33.015922+00:00",
+    "at": "2026-12-29T16:18:19.877439+00:00",
     "dry_run": false,
     "enabled": true,
     "reason": null,
     "budget": {
-      "balance": 8629775.0,
-      "usable": 27062775.0,
+      "balance": -8083925.0,
+      "usable": 27021075.0,
       "cash_in": 0.0,
-      "spent": 16713700.0,
-      "projected_cash": -8083925.0,
-      "cycle_cap": 16237665.0,
-      "single_cap": 10825110.0,
-      "clause_cap": 8118832.0,
+      "spent": 11807900.0,
+      "projected_cash": -19891825.0,
+      "cycle_cap": 16212645.0,
+      "single_cap": 10808430.0,
+      "clause_cap": 8106322.0,
       "min_cash_floor": 0.0,
-      "free_slots_left": 1
+      "free_slots_left": 0
     },
     "context": {
       "transfer_wait_hours": 0.0,
       "transfer_locked": [],
       "stale_offers": [],
-      "sale_remaining_after": 3,
+      "sale_remaining_after": 1,
       "hours_to_jornada": null,
       "pending_offers": 0,
       "gameweek_live": false,
@@ -8559,41 +8594,132 @@
     },
     "operations": [
       {
-        "kind": "bid",
-        "player_id": "25630",
-        "name": "V. Chust",
-        "position": "DF",
-        "amount": 9413500.0,
+        "kind": "renew_offer",
+        "player_id": "4836153",
+        "name": "J. David 💥",
+        "position": "FW",
+        "amount": 10168680.0,
         "status": "ok",
         "error": null,
-        "unverified": null,
-        "why": "Puja 9.41M € (sube 65,000 € hoy, +30% (19,500 €)). La máquina puede llegar a 9.86M €.",
+        "unverified": true,
+        "why": "Oferta 10.17M € no llega a 10.37M € (valor de mercado 10.07M € +3%). Se renueva el listado.",
         "request": {
-          "path": "/ajax/bid",
+          "path": "/ajax/resale",
           "data": {
-            "offeree_id": 0,
-            "id_market": 20282430567,
-            "id_player": "25630",
-            "action": "update",
-            "bid": 9413500
+            "id_market": 20282925392
           }
         },
         "response": {
           "status": "ok",
           "data": {
-            "owner": 0,
+            "owner": 15399168,
+            "id_player": 4836153,
+            "offers": {
+              "pending": 1,
+              "accept": 0,
+              "decline": 0
+            },
+            "ends": 1798646400
+          }
+        },
+        "http_status": null
+      },
+      {
+        "kind": "renew_offer",
+        "player_id": "14911",
+        "name": "Á. García",
+        "position": "MF",
+        "amount": 8448650.0,
+        "status": "ok",
+        "error": null,
+        "unverified": true,
+        "why": "Oferta 8.45M € no llega a 8.62M € (valor de mercado 8.37M € +3%). Se renueva el listado.",
+        "request": {
+          "path": "/ajax/resale",
+          "data": {
+            "id_market": 20282925396
+          }
+        },
+        "response": {
+          "status": "ok",
+          "data": {
+            "owner": 15399168,
+            "id_player": 14911,
+            "offers": {
+              "pending": 0,
+              "accept": 0,
+              "decline": 0
+            },
+            "ends": 1798646400
+          }
+        },
+        "http_status": null
+      },
+      {
+        "kind": "list_for_sale",
+        "player_id": "28395",
+        "name": "M. Dituro 💥",
+        "position": "GK",
+        "amount": 7278000.0,
+        "status": "ok",
+        "error": null,
+        "unverified": null,
+        "why": "Listar a 7.28M € para que la máquina oferte en el siguiente ciclo.",
+        "request": {
+          "path": "/ajax/sale",
+          "data": {
+            "id_player": "28395",
+            "action": "sale",
+            "price": 7278000
+          }
+        },
+        "response": {
+          "status": "ok",
+          "data": {
+            "owner": 15399168,
+            "id_player": 28395,
+            "id_market": 20286417507,
+            "action": "sale",
+            "price": 7278000,
+            "offers": {
+              "pending": 0,
+              "accept": 0,
+              "decline": 0
+            }
+          }
+        },
+        "http_status": null
+      },
+      {
+        "kind": "list_for_sale",
+        "player_id": "25630",
+        "name": "V. Chust",
+        "position": "DF",
+        "amount": 9394000.0,
+        "status": "ok",
+        "error": null,
+        "unverified": null,
+        "why": "Listar a 9.39M € para que la máquina oferte en el siguiente ciclo.",
+        "request": {
+          "path": "/ajax/sale",
+          "data": {
+            "id_player": "25630",
+            "action": "sale",
+            "price": 9394000
+          }
+        },
+        "response": {
+          "status": "ok",
+          "data": {
+            "owner": 15399168,
             "id_player": 25630,
-            "id_market": 20282430567,
-            "action": "update",
-            "bid": 9413500,
+            "id_market": 20286417509,
+            "action": "sale",
             "price": 9394000,
-            "public": 1,
-            "barter": [],
-            "community_mode": "private",
-            "balance": {
-              "current": 8629775,
-              "future": -8083925,
-              "maxDebt": 62482575
+            "offers": {
+              "pending": 0,
+              "accept": 0,
+              "decline": 0
             }
           }
         },
@@ -8601,40 +8727,40 @@
       },
       {
         "kind": "bid",
-        "player_id": "28395",
-        "name": "M. Dituro",
-        "position": "GK",
-        "amount": 7300200.0,
+        "player_id": "15107",
+        "name": "M. Cucurella",
+        "position": "DF",
+        "amount": 11807900.0,
         "status": "ok",
         "error": null,
         "unverified": null,
-        "why": "Puja 7.3M € (sube 74,000 € hoy, +30% (22,200 €)). La máquina puede llegar a 7.64M €.",
+        "why": "Puja 11.81M € (sube 23,000 € hoy, +30% (6,900 €)). La máquina puede llegar a 12.39M €.",
         "request": {
           "path": "/ajax/bid",
           "data": {
             "offeree_id": 0,
-            "id_market": 20282430561,
-            "id_player": "28395",
-            "action": "update",
-            "bid": 7300200
+            "id_market": 20286384730,
+            "id_player": "15107",
+            "action": "bid",
+            "bid": 11807900
           }
         },
         "response": {
           "status": "ok",
           "data": {
             "owner": 0,
-            "id_player": 28395,
-            "id_market": 20282430561,
-            "action": "update",
-            "bid": 7300200,
-            "price": 7278000,
+            "id_player": 15107,
+            "id_market": 20286384730,
+            "action": "bid",
+            "bid": 11807900,
+            "price": 11801000,
             "public": 1,
             "barter": [],
             "community_mode": "private",
             "balance": {
-              "current": 8629775,
-              "future": -8083925,
-              "maxDebt": 62482575
+              "current": -8083925,
+              "future": -19891825,
+              "maxDebt": 54842675
             }
           }
         },
@@ -8643,8 +8769,8 @@
     ],
     "skipped": [],
     "counts": {
-      "planned": 2,
-      "executed": 2,
+      "planned": 5,
+      "executed": 5,
       "failed": 0,
       "skipped": 0
     }

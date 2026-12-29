@@ -67,20 +67,30 @@
       "opened_at": "2026-12-28T16:18:17.013178+00:00",
       "status": "listed",
       "listed": true
-    }
-  },
-  "watches": {
+    },
+    "28395": {
+      "player_id": "28395",
+      "name": "M. Dituro 💥",
+      "buy_price": 7300200,
+      "opened_at": "2026-12-29T16:18:18.467301+00:00",
+      "status": "listed",
+      "listed": true
+    },
     "25630": {
       "player_id": "25630",
       "name": "V. Chust",
       "buy_price": 9413500,
-      "bid_at": "2026-12-29T15:30:45.555266+00:00"
-    },
-    "28395": {
-      "player_id": "28395",
-      "name": "M. Dituro",
-      "buy_price": 7300200,
-      "bid_at": "2026-12-29T15:30:45.555266+00:00"
+      "opened_at": "2026-12-29T16:18:18.467301+00:00",
+      "status": "listed",
+      "listed": true
+    }
+  },
+  "watches": {
+    "15107": {
+      "player_id": "15107",
+      "name": "M. Cucurella",
+      "buy_price": 11807900,
+      "bid_at": "2026-12-29T16:19:20.896947+00:00"
     }
   },
   "manual_ids": [],
