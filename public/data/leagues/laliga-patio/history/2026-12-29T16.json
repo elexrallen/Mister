@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "captured_at": "2026-12-29T16:19:21.235064+00:00",
+  "captured_at": "2026-12-29T16:51:51.410196+00:00",
   "cycle_hour_utc": 16,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6162,10 +6162,10 @@
         "name": "G. Mikautadze 💥"
       },
       {
-        "player_id": "431",
+        "player_id": "17453",
         "action": "sell",
-        "price": 10263000.0,
-        "name": "J. Cancelo 💥"
+        "price": 5494000.0,
+        "name": "F. De Jong"
       },
       {
         "player_id": "60858",
@@ -6295,6 +6295,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 59.1
+    "pipeline_seconds": 61.6
   }
 }
