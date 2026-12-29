@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "captured_at": "2026-12-29T04:19:38.017135+00:00",
+  "captured_at": "2026-12-29T04:28:28.790666+00:00",
   "cycle_hour_utc": 4,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6172,10 +6172,10 @@
         "name": "F. De Jong"
       },
       {
-        "player_id": "18186",
+        "player_id": "51135",
         "action": "sell",
-        "price": 8210000.0,
-        "name": "J. Koundé 💥"
+        "price": 13506000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "5404997",
@@ -6299,6 +6299,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 66.1
+    "pipeline_seconds": 55.0
   }
 }
