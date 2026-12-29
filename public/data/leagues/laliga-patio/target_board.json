@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:32:50.521749+00:00",
+  "generated_at": "2026-12-29T21:35:59.327350+00:00",
   "league_slug": "laliga-patio",
   "market_mode": "auction",
   "mode_default": "ko",
@@ -19,7 +19,7 @@
         "MF": 3,
         "FW": 3
       },
-      "xpts_starters": 59.0,
+      "xpts_starters": 58.98,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -32,7 +32,7 @@
         "MF": 4,
         "FW": 2
       },
-      "xpts_starters": 58.25,
+      "xpts_starters": 58.2,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -45,7 +45,7 @@
         "MF": 5,
         "FW": 1
       },
-      "xpts_starters": 56.16,
+      "xpts_starters": 56.11,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -58,7 +58,7 @@
         "MF": 5,
         "FW": 2
       },
-      "xpts_starters": 58.91,
+      "xpts_starters": 58.86,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -71,7 +71,7 @@
         "MF": 4,
         "FW": 3
       },
-      "xpts_starters": 60.41,
+      "xpts_starters": 60.36,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -84,7 +84,7 @@
         "MF": 3,
         "FW": 4
       },
-      "xpts_starters": 58.65,
+      "xpts_starters": 58.63,
       "complete": false,
       "flex": 0,
       "cost": 0
@@ -97,7 +97,7 @@
         "MF": 3,
         "FW": 2
       },
-      "xpts_starters": 56.8,
+      "xpts_starters": 56.78,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -110,7 +110,7 @@
         "MF": 4,
         "FW": 1
       },
-      "xpts_starters": 55.46,
+      "xpts_starters": 55.41,
       "complete": true,
       "flex": 0,
       "cost": 0
@@ -304,13 +304,13 @@
       "name": "R. Hernández",
       "team": "Barcelona",
       "team_id": "3",
-      "ep_score": 79.5,
-      "xpts": 5.24,
+      "ep_score": 79.4,
+      "xpts": 5.22,
       "price": 18553000.0,
       "status": "keep",
       "delta_5d": 0.0041,
       "value_note": "stable",
-      "value_ratio": 4.29,
+      "value_ratio": 4.28,
       "lineup_prob": 90.0,
       "ff_mister_points": 107.0,
       "ff_mister_avg": 7.13,
@@ -373,7 +373,7 @@
       "team": "Barcelona",
       "team_id": "3",
       "ep_score": 80.0,
-      "xpts": 5.07,
+      "xpts": 5.04,
       "price": 21432000.0,
       "status": "keep",
       "delta_5d": 0.0004,
@@ -393,7 +393,7 @@
       "clause_known": true,
       "seller": null,
       "reach": "keep",
-      "why": "5.1 xPts · 21,432,000 € · keep · starter",
+      "why": "5.0 xPts · 21,432,000 € · keep · starter",
       "kind": "player",
       "xpts_bar": null,
       "p_appear": null
@@ -818,13 +818,13 @@
       "name": "R. Hernández",
       "team": "Barcelona",
       "team_id": "3",
-      "ep_score": 79.5,
-      "xpts": 5.24,
+      "ep_score": 79.4,
+      "xpts": 5.22,
       "price": 18553000.0,
       "status": "keep",
       "delta_5d": 0.0041,
       "value_note": "stable",
-      "value_ratio": 4.29,
+      "value_ratio": 4.28,
       "lineup_prob": 90.0,
       "ff_mister_points": 107.0,
       "ff_mister_avg": 7.13,
@@ -887,7 +887,7 @@
       "team": "Barcelona",
       "team_id": "3",
       "ep_score": 80.0,
-      "xpts": 5.07,
+      "xpts": 5.04,
       "price": 21432000.0,
       "status": "keep",
       "delta_5d": 0.0004,
@@ -907,7 +907,7 @@
       "clause_known": true,
       "seller": null,
       "reach": "keep",
-      "why": "5.1 xPts · 21,432,000 € · keep · starter",
+      "why": "5.0 xPts · 21,432,000 € · keep · starter",
       "kind": "player",
       "xpts_bar": null,
       "p_appear": null
@@ -1163,10 +1163,10 @@
     "max_debt": 54842675.0,
     "bid_cap": 54842675.0,
     "max_squad": 25,
-    "n_free": 184,
+    "n_free": 183,
     "s_on_board": 0,
     "p_appear": 0.0,
-    "hours_to_jornada": 88.45314678083334
+    "hours_to_jornada": 87.40061157222223
   },
   "finance": {
     "ok": false,
@@ -1356,13 +1356,13 @@
         "name": "R. Hernández",
         "team": "Barcelona",
         "team_id": "3",
-        "ep_score": 79.5,
-        "xpts": 5.24,
+        "ep_score": 79.4,
+        "xpts": 5.22,
         "price": 18553000.0,
         "status": "keep",
         "delta_5d": 0.0041,
         "value_note": "stable",
-        "value_ratio": 4.29,
+        "value_ratio": 4.28,
         "lineup_prob": 90.0,
         "ff_mister_points": 107.0,
         "ff_mister_avg": 7.13,
@@ -1425,7 +1425,7 @@
         "team": "Barcelona",
         "team_id": "3",
         "ep_score": 80.0,
-        "xpts": 5.07,
+        "xpts": 5.04,
         "price": 21432000.0,
         "status": "keep",
         "delta_5d": 0.0004,
@@ -1445,7 +1445,7 @@
         "clause_known": true,
         "seller": null,
         "reach": "keep",
-        "why": "5.1 xPts · 21,432,000 € · keep · starter",
+        "why": "5.0 xPts · 21,432,000 € · keep · starter",
         "kind": "player",
         "xpts_bar": null,
         "p_appear": null
@@ -1847,12 +1847,12 @@
     ]
   },
   "totals": {
-    "ep_sum": 74.92,
-    "ep_sum_starters": 60.41,
-    "xpts_starters": 60.41,
-    "xpts_total": 74.92,
+    "ep_sum": 74.87,
+    "ep_sum_starters": 60.36,
+    "xpts_starters": 60.36,
+    "xpts_total": 74.87,
     "xpts_ceiling": 69.21,
-    "xpts_yours": 60.41,
+    "xpts_yours": 60.36,
     "cost_sum": 225479000.0,
     "net_buys": 0.0,
     "slots_filled": 15,
@@ -1896,8 +1896,8 @@
     "patches": 0,
     "on_daily": 0,
     "cash_reserved": 0.0,
-    "ep_sum": 74.92,
-    "ep_sum_starters": 60.41,
+    "ep_sum": 74.87,
+    "ep_sum_starters": 60.36,
     "mode": "ko",
     "formation": "3-4-3",
     "xi_rule": "formación 3-4-3 · once por xPts · 15 al KO",
