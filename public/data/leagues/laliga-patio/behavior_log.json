@@ -98898,11 +98898,100 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T12:23:25.470085+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 10070900,
+            "market_value": 10096000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11844000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro 💥",
+            "position": "GK",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28395.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 7300200,
+            "market_value": 7336000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": "DF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25630.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 9413500,
+            "market_value": 9449000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8450000,
+            "status": "listed",
+            "added_by_hand": true
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 426,
+      "bids": 427,
       "won": 337,
       "lost": 3,
       "lists": 28,
@@ -98920,12 +99009,12 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 12
+          "count": 13
         }
       ]
     },
     "d14": {
-      "bids": 803,
+      "bids": 804,
       "won": 500,
       "lost": 63,
       "lists": 35,
@@ -98939,7 +99028,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 77
+          "count": 78
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -98956,5 +99045,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T12:18:39.223736+00:00"
+  "updated_at": "2026-12-30T12:23:25.470085+00:00"
 }
