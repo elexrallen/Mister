@@ -99533,12 +99533,288 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T20:18:18.388695+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11844000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro 💥",
+            "position": "GK",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28395.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 7300200,
+            "market_value": 7336000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": "DF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25630.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 9413500,
+            "market_value": 9449000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 6659600,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9941200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "24",
+          "name": "U. López",
+          "amount": 9941200,
+          "market_value": 9937000.0,
+          "buy_price": 9941200,
+          "threshold": 10239436,
+          "status": "ejecutada",
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20296299058,
+              "id_player": "24",
+              "action": "update",
+              "bid": 9941200
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 24,
+              "id_market": 20296299058,
+              "action": "update",
+              "bid": 9941200,
+              "price": 9937000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -519485,
+                "future": -17120285,
+                "maxDebt": 56199465
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 6659600,
+          "market_value": 6644000.0,
+          "buy_price": 6659600,
+          "threshold": 6859388,
+          "status": "ejecutada",
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "request": {
+            "path": "/ajax/bid",
+            "data": {
+              "offeree_id": 0,
+              "id_market": 20296299070,
+              "id_player": "25631",
+              "action": "update",
+              "bid": 6659600
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 0,
+              "id_player": 25631,
+              "id_market": 20296299070,
+              "action": "update",
+              "bid": 6659600,
+              "price": 6644000,
+              "public": 1,
+              "barter": [],
+              "community_mode": "private",
+              "balance": {
+                "current": -519485,
+                "future": -17120285,
+                "maxDebt": 56199465
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-30T20:19:21.879890+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11844000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro 💥",
+            "position": "GK",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28395.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 7300200,
+            "market_value": 7336000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": "DF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25630.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 9413500,
+            "market_value": 9449000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 6659600,
+            "market_value": null,
+            "status": "bid"
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": null,
+            "team": null,
+            "team_id": null,
+            "photo_url": null,
+            "team_logo_url": null,
+            "buy_price": 9941200,
+            "market_value": null,
+            "status": "bid"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "24",
+          "name": "U. López",
+          "amount": 9941200,
+          "market_value": 9937000.0,
+          "buy_price": 9941200,
+          "threshold": 10239436,
+          "status": "recomendada",
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 6659600,
+          "market_value": 6644000.0,
+          "buy_price": 6659600,
+          "threshold": 6859388,
+          "status": "recomendada",
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
       "bids": 438,
-      "won": 319,
+      "won": 313,
       "lost": 3,
       "lists": 28,
       "accepts": 8,
@@ -99547,7 +99823,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 78
+          "count": 80
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -99560,7 +99836,7 @@
       ]
     },
     "d14": {
-      "bids": 816,
+      "bids": 820,
       "won": 494,
       "lost": 63,
       "lists": 34,
@@ -99570,11 +99846,11 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 127
+          "count": 129
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 76
+          "count": 74
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -99591,5 +99867,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T19:59:04.848932+00:00"
+  "updated_at": "2026-12-30T20:19:21.879890+00:00"
 }
