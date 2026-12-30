@@ -2,82 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-11-30T04:25:02.891546+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 22,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "4836173",
-            "name": "F. Correia 💥",
-            "position": "MF",
-            "team": "Sevilla",
-            "team_id": "17",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836173.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/17.png",
-            "buy_price": 8041500,
-            "market_value": 8178000,
-            "status": "listed"
-          },
-          {
-            "player_id": "3728",
-            "name": "M. Roca",
-            "position": "MF",
-            "team": "Betis",
-            "team_id": "4",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
-            "buy_price": 8929100,
-            "market_value": 9062000,
-            "status": "listed"
-          },
-          {
-            "player_id": "1762",
-            "name": "Á. Berenguer",
-            "position": "MF",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 10199500,
-            "market_value": 10224000,
-            "status": "listed"
-          },
-          {
-            "player_id": "61092",
-            "name": "T. Buchanan",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 5912200,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "61092",
-          "name": "T. Buchanan",
-          "amount": 5912200,
-          "market_value": 5884000.0,
-          "buy_price": 5912200,
-          "threshold": 6089566,
-          "status": "recomendada",
-          "why": "Puja 5.91M € (sube 94,000 € hoy, +30% (28,200 €)). La máquina puede llegar a 6.18M €.",
-          "result": "ganada"
-        }
-      ]
-    },
-    {
       "at": "2026-11-30T06:20:14.607283+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -99297,11 +99221,100 @@
           "why": "sale_limit agotado: no se abren pujas nuevas"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T06:18:13.823494+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "4836153",
+            "name": "J. David 💥",
+            "position": "FW",
+            "team": "Atlético",
+            "team_id": "2",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/4836153.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/2.png",
+            "buy_price": 10070900,
+            "market_value": 10096000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11844000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro 💥",
+            "position": "GK",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28395.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 7300200,
+            "market_value": 7336000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": "DF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25630.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 9413500,
+            "market_value": 9449000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "14911",
+            "name": "Á. García",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/14911.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 8178000,
+            "market_value": 8450000,
+            "status": "listed",
+            "added_by_hand": true
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 420,
+      "bids": 421,
       "won": 337,
       "lost": 3,
       "lists": 28,
@@ -99319,14 +99332,14 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 6
+          "count": 7
         }
       ]
     },
     "d14": {
-      "bids": 839,
-      "won": 521,
-      "lost": 64,
+      "bids": 832,
+      "won": 517,
+      "lost": 63,
       "lists": 35,
       "accepts": 16,
       "profit": 9132090,
@@ -99334,7 +99347,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 146
+          "count": 142
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
@@ -99342,7 +99355,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 71
+          "count": 72
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -99355,5 +99368,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T04:19:24.699248+00:00"
+  "updated_at": "2026-12-30T06:18:13.823494+00:00"
 }
