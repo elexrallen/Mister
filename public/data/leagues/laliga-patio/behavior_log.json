@@ -2,249 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-01T03:19:25.336013+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "3728",
-            "name": "M. Roca",
-            "position": "MF",
-            "team": "Betis",
-            "team_id": "4",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
-            "buy_price": 8929100,
-            "market_value": 9062000,
-            "status": "listed"
-          },
-          {
-            "player_id": "61092",
-            "name": "T. Buchanan 💥",
-            "position": "MF",
-            "team": "Villarreal",
-            "team_id": "20",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
-            "buy_price": 5912200,
-            "market_value": 5884000,
-            "status": "listed"
-          },
-          {
-            "player_id": "1762",
-            "name": "Á. Berenguer",
-            "position": "MF",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 10199500,
-            "market_value": 10224000,
-            "status": "listed"
-          },
-          {
-            "player_id": "4836165",
-            "name": "R. Revivo",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 5405100,
-            "market_value": null,
-            "status": "bid"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 8875100,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "24",
-          "name": "U. López",
-          "amount": 8875100,
-          "market_value": 8849000.0,
-          "buy_price": 8875100,
-          "threshold": 9141353,
-          "status": "ejecutada",
-          "why": "Puja 8.88M € (sube 87,000 € hoy, +30% (26,100 €)). La máquina puede llegar a 9.29M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19972917604,
-              "id_player": "24",
-              "action": "update",
-              "bid": 8875100
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 24,
-              "id_market": 19972917604,
-              "action": "update",
-              "bid": 8875100,
-              "price": 8849000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": -32878325,
-                "future": -41753425,
-                "maxDebt": 23953325
-              }
-            }
-          },
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "4836165",
-          "name": "R. Revivo",
-          "amount": 5405100,
-          "market_value": 5397000.0,
-          "buy_price": 5405100,
-          "threshold": 5567253,
-          "status": "recomendada",
-          "why": "Puja 5.41M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 5.67M €."
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-01T03:21:12.125362+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "3728",
-            "name": "M. Roca",
-            "position": "MF",
-            "team": "Betis",
-            "team_id": "4",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/3728.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/4.png",
-            "buy_price": 8929100,
-            "market_value": 9062000,
-            "status": "listed"
-          },
-          {
-            "player_id": "61092",
-            "name": "T. Buchanan 💥",
-            "position": "MF",
-            "team": "Villarreal",
-            "team_id": "20",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
-            "buy_price": 5912200,
-            "market_value": 5884000,
-            "status": "listed"
-          },
-          {
-            "player_id": "1762",
-            "name": "Á. Berenguer",
-            "position": "MF",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 10199500,
-            "market_value": 10224000,
-            "status": "listed"
-          },
-          {
-            "player_id": "4836165",
-            "name": "R. Revivo",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 5405100,
-            "market_value": null,
-            "status": "bid"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 8875100,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "24",
-          "name": "U. López",
-          "amount": 8875100,
-          "market_value": 8849000.0,
-          "buy_price": 8875100,
-          "threshold": 9141353,
-          "status": "recomendada",
-          "why": "Puja 8.88M € (sube 87,000 € hoy, +30% (26,100 €)). La máquina puede llegar a 9.29M €.",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "4836165",
-          "name": "R. Revivo",
-          "amount": 5405100,
-          "market_value": 5397000.0,
-          "buy_price": 5405100,
-          "threshold": 5567253,
-          "status": "recomendada",
-          "why": "Puja 5.41M € (sube 27,000 € hoy, +30% (8,100 €)). La máquina puede llegar a 5.67M €."
-        },
-        {
-          "kind": "bid",
-          "player_id": "",
-          "name": "",
-          "amount": null,
-          "status": "descartada",
-          "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
-        }
-      ]
-    },
-    {
       "at": "2026-12-01T04:20:25.913873+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -2067,7 +1824,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2098,7 +1856,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2129,7 +1888,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2160,7 +1920,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2191,7 +1952,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2222,7 +1984,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2253,7 +2016,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2284,7 +2048,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2315,7 +2080,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2346,7 +2112,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -2377,7 +2144,8 @@
           "name": "I. Moriba",
           "amount": 5396900,
           "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -96957,7 +96725,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -96968,7 +96737,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         }
       ]
     },
@@ -97087,7 +96857,8 @@
                 "maxDebt": 62859065
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97127,7 +96898,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97225,7 +96997,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97236,7 +97009,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97363,7 +97137,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97403,7 +97178,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97501,7 +97277,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97512,7 +97289,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97639,7 +97417,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97679,7 +97458,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97777,7 +97557,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97788,7 +97569,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97915,7 +97697,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -97955,7 +97738,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98053,7 +97837,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98064,7 +97849,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98191,7 +97977,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98231,7 +98018,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98329,7 +98117,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98340,7 +98129,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98467,7 +98257,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98507,7 +98298,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98605,7 +98397,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98616,7 +98409,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98743,7 +98537,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98783,7 +98578,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98881,7 +98677,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -98892,7 +98689,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99019,7 +98817,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99059,7 +98858,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99157,7 +98957,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99168,7 +98969,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99295,7 +99097,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99335,7 +99138,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99433,7 +99237,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99444,7 +99249,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99571,7 +99377,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99611,7 +99418,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99709,7 +99517,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99720,7 +99529,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99847,7 +99657,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99887,7 +99698,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99985,7 +99797,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -99996,7 +99809,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100123,7 +99937,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100163,7 +99978,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100261,7 +100077,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100272,7 +100089,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100399,7 +100217,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100439,7 +100258,8 @@
                 "maxDebt": 56199465
               }
             }
-          }
+          },
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100537,7 +100357,8 @@
           "buy_price": 9941200,
           "threshold": 10239436,
           "status": "recomendada",
-          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €."
+          "why": "Puja 9.94M € (sube 14,000 € hoy, +30% (4,200 €)). La máquina puede llegar a 10.43M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100548,7 +100369,8 @@
           "buy_price": 6659600,
           "threshold": 6859388,
           "status": "recomendada",
-          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €."
+          "why": "Puja 6.66M € (sube 52,000 € hoy, +30% (15,600 €)). La máquina puede llegar a 6.98M €.",
+          "result": "ganada"
         },
         {
           "kind": "bid",
@@ -100559,25 +100381,348 @@
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno"
         }
       ]
+    },
+    {
+      "at": "2026-12-31T04:18:30.287875+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 5,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11865000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "28395",
+            "name": "M. Dituro 💥",
+            "position": "GK",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/28395.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 7300200,
+            "market_value": 7403000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25630",
+            "name": "V. Chust",
+            "position": "DF",
+            "team": "Elche",
+            "team_id": "23",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25630.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
+            "buy_price": 9413500,
+            "market_value": 9464000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6684000,
+            "status": "owned",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 9983000,
+            "status": "owned",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "15107",
+          "name": "M. Cucurella 💥",
+          "amount": 11844000,
+          "market_value": 11865000,
+          "buy_price": 11807900,
+          "threshold": 11983650,
+          "status": "ejecutada",
+          "why": "Oferta 11.84M € no llega a 11.98M € (valor de mercado 11.87M € +1%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20296332151
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 15107,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798776000
+            }
+          }
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9732470,
+          "market_value": 9464000,
+          "buy_price": 9413500,
+          "threshold": 9558640,
+          "status": "ejecutada",
+          "why": "Oferta 9.73M € llega al +1% del valor de mercado (9.46M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "858220586",
+              "type": "accept",
+              "amount": 9732470
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20296332152,
+              "id_player": 25630,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": -7387815,
+                "future": -7387815,
+                "maxDebt": 67944935
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 318970
+        },
+        {
+          "kind": "accept_offer",
+          "player_id": "28395",
+          "name": "M. Dituro 💥",
+          "amount": 7629440,
+          "market_value": 7403000,
+          "buy_price": 7300200,
+          "threshold": 7477030,
+          "status": "ejecutada",
+          "why": "Oferta 7.63M € llega al +1% del valor de mercado (7.4M €).",
+          "request": {
+            "path": "/ajax/offer",
+            "data": {
+              "id_bid": "858220589",
+              "type": "accept",
+              "amount": 7629440
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_market": 20296332155,
+              "id_player": 28395,
+              "type": "accept",
+              "status": "accept",
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "balance": {
+                "current": 241625,
+                "future": 241625,
+                "maxDebt": 73723625
+              }
+            }
+          },
+          "result": "aceptada",
+          "profit": 329240
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 6684000,
+          "market_value": 6684000.0,
+          "buy_price": 6659600,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 6.68M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "25631",
+              "action": "sale",
+              "price": 6684000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 25631,
+              "id_market": 20303055659,
+              "action": "sale",
+              "price": 6684000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "list_for_sale",
+          "player_id": "24",
+          "name": "U. López",
+          "amount": 9983000,
+          "market_value": 9983000.0,
+          "buy_price": 9941200,
+          "threshold": null,
+          "status": "ejecutada",
+          "why": "Listar a 9.98M € para que la máquina oferte en el siguiente ciclo.",
+          "request": {
+            "path": "/ajax/sale",
+            "data": {
+              "id_player": "24",
+              "action": "sale",
+              "price": 9983000
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 24,
+              "id_market": 20303055660,
+              "action": "sale",
+              "price": 9983000,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              }
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "",
+          "name": "",
+          "amount": null,
+          "status": "descartada",
+          "why": "sale_limit agotado: no se abren pujas nuevas"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T04:19:34.662765+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6684000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11865000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 9983000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 456,
-      "won": 283,
-      "lost": 3,
+      "bids": 451,
+      "won": 335,
+      "lost": 1,
       "lists": 28,
-      "accepts": 8,
-      "profit": 4243350,
+      "accepts": 10,
+      "profit": 4891560,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 96
+          "count": 92
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 16
+          "count": 17
         },
         {
           "why": "sin plaza",
@@ -100586,12 +100731,12 @@
       ]
     },
     "d14": {
-      "bids": 859,
-      "won": 494,
+      "bids": 858,
+      "won": 548,
       "lost": 63,
-      "lists": 34,
-      "accepts": 17,
-      "profit": 9561030,
+      "lists": 36,
+      "accepts": 19,
+      "profit": 10209240,
       "short_offers": 1,
       "top_skips": [
         {
@@ -100604,7 +100749,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 65
+          "count": 64
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -100617,5 +100762,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T03:09:54.230619+00:00"
+  "updated_at": "2026-12-31T04:19:34.662765+00:00"
 }

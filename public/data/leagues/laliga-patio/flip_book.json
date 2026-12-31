@@ -75,16 +75,18 @@
       "name": "M. Dituro 💥",
       "buy_price": 7300200,
       "opened_at": "2026-12-29T16:18:18.467301+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-31T04:19:34.662765+00:00"
     },
     "25630": {
       "player_id": "25630",
       "name": "V. Chust",
       "buy_price": 9413500,
       "opened_at": "2026-12-29T16:18:18.467301+00:00",
-      "status": "listed",
-      "listed": true
+      "status": "sold",
+      "listed": true,
+      "sold_at": "2026-12-31T04:19:34.662765+00:00"
     },
     "15107": {
       "player_id": "15107",
@@ -93,22 +95,25 @@
       "opened_at": "2026-12-30T04:18:18.925942+00:00",
       "status": "listed",
       "listed": true
-    }
-  },
-  "watches": {
-    "24": {
-      "player_id": "24",
-      "name": "U. López",
-      "buy_price": 9941200,
-      "bid_at": "2026-12-31T03:09:54.230619+00:00"
     },
     "25631": {
       "player_id": "25631",
       "name": "I. Moriba",
       "buy_price": 6659600,
-      "bid_at": "2026-12-31T03:09:54.230619+00:00"
+      "opened_at": "2026-12-31T04:18:30.287875+00:00",
+      "status": "listed",
+      "listed": true
+    },
+    "24": {
+      "player_id": "24",
+      "name": "U. López",
+      "buy_price": 9941200,
+      "opened_at": "2026-12-31T04:18:30.287875+00:00",
+      "status": "listed",
+      "listed": true
     }
   },
+  "watches": {},
   "manual_ids": [],
   "pending_adds": [],
   "activated_at": "2026-12-27T08:51:06.746344+00:00"
