@@ -2,159 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-01T08:20:40.113908+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "61092",
-            "name": "T. Buchanan 💥",
-            "position": "MF",
-            "team": "Villarreal",
-            "team_id": "20",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
-            "buy_price": 5912200,
-            "market_value": 5974000,
-            "status": "listed"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López 💥",
-            "position": "MF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 8875100,
-            "market_value": 8932000,
-            "status": "listed"
-          },
-          {
-            "player_id": "1762",
-            "name": "Á. Berenguer",
-            "position": "MF",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 10199500,
-            "market_value": 10259000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": []
-    },
-    {
-      "at": "2026-12-01T08:49:08.918354+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "61092",
-            "name": "T. Buchanan 💥",
-            "position": "MF",
-            "team": "Villarreal",
-            "team_id": "20",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
-            "buy_price": 5912200,
-            "market_value": 5974000,
-            "status": "listed"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López 💥",
-            "position": "MF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 8875100,
-            "market_value": 8932000,
-            "status": "listed"
-          },
-          {
-            "player_id": "1762",
-            "name": "Á. Berenguer",
-            "position": "MF",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 10199500,
-            "market_value": 10259000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": []
-    },
-    {
-      "at": "2026-12-01T09:40:46.420858+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 3,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "61092",
-            "name": "T. Buchanan 💥",
-            "position": "MF",
-            "team": "Villarreal",
-            "team_id": "20",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/61092.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/20.png",
-            "buy_price": 5912200,
-            "market_value": 5974000,
-            "status": "listed"
-          },
-          {
-            "player_id": "24",
-            "name": "U. López 💥",
-            "position": "MF",
-            "team": "Rayo",
-            "team_id": "14",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
-            "buy_price": 8875100,
-            "market_value": 8932000,
-            "status": "listed"
-          },
-          {
-            "player_id": "1762",
-            "name": "Á. Berenguer",
-            "position": "MF",
-            "team": "Athletic",
-            "team_id": "1",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/1762.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/1.png",
-            "buy_price": 10199500,
-            "market_value": 10259000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": []
-    },
-    {
       "at": "2026-12-01T10:20:55.378097+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -100455,12 +100302,66 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-31T09:54:25.137708+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6684000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11865000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 9983000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
     "d7": {
-      "bids": 443,
-      "won": 331,
+      "bids": 435,
+      "won": 327,
       "lost": 1,
       "lists": 28,
       "accepts": 10,
@@ -100469,7 +100370,7 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 88
+          "count": 84
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -100482,7 +100383,7 @@
       ]
     },
     "d14": {
-      "bids": 855,
+      "bids": 854,
       "won": 548,
       "lost": 63,
       "lists": 36,
@@ -100500,7 +100401,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 61
+          "count": 60
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -100513,5 +100414,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T08:18:09.174090+00:00"
+  "updated_at": "2026-12-31T09:54:25.137708+00:00"
 }
