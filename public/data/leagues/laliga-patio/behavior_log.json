@@ -100422,29 +100422,249 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-31T16:18:18.892253+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6684000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11865000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 9983000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "renew_offer",
+          "player_id": "25631",
+          "name": "I. Moriba",
+          "amount": 6416640,
+          "market_value": 6684000,
+          "buy_price": 6659600,
+          "threshold": 6884520,
+          "status": "ejecutada",
+          "why": "Oferta 6.42M € no llega a 6.88M € (valor de mercado 6.68M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20303055659
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 25631,
+              "offers": {
+                "pending": 2,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798819200
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "24",
+          "name": "U. López",
+          "amount": 9883170,
+          "market_value": 9983000,
+          "buy_price": 9941200,
+          "threshold": 10282490,
+          "status": "ejecutada",
+          "why": "Oferta 9.88M € no llega a 10.28M € (valor de mercado 9.98M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20303055660
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 24,
+              "offers": {
+                "pending": 1,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798819200
+            }
+          }
+        },
+        {
+          "kind": "renew_offer",
+          "player_id": "15107",
+          "name": "M. Cucurella 💥",
+          "amount": 11509050,
+          "market_value": 11865000,
+          "buy_price": 11807900,
+          "threshold": 12220950,
+          "status": "ejecutada",
+          "why": "Oferta 11.51M € no llega a 12.22M € (valor de mercado 11.87M € +3%). Se renueva el listado.",
+          "request": {
+            "path": "/ajax/resale",
+            "data": {
+              "id_market": 20303055658
+            }
+          },
+          "response": {
+            "status": "ok",
+            "data": {
+              "owner": 15399168,
+              "id_player": 15107,
+              "offers": {
+                "pending": 0,
+                "accept": 0,
+                "decline": 0
+              },
+              "ends": 1798819200
+            }
+          }
+        },
+        {
+          "kind": "bid",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9468500,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T16:19:23.830375+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6684000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11865000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 9983000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "25630",
+          "name": "V. Chust",
+          "amount": 9468500,
+          "status": "descartada",
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 415,
-      "won": 317,
+      "bids": 412,
+      "won": 315,
       "lost": 1,
-      "lists": 28,
-      "accepts": 10,
-      "profit": 4891560,
+      "lists": 27,
+      "accepts": 7,
+      "profit": 3275750,
       "short_offers": 1,
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 74
+          "count": 72
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 17
+          "count": 16
         },
         {
           "why": "sin plaza",
           "count": 14
+        },
+        {
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "count": 2
         }
       ]
     },
@@ -100453,8 +100673,8 @@
       "won": 548,
       "lost": 63,
       "lists": 36,
-      "accepts": 19,
-      "profit": 10209240,
+      "accepts": 17,
+      "profit": 9009370,
       "short_offers": 1,
       "top_skips": [
         {
@@ -100467,18 +100687,18 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 56
+          "count": 54
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
           "count": 22
         },
         {
-          "why": "sin plaza",
-          "count": 14
+          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
+          "count": 15
         }
       ]
     }
   },
-  "updated_at": "2026-12-31T14:56:21.939340+00:00"
+  "updated_at": "2026-12-31T16:19:23.830375+00:00"
 }
