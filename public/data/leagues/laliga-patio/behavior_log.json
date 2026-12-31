@@ -100365,6 +100365,60 @@
         ]
       },
       "decisions": []
+    },
+    {
+      "at": "2026-12-31T14:18:03.583680+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 0,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6684000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11865000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 9983000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": []
     }
   ],
   "summary": {
@@ -100392,7 +100446,7 @@
       ]
     },
     "d14": {
-      "bids": 852,
+      "bids": 851,
       "won": 548,
       "lost": 63,
       "lists": 36,
@@ -100410,7 +100464,7 @@
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
-          "count": 58
+          "count": 57
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -100423,5 +100477,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T12:47:45.937894+00:00"
+  "updated_at": "2026-12-31T14:18:03.583680+00:00"
 }
