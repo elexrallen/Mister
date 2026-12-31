@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "captured_at": "2026-12-31T18:14:30.867236+00:00",
+  "captured_at": "2026-12-31T18:18:04.295342+00:00",
   "cycle_hour_utc": 18,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6000,16 +6000,16 @@
     ],
     "actions": [
       {
-        "player_id": "17453",
+        "player_id": "12900",
         "action": "sell",
-        "price": 5606000.0,
-        "name": "F. De Jong"
+        "price": 17082000.0,
+        "name": "V. Júnior 💥"
       },
       {
-        "player_id": "4836173",
+        "player_id": "51135",
         "action": "sell",
-        "price": 10759000.0,
-        "name": "F. Correia"
+        "price": 13538000.0,
+        "name": "P. Barrios"
       },
       {
         "player_id": "5298724",
@@ -6139,6 +6139,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 120.7
+    "pipeline_seconds": 103.2
   }
 }
