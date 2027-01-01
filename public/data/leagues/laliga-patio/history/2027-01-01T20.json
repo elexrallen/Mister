@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "captured_at": "2027-01-01T20:18:22.915037+00:00",
+  "captured_at": "2027-01-01T20:34:45.848331+00:00",
   "cycle_hour_utc": 20,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6000,16 +6000,16 @@
     ],
     "actions": [
       {
-        "player_id": "17453",
-        "action": "sell",
-        "price": 5629000.0,
-        "name": "F. De Jong"
-      },
-      {
         "player_id": "12900",
         "action": "sell",
         "price": 17053000.0,
         "name": "V. Júnior 💥"
+      },
+      {
+        "player_id": "431",
+        "action": "sell",
+        "price": 10259000.0,
+        "name": "J. Cancelo 💥"
       },
       {
         "player_id": "58125",
@@ -6139,6 +6139,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 100.6
+    "pipeline_seconds": 101.8
   }
 }

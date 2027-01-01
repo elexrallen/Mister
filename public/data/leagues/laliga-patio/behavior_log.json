@@ -2,115 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-02T20:25:12.805931+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "20141",
-            "name": "G. Valera",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 8871400,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "20141",
-          "name": "G. Valera",
-          "amount": 8871400,
-          "market_value": 8836000.0,
-          "buy_price": 8871400,
-          "threshold": 9137542,
-          "status": "ejecutada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
-          "request": {
-            "path": "/ajax/bid",
-            "data": {
-              "offeree_id": 0,
-              "id_market": 19995739583,
-              "id_player": "20141",
-              "action": "update",
-              "bid": 8871400
-            }
-          },
-          "response": {
-            "status": "ok",
-            "data": {
-              "owner": 0,
-              "id_player": 20141,
-              "id_market": 19995739583,
-              "action": "update",
-              "bid": 8871400,
-              "price": 8836000,
-              "public": 1,
-              "barter": [],
-              "community_mode": "private",
-              "balance": {
-                "current": 2902145,
-                "future": -5969255,
-                "maxDebt": 52467995
-              }
-            }
-          },
-          "result": "ganada"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-02T20:29:03.048693+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 0,
-        "players": [
-          {
-            "player_id": "20141",
-            "name": "G. Valera",
-            "position": null,
-            "team": null,
-            "team_id": null,
-            "photo_url": null,
-            "team_logo_url": null,
-            "buy_price": 8871400,
-            "market_value": null,
-            "status": "bid"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "20141",
-          "name": "G. Valera",
-          "amount": 8871400,
-          "market_value": 8836000.0,
-          "buy_price": 8871400,
-          "threshold": 9137542,
-          "status": "recomendada",
-          "why": "Puja 8.87M € (sube 118,000 € hoy, +30% (35,400 €)). La máquina puede llegar a 9.28M €.",
-          "result": "ganada"
-        }
-      ]
-    },
-    {
       "at": "2026-12-02T22:10:26.318715+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -101054,11 +100945,74 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T20:34:45.363062+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6731000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11893000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 10071000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "59382",
+          "name": "N. Pépé",
+          "amount": 10275800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 337,
+      "bids": 338,
       "won": 226,
       "lost": 1,
       "lists": 23,
@@ -101083,13 +101037,13 @@
           "count": 13
         },
         {
-          "why": "sin plaza",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
           "count": 7
         }
       ]
     },
     "d14": {
-      "bids": 831,
+      "bids": 832,
       "won": 534,
       "lost": 50,
       "lists": 36,
@@ -101103,7 +101057,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 57
+          "count": 58
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -101120,5 +101074,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T20:18:22.518509+00:00"
+  "updated_at": "2027-01-01T20:34:45.363062+00:00"
 }
