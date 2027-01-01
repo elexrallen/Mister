@@ -2,70 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-02T12:20:12.358760+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 2,
-        "players": []
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "25631",
-          "name": "I. Moriba",
-          "amount": 5396900,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "6044",
-          "name": "E. Ünal",
-          "amount": 4979300,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-02T12:45:37.775262+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 2,
-        "players": []
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "25631",
-          "name": "I. Moriba",
-          "amount": 5396900,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "ganada"
-        },
-        {
-          "kind": "bid",
-          "player_id": "6044",
-          "name": "E. Ünal",
-          "amount": 4979300,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
-        }
-      ]
-    },
-    {
       "at": "2026-12-02T14:15:43.039724+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -100658,12 +100594,83 @@
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T13:17:30.037777+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 2,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6731000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11893000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 10071000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "14789",
+          "name": "O. Sancet",
+          "amount": 9173400,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "66706",
+          "name": "J. Hernandez",
+          "amount": 8180300,
+          "status": "descartada",
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 344,
-      "won": 239,
+      "bids": 343,
+      "won": 237,
       "lost": 1,
       "lists": 25,
       "accepts": 6,
@@ -100672,15 +100679,15 @@
       "top_skips": [
         {
           "why": "cupo de reventa lleno (5): no se puja hasta vender uno",
-          "count": 55
+          "count": 54
+        },
+        {
+          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
+          "count": 16
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
           "count": 16
-        },
-        {
-          "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 14
         },
         {
           "why": "sin plaza",
@@ -100693,7 +100700,7 @@
       ]
     },
     "d14": {
-      "bids": 844,
+      "bids": 846,
       "won": 548,
       "lost": 50,
       "lists": 36,
@@ -100715,7 +100722,7 @@
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
-          "count": 18
+          "count": 20
         },
         {
           "why": "sin plaza",
@@ -100724,5 +100731,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T12:18:33.259586+00:00"
+  "updated_at": "2027-01-01T13:17:30.037777+00:00"
 }
