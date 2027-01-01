@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "captured_at": "2027-01-01T22:18:18.296665+00:00",
+  "captured_at": "2027-01-01T22:31:07.472858+00:00",
   "cycle_hour_utc": 22,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6000,22 +6000,16 @@
     ],
     "actions": [
       {
-        "player_id": "15107",
+        "player_id": "17453",
         "action": "sell",
-        "price": 11893000.0,
-        "name": "M. Cucurella 💥"
+        "price": 5629000.0,
+        "name": "F. De Jong"
       },
       {
-        "player_id": "51135",
+        "player_id": "431",
         "action": "sell",
-        "price": 13515000.0,
-        "name": "P. Barrios"
-      },
-      {
-        "player_id": "4836173",
-        "action": "sell",
-        "price": 10753000.0,
-        "name": "F. Correia"
+        "price": 10259000.0,
+        "name": "J. Cancelo 💥"
       },
       {
         "player_id": "58125",
@@ -6076,6 +6070,12 @@
         "action": "wait",
         "price": 182000.0,
         "name": "Jorge Herrando"
+      },
+      {
+        "player_id": "15107",
+        "action": "sell",
+        "price": 11893000.0,
+        "name": "M. Cucurella 💥"
       },
       {
         "player_id": "24",
@@ -6139,6 +6139,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 110.9
+    "pipeline_seconds": 116.3
   }
 }
