@@ -2,30 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-02T17:57:03.040389+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 0,
-        "max_open": 5,
-        "eligible": 1,
-        "players": []
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "20141",
-          "name": "G. Valera",
-          "amount": 8871400,
-          "status": "descartada",
-          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "result": "ganada"
-        }
-      ]
-    },
-    {
       "at": "2026-12-02T18:21:27.622869+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -100998,12 +100974,75 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T18:18:18.830345+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 1,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6731000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11893000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 10071000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "59382",
+          "name": "N. Pépé",
+          "amount": 10275800,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 339,
-      "won": 231,
+      "bids": 338,
+      "won": 229,
       "lost": 1,
       "lists": 23,
       "accepts": 6,
@@ -101028,13 +101067,13 @@
         },
         {
           "why": "sin plaza",
-          "count": 12
+          "count": 10
         }
       ]
     },
     "d14": {
-      "bids": 840,
-      "won": 542,
+      "bids": 835,
+      "won": 538,
       "lost": 50,
       "lists": 36,
       "accepts": 15,
@@ -101047,7 +101086,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 66
+          "count": 61
         },
         {
           "why": "sale_limit agotado: no se abren pujas nuevas",
@@ -101064,5 +101103,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T16:58:06.910459+00:00"
+  "updated_at": "2027-01-01T18:18:18.830345+00:00"
 }
