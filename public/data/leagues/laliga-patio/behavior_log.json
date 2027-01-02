@@ -2,52 +2,6 @@
   "league": "laliga-patio",
   "cycles": [
     {
-      "at": "2026-12-03T06:20:39.683505+00:00",
-      "league": "laliga-patio",
-      "mode": "reventa",
-      "flip": {
-        "enabled": true,
-        "frozen_count": 23,
-        "open_count": 1,
-        "max_open": 5,
-        "eligible": 2,
-        "players": [
-          {
-            "player_id": "20141",
-            "name": "G. Valera",
-            "position": "MF",
-            "team": "Elche",
-            "team_id": "23",
-            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/20141.png",
-            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/23.png",
-            "buy_price": 8871400,
-            "market_value": 8934000,
-            "status": "listed"
-          }
-        ]
-      },
-      "decisions": [
-        {
-          "kind": "bid",
-          "player_id": "27333",
-          "name": "E. García",
-          "amount": 12893100,
-          "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
-          "result": "perdida"
-        },
-        {
-          "kind": "bid",
-          "player_id": "36048",
-          "name": "N. Tenaglia",
-          "amount": 7148500,
-          "status": "descartada",
-          "why": "la máquina tiene 2 ofertas antes del primer partido; hacen falta 3",
-          "result": "ganada"
-        }
-      ]
-    },
-    {
       "at": "2026-12-03T08:21:19.180851+00:00",
       "league": "laliga-patio",
       "mode": "reventa",
@@ -101294,12 +101248,91 @@
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T07:16:47.649094+00:00",
+      "league": "laliga-patio",
+      "mode": "reventa",
+      "flip": {
+        "enabled": true,
+        "frozen_count": 20,
+        "open_count": 3,
+        "max_open": 5,
+        "eligible": 3,
+        "players": [
+          {
+            "player_id": "25631",
+            "name": "I. Moriba",
+            "position": "MF",
+            "team": "Celta",
+            "team_id": "5",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/25631.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/5.png",
+            "buy_price": 6659600,
+            "market_value": 6745000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "15107",
+            "name": "M. Cucurella 💥",
+            "position": "DF",
+            "team": "Real Madrid",
+            "team_id": "15",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/15107.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/15.png",
+            "buy_price": 11807900,
+            "market_value": 11888000,
+            "status": "listed",
+            "added_by_hand": false
+          },
+          {
+            "player_id": "24",
+            "name": "U. López",
+            "position": "MF",
+            "team": "Rayo",
+            "team_id": "14",
+            "photo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/players/24.png",
+            "team_logo_url": "https://cdn-mister.mundodeportivo.com/file/cdn-common/teams/14.png",
+            "buy_price": 9941200,
+            "market_value": 10053000,
+            "status": "listed",
+            "added_by_hand": false
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "kind": "bid",
+          "player_id": "52372",
+          "name": "J. Guerra",
+          "amount": 8384300,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "34",
+          "name": "J. Giménez",
+          "amount": 8017700,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        },
+        {
+          "kind": "bid",
+          "player_id": "29403",
+          "name": "P. Ciss",
+          "amount": 6882500,
+          "status": "descartada",
+          "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3"
+        }
+      ]
     }
   ],
   "summary": {
     "d7": {
-      "bids": 345,
-      "won": 217,
+      "bids": 344,
+      "won": 213,
       "lost": 1,
       "lists": 23,
       "accepts": 5,
@@ -101312,7 +101345,7 @@
         },
         {
           "why": "la máquina tiene 0 ofertas antes del primer partido; hacen falta 3",
-          "count": 23
+          "count": 26
         },
         {
           "why": "la máquina tiene 1 ofertas antes del primer partido; hacen falta 3",
@@ -101330,7 +101363,7 @@
     },
     "d14": {
       "bids": 818,
-      "won": 511,
+      "won": 508,
       "lost": 50,
       "lists": 36,
       "accepts": 15,
@@ -101360,5 +101393,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T06:18:11.456046+00:00"
+  "updated_at": "2027-01-02T07:16:47.649094+00:00"
 }
