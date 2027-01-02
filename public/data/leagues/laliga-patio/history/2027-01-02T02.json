@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "captured_at": "2027-01-02T02:18:18.298474+00:00",
+  "captured_at": "2027-01-02T02:58:14.386095+00:00",
   "cycle_hour_utc": 2,
   "league_slug": "laliga-patio",
   "jornada": 18,
@@ -6000,16 +6000,16 @@
     ],
     "actions": [
       {
+        "player_id": "12900",
+        "action": "sell",
+        "price": 17053000.0,
+        "name": "V. Júnior 💥"
+      },
+      {
         "player_id": "431",
         "action": "sell",
         "price": 10259000.0,
         "name": "J. Cancelo 💥"
-      },
-      {
-        "player_id": "51135",
-        "action": "sell",
-        "price": 13515000.0,
-        "name": "P. Barrios"
       },
       {
         "player_id": "58125",
@@ -6139,6 +6139,6 @@
     "rate_limited": null,
     "ff": "ok",
     "fotmob": "off",
-    "pipeline_seconds": 109.9
+    "pipeline_seconds": 105.2
   }
 }
